@@ -1,0 +1,56 @@
+{
+ "purpose": "Amendment 1, A1.2: which released policy names are the paper's three fixed risk-control comparators, and how their deployed maps and the design-only candidate check are computed. Written from reading the released code only, BEFORE any comparator decision or score was computed (names and code lines; no result).",
+ "written_by": "EVALUATION agent",
+ "released_dir": "<archive>/06_evaluation/v3",
+ "mapping": {
+  "IPWCRC": {"released_policy_name": "IPW-CRC", "paper_name": "inverse-probability-weighted conformal risk control", "defined_in": "v3_analysis.py l.167 (crc_ch) and l.176 (LamPolicy)"},
+  "IIDCRC": {"released_policy_name": "P13", "paper_name": "i.i.d. conformal risk control", "defined_in": "v3_comparators.py l.225-231 (p13_policy); registered in make_comparators l.300-301"},
+  "LTTGREG": {"released_policy_name": "V3-LTT-GREG", "paper_name": "Learn-then-Test with regression adjustment", "defined_in": "v3_analysis.py l.178 (LamPolicy)"}
+ },
+ "mapping_evidence_in_released_export_code": [
+  "v3_a12_export.py l.41: H1_CONTRASTS = ((\"CertiN-IPWCRC\", \"IPW-CRC\"), (\"CertiN-iidCRC\", \"P13\"), (\"CertiN-LTTGREG\", \"V3-LTT-GREG\"))",
+  "v3_a12_export.py l.39: H1_METHODS lists IPW-CRC, P13, V3-LTT-GREG (with CertiN, V3-CRC-percell, P14, P6, P1)",
+  "v3_a12_infer.py l.44: GROUP_B = (\"IPW-CRC\", \"P13\", \"V3-LTT-GREG\")",
+  "v3_a12_infer.py l.352-353: DISPLAY names \"IPW-CRC\", \"i.i.d. CRC (P13)\", \"LTT-GREG\"",
+  "v3_a12_decision.py l.25: H1K = {ipw: (CertiN-IPWCRC, IPW-CRC), iid: (CertiN-iidCRC, P13), ltt: (CertiN-LTTGREG, V3-LTT-GREG)}"
+ ],
+ "not_one_of_the_three": "V3-LTT (Learn-then-Test without regression adjustment), V3-CRC-percell, P14, P6, P1 and the other comparators are not scored under A1.2.",
+ "all_three_are_lambda_thresholds_on_npact_d_and_margin": true,
+ "decision_columns": "All three are v3_analysis.LamPolicy objects built on N-PACT's own recommended rate d and margin s of the same eps (v3_analysis.py l.159 prescribe; P13 takes d, s, tau from ctx, v3_comparators.py l.227). Deployed map: on = (s >= lambda) & (d != a_std) (LamPolicy.fit, v3_analysis.py l.52-54), lambda chosen on the FULL calibration set (evaluate l.113; reported as lambda_hat l.119; deployed map kept at l.188-190). So d_index_cmp = d_index and margin_cmp = margin of DECISIONS.csv; no d_index_M / margin_M columns are needed.",
+ "extra_columns_in_DECISIONS_CMP": "q10_d, q50_d, q90_d = the fitted model's three quantile predictions at the cell's recommended rate (Q[i, d_i, 0..2]). They are fixed by the trained model (not by the calibration assignment) and are the only model output, beyond d / tau / margin, that the LTT-GREG surrogate needs (v3_core.ppi_terms reads Q only at [i, d_i]). Added so that the scorer can call the released ppi_terms in every re-draw.",
+ "design_only_candidate_check": {
+  "code": "v3_analysis.py l.152-153, l.157: n_fold = size of the smaller of the two evaluation folds of the calibration set; piA = per-rate design probability; cand, B, feas, label = v3_core.candidate_atoms(piA, a_std, eps - b_n, n_fold) (v3_core.py l.148-163, rule R6(c))",
+  "rule": "B = max over candidate lower rates of 1/pi. Feasible with all rates iff n_fold >= B/eps - 1; otherwise rates with pi < 0.1 are dropped and the test is repeated; if it still fails the label is 'certification infeasible by design' and feasible = False.",
+  "effect": "When feasible is False each of the three comparators returns lambda = +inf (defer all): the 'if ok else K.INF' branch of v3_analysis.py l.167 and l.178 and of v3_comparators.py l.230. N-PACT's own rule (V3-CRC, l.168) does not use this flag.",
+  "depends_on_assignment": false,
+  "note": "With pi = 0.2 for every rate, B = 5, so the check needs n_fold >= 49 at eps = 0.10 and n_fold >= 24 at eps = 0.20. The folds come from the cell-identity hash (v3_a12_runner hash_folds), so n_fold does not change in the re-draws.",
+  "FIELDS_CMP_column": "candidate_check_passed = 1 iff feasible is True"
+ },
+ "threshold_calls": {
+  "IPWCRC": {
+   "inputs": "h = v3_core.ht_terms(d, tau, A, Y, pi, a_std)  [h_i = 1{d_i != a_std} 1{A_i = d_i} 1{Y_i < tau_i} / pi_i(d_i); v3_core.py l.180-185]",
+   "call": "lambda = v3_core.crc(s, h, cal, B, eps) if feasible else +inf   [smallest grid lambda with (n Rhat(lambda) + B)/(n + 1) <= eps + 1e-12; n = calibration cells; Rhat = mean over calibration cells of 1{s >= lambda} h; grid = finite margins of calibration cells and +inf; v3_core.py l.188-207]",
+   "recomputed_in_each_redraw": "h from the re-drawn assignment A and the yields Y_i(A_i); then crc. B, feasible, d, tau, s unchanged."
+  },
+  "IIDCRC": {
+   "inputs": "complete cases obs = (A == d) | (d == a_std); h13 = 1{d != a_std} 1{A = d} 1{Y < tau} (unweighted)  [v3_comparators.py l.228-229]",
+   "call": "lambda = v3_core.crc(s, h13, cal & obs, 1.0, eps) if feasible else +inf   [v3_comparators.py l.230; B = 1; n = complete cases in the calibration set]",
+   "recomputed_in_each_redraw": "the whole released p13_policy(F, ctx) is rebuilt from the re-drawn A and Y (obs and h13 depend on A), then its choose(cal) is called."
+  },
+  "LTTGREG": {
+   "inputs": "h as for IPWCRC; f, g = v3_core.ppi_terms(Q, d, tau, A, pi, a_std)  [f_i = 1{d_i != a_std} Fhat_i(tau_i) from the (q10, q50, q90) fan at the recommended rate, v3_core.fan_cdf l.312-318; g_i = 1{A_i = d_i} f_i / pi_i(d_i); l.321-325]",
+   "call": "lambda = v3_core.ltt_ppi(s, h, f, g, cal, eps) if feasible else +inf   [fixed-sequence test from the largest finite margin downward; GREG / PPI++ estimate v3_core.greg_risk l.328-337; asymptotic normal p-value Phi((est - eps)/se); level delta = 0.10; stops at the first non-rejection; v3_core.py l.340-352]",
+   "recomputed_in_each_redraw": "h and g from the re-drawn A and Y (f is fixed by the model); then ltt_ppi."
+  }
+ },
+ "how_P13_enters_the_analyse_call": "P13 lives in the comparator registry. The comparator runner passes analyse the released registry v3_comparators.make_comparators({'skip': every registered name except P13}), so the only policy added to the released list (V3-CRC, V3-CRC-percell, IPW-CRC, V3-LTT, V3-LTT-GREG) is P13. Everything else in the analyse call is as in the frozen N-PACT run (same split, learner, b_n = 0, want_cov = False, want_frontier = False).",
+ "risk_quantity_scored": "The same as for N-PACT (INTERFACE_v1 section 5 and INTERFACE_v2): among calibration cells recommended a lower rate and not observed at it, the share that is prescribed by the method and has Y_i(d_i) < tau_i. This is not the quantity each comparator itself targets (IPW-CRC and LTT-GREG target the inverse-probability-weighted policy risk over all calibration cells; P13 the complete-case risk).",
+ "released_sha256": {
+  "v3_core.py": "8d22507c958a599a0308f2683537b5b531c311381c64781dacb76e8ae301531a",
+  "v3_analysis.py": "71cb093e3b6a31ae2091acadb2b349eda3112da9f161ae9601733913c4ae489d",
+  "v3_comparators.py": "641760dfc513675cfc82efba304eb453536e5e3453a3ba9a4cb9ae0017fc4706",
+  "v3_a12_export.py": "2700d065cfd6bf1725cd232debe77793d7d8fcc78717b6d512433125b2dccee5",
+  "v3_a12_infer.py": "ff81890a0dae3e1c8aef6269b2e7a5abd320a05a9df3605347519dac0256da95",
+  "v3_a12_decision.py": "8b1472b7ff23fa640033a5bd0d98972fe18eeaeaef533436d8d71b212f0158d6"
+ }
+}

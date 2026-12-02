@@ -1,0 +1,6 @@
+/outputs/
+__pycache__/
+*.pyc
+# unpacked on first use from the shipped .gz copies (scripts/_repo.py)
+npact/shared/fixtures/v3_generator/CONFIG_GRID.json
+npact/shared/fixtures/v3_generator/mdb_graphs/*.csv

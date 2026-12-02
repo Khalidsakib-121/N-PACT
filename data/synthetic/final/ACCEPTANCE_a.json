@@ -1,0 +1,142 @@
+{
+ "checks": {
+  "checksums": true,
+  "fields_108": true,
+  "equal_counts_per_rate": true,
+  "observed_equals_potential_at_assigned_rate": true,
+  "no_truth_column_in_observed": true,
+  "limited_loss80_ge_1p5_delta_every_field": true,
+  "surplus_oracle_saving_ge_20_every_field": true
+ },
+ "limited_loss80_over_delta_min": 1.8696788336063912,
+ "surplus_oracle_saving_min": 29.9,
+ "by_cell": [
+  {
+   "response": "heterogeneous",
+   "level": "high",
+   "n": 300,
+   "loss80_over_delta": 0.338,
+   "oracle_saving": 27.607
+  },
+  {
+   "response": "heterogeneous",
+   "level": "high",
+   "n": 600,
+   "loss80_over_delta": 0.314,
+   "oracle_saving": 26.925
+  },
+  {
+   "response": "heterogeneous",
+   "level": "high",
+   "n": 1200,
+   "loss80_over_delta": 0.316,
+   "oracle_saving": 26.251
+  },
+  {
+   "response": "heterogeneous",
+   "level": "low",
+   "n": 300,
+   "loss80_over_delta": 0.365,
+   "oracle_saving": 26.315
+  },
+  {
+   "response": "heterogeneous",
+   "level": "low",
+   "n": 600,
+   "loss80_over_delta": 0.365,
+   "oracle_saving": 26.132
+  },
+  {
+   "response": "heterogeneous",
+   "level": "low",
+   "n": 1200,
+   "loss80_over_delta": 0.32,
+   "oracle_saving": 25.512
+  },
+  {
+   "response": "limited",
+   "level": "high",
+   "n": 300,
+   "loss80_over_delta": 2.002,
+   "oracle_saving": 0.629
+  },
+  {
+   "response": "limited",
+   "level": "high",
+   "n": 600,
+   "loss80_over_delta": 1.992,
+   "oracle_saving": 0.701
+  },
+  {
+   "response": "limited",
+   "level": "high",
+   "n": 1200,
+   "loss80_over_delta": 2.078,
+   "oracle_saving": 0.205
+  },
+  {
+   "response": "limited",
+   "level": "low",
+   "n": 300,
+   "loss80_over_delta": 2.098,
+   "oracle_saving": 0.029
+  },
+  {
+   "response": "limited",
+   "level": "low",
+   "n": 600,
+   "loss80_over_delta": 2.092,
+   "oracle_saving": 0.096
+  },
+  {
+   "response": "limited",
+   "level": "low",
+   "n": 1200,
+   "loss80_over_delta": 2.045,
+   "oracle_saving": 0.558
+  },
+  {
+   "response": "surplus",
+   "level": "high",
+   "n": 300,
+   "loss80_over_delta": 0.128,
+   "oracle_saving": 33.911
+  },
+  {
+   "response": "surplus",
+   "level": "high",
+   "n": 600,
+   "loss80_over_delta": 0.134,
+   "oracle_saving": 34.967
+  },
+  {
+   "response": "surplus",
+   "level": "high",
+   "n": 1200,
+   "loss80_over_delta": 0.138,
+   "oracle_saving": 34.43
+  },
+  {
+   "response": "surplus",
+   "level": "low",
+   "n": 300,
+   "loss80_over_delta": 0.126,
+   "oracle_saving": 34.822
+  },
+  {
+   "response": "surplus",
+   "level": "low",
+   "n": 600,
+   "loss80_over_delta": 0.139,
+   "oracle_saving": 34.527
+  },
+  {
+   "response": "surplus",
+   "level": "low",
+   "n": 1200,
+   "loss80_over_delta": 0.121,
+   "oracle_saving": 35.46
+  }
+ ],
+ "accepted": true
+}

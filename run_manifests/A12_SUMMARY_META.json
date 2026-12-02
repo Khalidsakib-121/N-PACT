@@ -1,0 +1,9 @@
+{
+ "files": {
+  "A12_RISK_UTILITY.csv": "1ae586cd203e580a4a7516f0d7f4e8debc12dfa864164e187495fb9c3224decc",
+  "A12_PAIRED_EO.csv": "17437e8eeb98c22e1be1b3b3d3acf1f5ff79e135ec5f1954e58ed55be07588c3",
+  "A12_PAIRED_EO_CLUSTERS.csv": "d1a4a904be9a0b5c215eecbe66451631e99b10401661493e513b33902637c9fd",
+  "A12_VALUE_OF_IMAGERY.csv": "8e1bc70aef5b065a3dfea4c9ef7ddc24502ff903515025f066cf11366acd1e93"
+ },
+ "conventions": "R4 / A12 SUMMARISER (schema draft rev 2; prepared before the freeze; tested on MOCK rows only). Reads v3_a12_runner raw rows.\nConventions (DEV-R4-8b / A12): validity estimand R_cert = true_fail_unobs with an EMPTY target counted as 0; per configuration\nrisk_hi = mean + 1.96 sd / sqrt(R); meets_criterion iff risk_hi <= eps + 0.01; N saved over CAL (true_n_saved_cal) and the primary M1\nendpoint n_saved_cert (v3_a12_endpoints); paired differences per world, cluster-robust 95% CI with clusters = geometry x rep (CR1,\nG / (G - 1)); p_raw two-sided normal; Holm over the declared family. ONE finite filter is applied before both the paired summary row\nand its cluster file; asserted identities: mean_diff = sum_c n_c diff_c / sum_c n_c, sum_c n_c = n_worlds, n_clusters = #rows, n_c >= 1.\n"
+}

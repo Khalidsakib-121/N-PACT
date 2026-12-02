@@ -1,0 +1,29 @@
+{
+ "source": "minedosebench_true_graph_180m.csv",
+ "source_sha256": "81d6aacde8f88e964f78f1d0ae6d7ddb74658b7964376b253df30b608b8fdb30",
+ "resolution_m": 180,
+ "coords": "grid index x 180 m (translated EPSG:9473 lattice)",
+ "contiguity": "queen, undirected",
+ "mines": {
+  "52D9": {
+   "n_nodes": 1372,
+   "n_edges": 5132
+  },
+  "683E": {
+   "n_nodes": 2356,
+   "n_edges": 8694
+  },
+  "6D7C": {
+   "n_nodes": 1902,
+   "n_edges": 7127
+  },
+  "85D8": {
+   "n_nodes": 1109,
+   "n_edges": 4014
+  },
+  "B0CF": {
+   "n_nodes": 544,
+   "n_edges": 1957
+  }
+ }
+}

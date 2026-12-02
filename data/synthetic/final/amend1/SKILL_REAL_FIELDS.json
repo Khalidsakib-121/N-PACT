@@ -1,0 +1,187 @@
+{
+ "purpose": "Amendment 1 A1.3: the real field-years entering the predictive-skill measure. Written BEFORE any R^2 was computed (names, cell and rate counts, sources only).",
+ "covariates_R4SET9": [
+  "elev_m",
+  "slope_deg",
+  "northness",
+  "eastness",
+  "ndvi_pre_median",
+  "ls_ndvi_pre_median",
+  "prevseason_peak_ndvi",
+  "prev_yield_median"
+ ],
+ "field_years": {
+  "sec1west_2016": {
+   "group": "R4SET9_export",
+   "in_A1_3_rule": true,
+   "n_cells_in_table": 115,
+   "n_cells_with_yield": 115,
+   "n_rates": 5,
+   "rate_column": "rate_std",
+   "yield_unit": "bu/ac",
+   "cells_used": "all cells of the development pool table (v3_realdata.cell_table 'all', cells with a yield)",
+   "source": [
+    "runs/a12/v4_real_export/TRAIN_POOL_DEV_R4SET9.csv",
+    "runs/a12/v4_real_export/TRAIN_POOL_DEV_YIELD.csv"
+   ],
+   "covariates_absent_in_source": [],
+   "covariates_all_missing_in_used_cells": []
+  },
+  "sec35middle_2018": {
+   "group": "R4SET9_export",
+   "in_A1_3_rule": true,
+   "n_cells_in_table": 65,
+   "n_cells_with_yield": 65,
+   "n_rates": 5,
+   "rate_column": "rate_std",
+   "yield_unit": "bu/ac",
+   "cells_used": "all cells of the development pool table (v3_realdata.cell_table 'all', cells with a yield)",
+   "source": [
+    "runs/a12/v4_real_export/TRAIN_POOL_DEV_R4SET9.csv",
+    "runs/a12/v4_real_export/TRAIN_POOL_DEV_YIELD.csv"
+   ],
+   "covariates_absent_in_source": [],
+   "covariates_all_missing_in_used_cells": []
+  },
+  "sec1west_2019": {
+   "group": "R4SET9_export",
+   "in_A1_3_rule": true,
+   "n_cells_in_table": 68,
+   "n_cells_with_yield": 68,
+   "n_rates": 5,
+   "rate_column": "rate_std",
+   "yield_unit": "bu/ac",
+   "cells_used": "all cells of the development pool table (v3_realdata.cell_table 'all', cells with a yield)",
+   "source": [
+    "runs/a12/v4_real_export/TRAIN_POOL_DEV_R4SET9.csv",
+    "runs/a12/v4_real_export/TRAIN_POOL_DEV_YIELD.csv"
+   ],
+   "covariates_absent_in_source": [],
+   "covariates_all_missing_in_used_cells": []
+  },
+  "sec1east_2017": {
+   "group": "R4SET9_export",
+   "in_A1_3_rule": true,
+   "n_cells_in_table": 121,
+   "n_cells_with_yield": 121,
+   "n_rates": 6,
+   "rate_column": "rate_std",
+   "yield_unit": "bu/ac",
+   "cells_used": "all cells of the development pool table (v3_realdata.cell_table 'all', cells with a yield)",
+   "source": [
+    "runs/a12/v4_real_export/TRAIN_POOL_DEV_R4SET9.csv",
+    "runs/a12/v4_real_export/TRAIN_POOL_DEV_YIELD.csv"
+   ],
+   "covariates_absent_in_source": [],
+   "covariates_all_missing_in_used_cells": []
+  },
+  "henrys_2018": {
+   "group": "R4SET9_export",
+   "in_A1_3_rule": true,
+   "n_cells_in_table": 112,
+   "n_cells_with_yield": 112,
+   "n_rates": 5,
+   "rate_column": "rate_std",
+   "yield_unit": "bu/ac",
+   "cells_used": "the 112-cell analysis region of the paper (H18_REGION_112.csv)",
+   "source": [
+    "runs/a12/v4_real_export/H18_COV_R4SET9.csv",
+    "runs/a12/v4_real_export/H18_REGION_112.csv",
+    "runs/a12/henrys2018_prep/H18_OUT_112.csv"
+   ],
+   "covariates_absent_in_source": [],
+   "covariates_all_missing_in_used_cells": [
+    "ndvi_pre_median"
+   ]
+  },
+  "henrys_2016": {
+   "group": "v3_cell_table",
+   "in_A1_3_rule": false,
+   "n_cells_in_table": 192,
+   "n_cells_with_yield": 150,
+   "n_rates": 5,
+   "rate_column": "rate_kg_ha (atom_lbsN x 1.12085)",
+   "yield_unit": "bu/ac",
+   "cells_used": "v3_realdata.cell_table(fy, 'A3', 'yield_bu_ac'): keepF2 cells in the A3 design-stable core (the v3 real-data analysis region)",
+   "source": [
+    "runs/design_cells/V3_CELLS.csv",
+    "runs/a2_checks/V3_ANALYSIS_REGION_A3.csv",
+    "runs/covariates/COV_henrys_2016.csv",
+    "runs/covariates/LS_henrys_2016.csv",
+    "runs/outcomes/OUT_henrys_2016.csv",
+    "runs/design_cells/V3_CELLS_ATOMS.csv"
+   ],
+   "covariates_absent_in_source": [
+    "ndvi_pre_median",
+    "prev_yield_median"
+   ],
+   "covariates_all_missing_in_used_cells": [
+    "ndvi_pre_median",
+    "prev_yield_median"
+   ]
+  },
+  "sec35middle_2016": {
+   "group": "v3_cell_table",
+   "in_A1_3_rule": false,
+   "n_cells_in_table": 9,
+   "n_cells_with_yield": 9,
+   "n_rates": 4,
+   "rate_column": "rate_kg_ha (atom_lbsN x 1.12085)",
+   "yield_unit": "bu/ac",
+   "cells_used": "v3_realdata.cell_table(fy, 'A3', 'yield_bu_ac'): keepF2 cells in the A3 design-stable core (the v3 real-data analysis region)",
+   "source": [
+    "runs/design_cells/V3_CELLS.csv",
+    "runs/a2_checks/V3_ANALYSIS_REGION_A3.csv",
+    "runs/covariates/COV_sec35middle_2016.csv",
+    "runs/covariates/LS_sec35middle_2016.csv",
+    "runs/outcomes/OUT_sec35middle_2016.csv",
+    "runs/design_cells/V3_CELLS_ATOMS.csv"
+   ],
+   "covariates_absent_in_source": [
+    "prev_yield_median"
+   ],
+   "covariates_all_missing_in_used_cells": [
+    "prev_yield_median"
+   ]
+  },
+  "sec1east_2019": {
+   "group": "v3_cell_table",
+   "in_A1_3_rule": false,
+   "n_cells_in_table": 152,
+   "n_cells_with_yield": 152,
+   "n_rates": 11,
+   "rate_column": "rate_kg_ha (atom_lbsN x 1.12085)",
+   "yield_unit": "bu/ac",
+   "cells_used": "v3_realdata.cell_table(fy, 'A3', 'yield_bu_ac'): keepF2 cells in the A3 design-stable core (the v3 real-data analysis region)",
+   "source": [
+    "runs/design_cells/V3_CELLS.csv",
+    "runs/a2_checks/V3_ANALYSIS_REGION_A3.csv",
+    "runs/covariates/COV_sec1east_2019.csv",
+    "runs/covariates/LS_sec1east_2019.csv",
+    "runs/outcomes/OUT_sec1east_2019.csv",
+    "runs/design_cells/V3_CELLS_ATOMS.csv"
+   ],
+   "covariates_absent_in_source": [
+    "prev_yield_median"
+   ],
+   "covariates_all_missing_in_used_cells": [
+    "prev_yield_median"
+   ]
+  }
+ },
+ "not_listed": {
+  "millview_2019": "covariate table exists (runs/covariates/COV_millview_2019.csv) but the project holds no cell yield table (no runs/outcomes/OUT_millview_2019.csv)"
+ },
+ "reading": "Two groups. R4SET9_export: the project's own R4SET9 tables hold all eight columns; these field-years form the A1.3 set (in_A1_3_rule = true). v3_cell_table: no R4SET9 export exists; the table is assembled by the released v3_realdata.cell_table rule, and one or two of the eight covariates are absent from the project's source tables (named per field-year), so these field-years are OUTSIDE the A1.3 rule (in_A1_3_rule = false); they are computed with the absent columns entirely missing and reported separately as context, never pooled.",
+ "dev_root": "<archive>\\06_evaluation\\v3",
+ "script_sha256": "6bb069a5b261f5ab9fb41b5eb87df5c3bbb5d934a5a2475c3d2199291d0e754d",
+ "source_sha256": {
+  "a12/v4_real_export/TRAIN_POOL_DEV_R4SET9.csv": "3c701f27d1686f44e02bf9232205013afccc04dff37fd8a6db7e1f821cb40379",
+  "a12/v4_real_export/TRAIN_POOL_DEV_YIELD.csv": "f51aead10b187e50e871f8ec8ea1e07de06893fe29b41081ffb2fad1c1439401",
+  "a12/v4_real_export/H18_COV_R4SET9.csv": "4b2bba3d92c77731005e7a64dc7bd00731f95ccdeffa17e60f029ee6240a7fcc",
+  "a12/v4_real_export/H18_REGION_112.csv": "27208621cdf58cc2c41aaa0141f2d5f0bdcd80cba9dafcaeebbc92e1c4e574a6",
+  "a12/henrys2018_prep/H18_OUT_112.csv": "b152cbd67d16c9289a3083f486fb896b82b0f09a37d04b9cf095666c9f4e908d",
+  "design_cells/V3_CELLS.csv": "3f35c774a3e1ec8f8220f80faadc715ed2ea5be953b1215527fe0048f8639eb7",
+  "a2_checks/V3_ANALYSIS_REGION_A3.csv": "b47feccf17f2a3f84ef466d9e994ca87b3dc8b65e54b7129cc025d49361745df"
+ }
+}

@@ -1,0 +1,487 @@
+{
+ "what": "Paired savings of N-PACT rule (3) minus the random budget rule B0r, eps=0.20, candidate check off; POST HOC, EXPLORATORY, NOT BLIND (EVID_SPEC.md)",
+ "sign": "D = rule (3) minus budget; positive favours N-PACT; kg N/ha over all calibration cells",
+ "config_groups": {
+  "C0": {
+   "definition": "p=0",
+   "n_configs": 36,
+   "by_design": {
+    "D1": 0,
+    "D2": 0,
+    "D3": 12,
+    "D4": 12,
+    "D5": 12
+   },
+   "n_worlds": 18000,
+   "share_worlds_rule3_prescribes": 0.0,
+   "N_rule3": {
+    "pt": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "G": 3000
+   },
+   "N_budget": {
+    "pt": 5.906898900884662,
+    "lo": 5.8380398098486195,
+    "hi": 5.9757579919207044,
+    "G": 3000
+   },
+   "D": {
+    "pt": -5.906898900884662,
+    "lo": -5.9757579919207044,
+    "hi": -5.8380398098486195,
+    "G": 3000
+   },
+   "contribution": {
+    "pt": -3.5441393405307964,
+    "lo": -3.5854547951524216,
+    "hi": -3.502823885909171,
+    "G": 3000
+   },
+   "D_world_mean": -5.906898900884661,
+   "N_rule3_world_mean": 0.0,
+   "N_budget_world_mean": 5.906898900884661,
+   "cfg_npact_more": 0,
+   "cfg_budget_more": 24,
+   "cfg_contains_0": 12,
+   "cfg_rule3_prescribes": 0
+  },
+  "C1": {
+   "definition": "0<p<0.5",
+   "n_configs": 4,
+   "by_design": {
+    "D1": 2,
+    "D2": 2,
+    "D3": 0,
+    "D4": 0,
+    "D5": 0
+   },
+   "n_worlds": 2000,
+   "share_worlds_rule3_prescribes": 0.143,
+   "N_rule3": {
+    "pt": 3.833430994606267,
+    "lo": 3.3817260434077188,
+    "hi": 4.285135945804815,
+    "G": 500
+   },
+   "N_budget": {
+    "pt": 12.889840269242779,
+    "lo": 12.660787037790232,
+    "hi": 13.118893500695325,
+    "G": 500
+   },
+   "D": {
+    "pt": -9.056409274636513,
+    "lo": -9.583413056122431,
+    "hi": -8.529405493150595,
+    "G": 500
+   },
+   "contribution": {
+    "pt": -0.6037606183091008,
+    "lo": -0.6634586321803978,
+    "hi": -0.5440626044378037,
+    "G": 3000
+   },
+   "D_world_mean": -9.056409274636513,
+   "N_rule3_world_mean": 3.8334309946062666,
+   "N_budget_world_mean": 12.88984026924278,
+   "cfg_npact_more": 0,
+   "cfg_budget_more": 2,
+   "cfg_contains_0": 2,
+   "cfg_rule3_prescribes": 4
+  },
+  "C2": {
+   "definition": "0.5<=p<1",
+   "n_configs": 20,
+   "by_design": {
+    "D1": 10,
+    "D2": 10,
+    "D3": 0,
+    "D4": 0,
+    "D5": 0
+   },
+   "n_worlds": 10000,
+   "share_worlds_rule3_prescribes": 0.7524,
+   "N_rule3": {
+    "pt": 13.722274296157144,
+    "lo": 13.456785641394546,
+    "hi": 13.987762950919741,
+    "G": 2500
+   },
+   "N_budget": {
+    "pt": 8.067554050042663,
+    "lo": 7.980333185633214,
+    "hi": 8.154774914452112,
+    "G": 2500
+   },
+   "D": {
+    "pt": 5.654720246114478,
+    "lo": 5.3879284849532185,
+    "hi": 5.921512007275738,
+    "G": 2500
+   },
+   "contribution": {
+    "pt": 1.8849067487048263,
+    "lo": 1.7910037991285568,
+    "hi": 1.9788096982810959,
+    "G": 3000
+   },
+   "D_world_mean": 5.654720246114478,
+   "N_rule3_world_mean": 13.72227429615714,
+   "N_budget_world_mean": 8.067554050042663,
+   "cfg_npact_more": 18,
+   "cfg_budget_more": 1,
+   "cfg_contains_0": 1,
+   "cfg_rule3_prescribes": 20
+  },
+  "C3": {
+   "definition": "p=1",
+   "n_configs": 0,
+   "by_design": {
+    "D1": 0,
+    "D2": 0,
+    "D3": 0,
+    "D4": 0,
+    "D5": 0
+   },
+   "n_worlds": 0,
+   "empty": true
+  },
+  "not computable": {
+   "definition": "no stored cells",
+   "n_configs": 0,
+   "by_design": {
+    "D1": 0,
+    "D2": 0,
+    "D3": 0,
+    "D4": 0,
+    "D5": 0
+   },
+   "n_worlds": 0,
+   "empty": true
+  }
+ },
+ "two_way": {
+  "p<0.5": {
+   "n_configs": 40,
+   "by_design": {
+    "D1": 2,
+    "D2": 2,
+    "D3": 12,
+    "D4": 12,
+    "D5": 12
+   },
+   "n_worlds": 20000,
+   "share_worlds_rule3_prescribes": 0.0143,
+   "N_rule3": {
+    "pt": 0.25556206630708445,
+    "lo": 0.21922620502507678,
+    "hi": 0.2918979275890921,
+    "G": 3000
+   },
+   "N_budget": {
+    "pt": 6.191209719952079,
+    "lo": 6.107369997904532,
+    "hi": 6.275049441999626,
+    "G": 3000
+   },
+   "D": {
+    "pt": -5.935647653644996,
+    "lo": -6.011134195749724,
+    "hi": -5.860161111540268,
+    "G": 3000
+   },
+   "contribution": {
+    "pt": -4.147899958839898,
+    "lo": -4.235908763880332,
+    "hi": -4.059891153799464,
+    "G": 3000
+   },
+   "D_world_mean": -6.2218499382598464,
+   "N_rule3_world_mean": 0.3833430994606267,
+   "N_budget_world_mean": 6.605193037720473,
+   "cfg_npact_more": 0,
+   "cfg_budget_more": 26,
+   "cfg_contains_0": 14,
+   "cfg_rule3_prescribes": 4
+  },
+  "p>=0.5": {
+   "n_configs": 20,
+   "by_design": {
+    "D1": 10,
+    "D2": 10,
+    "D3": 0,
+    "D4": 0,
+    "D5": 0
+   },
+   "n_worlds": 10000,
+   "share_worlds_rule3_prescribes": 0.7524,
+   "N_rule3": {
+    "pt": 13.722274296157144,
+    "lo": 13.456785641394546,
+    "hi": 13.987762950919741,
+    "G": 2500
+   },
+   "N_budget": {
+    "pt": 8.067554050042663,
+    "lo": 7.980333185633214,
+    "hi": 8.154774914452112,
+    "G": 2500
+   },
+   "D": {
+    "pt": 5.654720246114478,
+    "lo": 5.3879284849532185,
+    "hi": 5.921512007275738,
+    "G": 2500
+   },
+   "contribution": {
+    "pt": 1.8849067487048263,
+    "lo": 1.7910037991285568,
+    "hi": 1.9788096982810959,
+    "G": 3000
+   },
+   "D_world_mean": 5.654720246114478,
+   "N_rule3_world_mean": 13.72227429615714,
+   "N_budget_world_mean": 8.067554050042663,
+   "cfg_npact_more": 18,
+   "cfg_budget_more": 1,
+   "cfg_contains_0": 1,
+   "cfg_rule3_prescribes": 20
+  }
+ },
+ "world_groups_stored_reps": {
+  "all stored": {
+   "n_configs": 60,
+   "by_design": {
+    "D1": 12,
+    "D2": 12,
+    "D3": 12,
+    "D4": 12,
+    "D5": 12
+   },
+   "n_worlds": 3000,
+   "share_worlds_rule3_prescribes": 0.259,
+   "N_rule3": {
+    "pt": 4.884374745856393,
+    "lo": 4.534911164368809,
+    "hi": 5.233838327343976,
+    "G": 300
+   },
+   "N_budget": {
+    "pt": 6.988791884094391,
+    "lo": 6.773686876675665,
+    "hi": 7.203896891513116,
+    "G": 300
+   },
+   "D": {
+    "pt": -2.104417138237997,
+    "lo": -2.5702416175552716,
+    "hi": -1.638592658920722,
+    "G": 300
+   },
+   "contribution": {
+    "pt": -2.104417138237997,
+    "lo": -2.5702416175552716,
+    "hi": -1.638592658920722,
+    "G": 300
+   },
+   "D_world_mean": -2.1044171382379973,
+   "N_rule3_world_mean": 4.884374745856394,
+   "N_budget_world_mean": 6.98879188409439
+  },
+  "FEASIBLE": {
+   "n_configs": 24,
+   "by_design": {
+    "D1": 12,
+    "D2": 12,
+    "D3": 0,
+    "D4": 0,
+    "D5": 0
+   },
+   "n_worlds": 867,
+   "share_worlds_rule3_prescribes": 0.8961937716262975,
+   "N_rule3": {
+    "pt": 16.457402305270847,
+    "lo": 15.41001539115208,
+    "hi": 17.504789219389615,
+    "G": 294
+   },
+   "N_budget": {
+    "pt": 9.0115723487876,
+    "lo": 8.590838609342114,
+    "hi": 9.432306088233087,
+    "G": 294
+   },
+   "D": {
+    "pt": 7.4458299564832435,
+    "lo": 6.250400166292602,
+    "hi": 8.641259746673885,
+    "G": 294
+   },
+   "contribution": {
+    "pt": 2.3444585958363238,
+    "lo": 2.022532340919113,
+    "hi": 2.6663848507535346,
+    "G": 300
+   },
+   "D_world_mean": 8.112313480402504,
+   "N_rule3_world_mean": 16.900950677703786,
+   "N_budget_world_mean": 8.788637197301279
+  },
+  "INFEASIBLE": {
+   "n_configs": 48,
+   "by_design": {
+    "D1": 12,
+    "D2": 12,
+    "D3": 12,
+    "D4": 0,
+    "D5": 12
+   },
+   "n_worlds": 1449,
+   "share_worlds_rule3_prescribes": 0.0,
+   "N_rule3": {
+    "pt": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "G": 300
+   },
+   "N_budget": {
+    "pt": 9.045164975866177,
+    "lo": 8.703744944979997,
+    "hi": 9.386585006752357,
+    "G": 300
+   },
+   "D": {
+    "pt": -9.045164975866177,
+    "lo": -9.386585006752357,
+    "hi": -8.703744944979997,
+    "G": 300
+   },
+   "contribution": {
+    "pt": -4.448875734074321,
+    "lo": -4.684056148278734,
+    "hi": -4.213695319869907,
+    "G": 300
+   },
+   "D_world_mean": -9.210922844874371,
+   "N_rule3_world_mean": 0.0,
+   "N_budget_world_mean": 9.210922844874371
+  },
+  "EMPTY": {
+   "n_configs": 41,
+   "by_design": {
+    "D1": 9,
+    "D2": 8,
+    "D3": 6,
+    "D4": 12,
+    "D5": 6
+   },
+   "n_worlds": 684,
+   "share_worlds_rule3_prescribes": 0.0,
+   "N_rule3": {
+    "pt": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "G": 300
+   },
+   "N_budget": {
+    "pt": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "G": 300
+   },
+   "D": {
+    "pt": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "G": 300
+   },
+   "contribution": {
+    "pt": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "G": 300
+   },
+   "D_world_mean": 0.0,
+   "N_rule3_world_mean": 0.0,
+   "N_budget_world_mean": 0.0
+  }
+ },
+ "pooled": {
+  "n_configs": 60,
+  "by_design": {
+   "D1": 12,
+   "D2": 12,
+   "D3": 12,
+   "D4": 12,
+   "D5": 12
+  },
+  "n_worlds": 30000,
+  "share_worlds_rule3_prescribes": 0.26033333333333336,
+  "N_rule3": {
+   "pt": 4.829653498359464,
+   "lo": 4.722335055565888,
+   "hi": 4.936971941153041,
+   "G": 3000
+  },
+  "N_budget": {
+   "pt": 7.092646708494536,
+   "lo": 7.022834428525084,
+   "hi": 7.162458988463988,
+   "G": 3000
+  },
+  "D": {
+   "pt": -2.2629932101350714,
+   "lo": -2.409050435388134,
+   "hi": -2.1169359848820086,
+   "G": 3000
+  },
+  "contribution": {
+   "pt": -2.262993210135071,
+   "lo": -2.4090504353881337,
+   "hi": -2.116935984882008,
+   "G": 3000
+  },
+  "D_world_mean": -2.262993210135071,
+  "N_rule3_world_mean": 4.829653498359465,
+  "N_budget_world_mean": 7.092646708494535,
+  "cfg_npact_more": 18,
+  "cfg_budget_more": 27,
+  "cfg_contains_0": 15,
+  "cfg_rule3_prescribes": 24
+ },
+ "checks": {
+  "input_hashes": "equal to the specification",
+  "worlds": {
+   "configs": 60,
+   "reps": [
+    1000,
+    1499
+   ],
+   "n": 30000,
+   "stored_cells_worlds": 3000,
+   "stored_cells_reps": [
+    1000,
+    1049
+   ],
+   "configs_with_stored_cells": 60,
+   "stored_worlds_per_config": [
+    50
+   ]
+  },
+  "u_plus_mismatch_worlds": 0,
+  "rule3_prescribes_eligible_in_infeasible_or_empty_worlds": 0,
+  "rule3_saving_nonzero_in_infeasible_or_empty_worlds": 0,
+  "pooled": {
+   "rule3": 4.83,
+   "budget": 7.09,
+   "D": -2.26
+  },
+  "max_abs_diff_vs_Y1_SUMMARY": 0.0,
+  "max_abs_diff_per_config_D_vs_Y1_SUMMARY": 0.0,
+  "prescribing_configs": 24,
+  "of_those_npact_more_t_interval": 18,
+  "contribution_sum_minus_pooled_D": 4.440892098500626e-16
+ },
+ "spec_sha256": "388dfb819f8bbe0bf366614e9167041f1b2e80fc0c7386691bbcece7d83f0df2"
+}

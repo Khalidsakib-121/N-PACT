@@ -1,0 +1,386 @@
+config,geometry,design,knob,rule,coverage,reason_code,R_mean_e0.1,upper95_e0.1,upper95_within_eps_e0.1,ever_prescribes_e0.1,rule3_upper95_e0.1,R_mean_e0.2,upper95_e0.2,upper95_within_eps_e0.2,ever_prescribes_e0.2,rule3_upper95_e0.2
+A-field:sec1east_2017|D1|K0_base,A-field:sec1east_2017,D1,K0_base,rule (3),covered by Theorem 1,T1_BASE,0.015217951664600738,0.0191596338295189,True,True,0.0191596338295189,0.0886882420143377,0.09758049927621484,True,True,0.09758049927621484
+A-field:sec1east_2017|D1|K10_binary_candidates,A-field:sec1east_2017,D1,K10_binary_candidates,rule (3),covered by Theorem 1,T1_BASE,0.05508130263666748,0.06099666789180905,True,True,0.06099666789180905,0.14541904469493153,0.1544877858777649,True,True,0.1544877858777649
+A-field:sec1east_2017|D1|K11_no_room,A-field:sec1east_2017,D1,K11_no_room,rule (3),covered by Theorem 1,T1_BASE,0.02565955113102933,0.03462175172368878,True,True,0.03462175172368878,0.09879773648052623,0.11493768933094398,True,True,0.11493768933094398
+A-field:sec1east_2017|D1|K1_dep_iid,A-field:sec1east_2017,D1,K1_dep_iid,rule (3),covered by Theorem 1,T1_BASE,0.018359536945987295,0.02627691217877114,True,True,0.02627691217877114,0.08621956200731588,0.1009228091700595,True,True,0.1009228091700595
+A-field:sec1east_2017|D1|K2_dep_high,A-field:sec1east_2017,D1,K2_dep_high,rule (3),covered by Theorem 1,T1_BASE,0.014405558739334577,0.02044317409030211,True,True,0.02044317409030211,0.10382617369257086,0.11978361816283142,True,True,0.11978361816283142
+A-field:sec1east_2017|D1|K3_hetero_dose,A-field:sec1east_2017,D1,K3_hetero_dose,rule (3),covered by Theorem 1,T1_BASE,0.010181101656448067,0.014391253906041682,True,True,0.014391253906041682,0.08016521962547138,0.09364331634714561,True,True,0.09364331634714561
+A-field:sec1east_2017|D1|K4_family_lp,A-field:sec1east_2017,D1,K4_family_lp,rule (3),covered by Theorem 1,T1_BASE,0.014075170304844611,0.020032340057633293,True,True,0.020032340057633293,0.085805055129156,0.1004880139671654,True,True,0.1004880139671654
+A-field:sec1east_2017|D1|K5_family_mitscherlich,A-field:sec1east_2017,D1,K5_family_mitscherlich,rule (3),covered by Theorem 1,T1_BASE,0.014166816360065395,0.020000472310747516,True,True,0.020000472310747516,0.08332648031662782,0.09647721123047028,True,True,0.09647721123047028
+A-field:sec1east_2017|D1|K6_family_qp_decline,A-field:sec1east_2017,D1,K6_family_qp_decline,rule (3),covered by Theorem 1,T1_BASE,0.01565390253663073,0.022641576846485167,True,True,0.022641576846485167,0.10177923045967219,0.1172218195649431,True,True,0.1172218195649431
+A-field:sec1east_2017|D1|K7_interference,A-field:sec1east_2017,D1,K7_interference,rule (3),covered by neither,N_K7,0.005664252561736487,0.009368869174278018,True,True,0.009368869174278018,0.0690030421105351,0.08139536101803105,True,True,0.08139536101803105
+A-field:sec1east_2017|D1|K9_wrong_pi,A-field:sec1east_2017,D1,K9_wrong_pi,rule (3),covered by Theorem 1,T1_K9_D1,0.022753875455126672,0.031012899760073542,True,True,0.031012899760073542,0.09977933942146315,0.11451589302654037,True,True,0.11451589302654037
+A-field:sec1east_2017|D2|K0_base,A-field:sec1east_2017,D2,K0_base,rule (3),covered by Theorem 1,T1_BASE,0.015947823315696122,0.019804093059843816,True,True,0.019804093059843816,0.09401523356555955,0.10278680567232952,True,True,0.10278680567232952
+A-field:sec1east_2017|D2|K10_binary_candidates,A-field:sec1east_2017,D2,K10_binary_candidates,rule (3),covered by Theorem 1,T1_BASE,0.06341785770091143,0.06976002974808133,True,True,0.06976002974808133,0.15379884813896147,0.16282903444947586,True,True,0.16282903444947586
+A-field:sec1east_2017|D2|K11_no_room,A-field:sec1east_2017,D2,K11_no_room,rule (3),covered by Theorem 1,T1_BASE,0.02684113160384729,0.03436212601469052,True,True,0.03436212601469052,0.09855347368832769,0.11363359345554362,True,True,0.11363359345554362
+A-field:sec1east_2017|D2|K1_dep_iid,A-field:sec1east_2017,D2,K1_dep_iid,rule (3),covered by Theorem 1,T1_BASE,0.012522948648622944,0.017731159512265872,True,True,0.017731159512265872,0.09690380041695601,0.11034276042196337,True,True,0.11034276042196337
+A-field:sec1east_2017|D2|K2_dep_high,A-field:sec1east_2017,D2,K2_dep_high,rule (3),covered by Theorem 1,T1_BASE,0.013495961608588453,0.018494658433263464,True,True,0.018494658433263464,0.10165977655268098,0.1167625513056467,True,True,0.1167625513056467
+A-field:sec1east_2017|D2|K3_hetero_dose,A-field:sec1east_2017,D2,K3_hetero_dose,rule (3),covered by Theorem 1,T1_BASE,0.011309700998825556,0.015707685176024416,True,True,0.015707685176024416,0.08699525845249917,0.10027162019388777,True,True,0.10027162019388777
+A-field:sec1east_2017|D2|K4_family_lp,A-field:sec1east_2017,D2,K4_family_lp,rule (3),covered by Theorem 1,T1_BASE,0.020908030592191155,0.027302870844763835,True,True,0.027302870844763835,0.10246736673018393,0.11799743818739443,True,True,0.11799743818739443
+A-field:sec1east_2017|D2|K5_family_mitscherlich,A-field:sec1east_2017,D2,K5_family_mitscherlich,rule (3),covered by Theorem 1,T1_BASE,0.010414729113265228,0.014837224557642689,True,True,0.014837224557642689,0.07559438743549275,0.08815857263438538,True,True,0.08815857263438538
+A-field:sec1east_2017|D2|K6_family_qp_decline,A-field:sec1east_2017,D2,K6_family_qp_decline,rule (3),covered by Theorem 1,T1_BASE,0.01901673861645732,0.02545036678030327,True,True,0.02545036678030327,0.10024608519021658,0.11463604964506997,True,True,0.11463604964506997
+A-field:sec1east_2017|D2|K7_interference,A-field:sec1east_2017,D2,K7_interference,rule (3),covered by neither,N_K7,0.00890569339093093,0.014824832800115996,True,True,0.014824832800115996,0.08269915031457188,0.09786463033634676,True,True,0.09786463033634676
+A-field:sec1east_2017|D2|K9_wrong_pi,A-field:sec1east_2017,D2,K9_wrong_pi,rule (3),covered by Theorem 1,T1_K9_D2,0.018356572132227016,0.025662931928679234,True,True,0.025662931928679234,0.09326130334239792,0.10695294809231043,True,True,0.10695294809231043
+A-field:sec1east_2017|D3|K0_base,A-field:sec1east_2017,D3,K0_base,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1east_2017|D3|K10_binary_candidates,A-field:sec1east_2017,D3,K10_binary_candidates,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1east_2017|D3|K11_no_room,A-field:sec1east_2017,D3,K11_no_room,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1east_2017|D3|K1_dep_iid,A-field:sec1east_2017,D3,K1_dep_iid,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1east_2017|D3|K2_dep_high,A-field:sec1east_2017,D3,K2_dep_high,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1east_2017|D3|K3_hetero_dose,A-field:sec1east_2017,D3,K3_hetero_dose,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1east_2017|D3|K4_family_lp,A-field:sec1east_2017,D3,K4_family_lp,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1east_2017|D3|K5_family_mitscherlich,A-field:sec1east_2017,D3,K5_family_mitscherlich,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1east_2017|D3|K6_family_qp_decline,A-field:sec1east_2017,D3,K6_family_qp_decline,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1east_2017|D3|K7_interference,A-field:sec1east_2017,D3,K7_interference,rule (3),covered by neither,N_K7,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1east_2017|D3|K9_wrong_pi,A-field:sec1east_2017,D3,K9_wrong_pi,rule (3),covered by neither,N_K9_STRATA,0.013265214862479145,0.018861910915382203,True,True,0.018861910915382203,0.08884611602062574,0.10234979431847953,True,True,0.10234979431847953
+A-field:sec1east_2017|D4|K0_base,A-field:sec1east_2017,D4,K0_base,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1east_2017|D4|K10_binary_candidates,A-field:sec1east_2017,D4,K10_binary_candidates,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1east_2017|D4|K11_no_room,A-field:sec1east_2017,D4,K11_no_room,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1east_2017|D4|K1_dep_iid,A-field:sec1east_2017,D4,K1_dep_iid,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1east_2017|D4|K2_dep_high,A-field:sec1east_2017,D4,K2_dep_high,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1east_2017|D4|K3_hetero_dose,A-field:sec1east_2017,D4,K3_hetero_dose,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1east_2017|D4|K4_family_lp,A-field:sec1east_2017,D4,K4_family_lp,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1east_2017|D4|K5_family_mitscherlich,A-field:sec1east_2017,D4,K5_family_mitscherlich,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1east_2017|D4|K6_family_qp_decline,A-field:sec1east_2017,D4,K6_family_qp_decline,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1east_2017|D4|K7_interference,A-field:sec1east_2017,D4,K7_interference,rule (3),covered by neither,N_K7,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1east_2017|D4|K9_wrong_pi,A-field:sec1east_2017,D4,K9_wrong_pi,rule (3),covered by neither,N_K9_STRATA,0.04011640997526201,0.04909421189678695,True,True,0.04909421189678695,0.12107397378423133,0.13670220553510243,True,True,0.13670220553510243
+A-field:sec1east_2017|D5|K0_base,A-field:sec1east_2017,D5,K0_base,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.005283815407147244,0.006468373809656572,True,True,0.0
+A-field:sec1east_2017|D5|K10_binary_candidates,A-field:sec1east_2017,D5,K10_binary_candidates,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0065812518574031266,0.007818569280332229,True,True,0.0
+A-field:sec1east_2017|D5|K11_no_room,A-field:sec1east_2017,D5,K11_no_room,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.005595124893189835,0.007506752957837785,True,True,0.0
+A-field:sec1east_2017|D5|K1_dep_iid,A-field:sec1east_2017,D5,K1_dep_iid,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0037864365429589146,0.0051275287009081485,True,True,0.0
+A-field:sec1east_2017|D5|K2_dep_high,A-field:sec1east_2017,D5,K2_dep_high,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0045388837426470355,0.00617112822987927,True,True,0.0
+A-field:sec1east_2017|D5|K3_hetero_dose,A-field:sec1east_2017,D5,K3_hetero_dose,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.00552453691369342,0.0075559934753669615,True,True,0.0
+A-field:sec1east_2017|D5|K4_family_lp,A-field:sec1east_2017,D5,K4_family_lp,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0038369437826842124,0.005491417637219487,True,True,0.0
+A-field:sec1east_2017|D5|K5_family_mitscherlich,A-field:sec1east_2017,D5,K5_family_mitscherlich,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.004501131840486639,0.006272048525560438,True,True,0.0
+A-field:sec1east_2017|D5|K6_family_qp_decline,A-field:sec1east_2017,D5,K6_family_qp_decline,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.00493385014929888,0.006566143834882646,True,True,0.0
+A-field:sec1east_2017|D5|K7_interference,A-field:sec1east_2017,D5,K7_interference,rule (5),covered by neither,N_D5_K7,0.0,0.0,True,False,0.0,0.005020270272774744,0.007262703523155021,True,True,0.0
+A-field:sec1east_2017|D5|K9_wrong_pi,A-field:sec1east_2017,D5,K9_wrong_pi,rule (5),covered by neither,N_D5_K9,0.00015512265512265512,0.00036962940088419683,True,True,0.021209560237425068,0.011082004874078599,0.0142298580698124,True,True,0.11279917420628623
+A-field:sec1west_2016|D1|K0_base,A-field:sec1west_2016,D1,K0_base,rule (3),covered by Theorem 1,T1_BASE,0.012988273784144789,0.016800670842226324,True,True,0.016800670842226324,0.08933245326618837,0.09860496943449526,True,True,0.09860496943449526
+A-field:sec1west_2016|D1|K10_binary_candidates,A-field:sec1west_2016,D1,K10_binary_candidates,rule (3),covered by Theorem 1,T1_BASE,0.0550277298846133,0.06120976789766641,True,True,0.06120976789766641,0.1502810935101649,0.15973119190531695,True,True,0.15973119190531695
+A-field:sec1west_2016|D1|K11_no_room,A-field:sec1west_2016,D1,K11_no_room,rule (3),covered by Theorem 1,T1_BASE,0.01635467643387328,0.02315651463682872,True,True,0.02315651463682872,0.08282808248532841,0.09847660380122557,True,True,0.09847660380122557
+A-field:sec1west_2016|D1|K1_dep_iid,A-field:sec1west_2016,D1,K1_dep_iid,rule (3),covered by Theorem 1,T1_BASE,0.01975010305995716,0.027225483645207896,True,True,0.027225483645207896,0.09502286188064467,0.10937294709907204,True,True,0.10937294709907204
+A-field:sec1west_2016|D1|K2_dep_high,A-field:sec1west_2016,D1,K2_dep_high,rule (3),covered by Theorem 1,T1_BASE,0.011743279813071312,0.016721296139210307,True,True,0.016721296139210307,0.09366096398002986,0.10783505229312201,True,True,0.10783505229312201
+A-field:sec1west_2016|D1|K3_hetero_dose,A-field:sec1west_2016,D1,K3_hetero_dose,rule (3),covered by Theorem 1,T1_BASE,0.01236539322318601,0.017937002125516577,True,True,0.017937002125516577,0.07722529313464437,0.09083468558454783,True,True,0.09083468558454783
+A-field:sec1west_2016|D1|K4_family_lp,A-field:sec1west_2016,D1,K4_family_lp,rule (3),covered by Theorem 1,T1_BASE,0.01596603997077014,0.021560430088136635,True,True,0.021560430088136635,0.08574233498435255,0.10134637693362547,True,True,0.10134637693362547
+A-field:sec1west_2016|D1|K5_family_mitscherlich,A-field:sec1west_2016,D1,K5_family_mitscherlich,rule (3),covered by Theorem 1,T1_BASE,0.01005273622791962,0.015026146561506293,True,True,0.015026146561506293,0.07435717543127894,0.0870666907846889,True,True,0.0870666907846889
+A-field:sec1west_2016|D1|K6_family_qp_decline,A-field:sec1west_2016,D1,K6_family_qp_decline,rule (3),covered by Theorem 1,T1_BASE,0.0122635729107412,0.016906105341434254,True,True,0.016906105341434254,0.07561970565055108,0.0870756305008517,True,True,0.0870756305008517
+A-field:sec1west_2016|D1|K7_interference,A-field:sec1west_2016,D1,K7_interference,rule (3),covered by neither,N_K7,0.0064567595463485014,0.01042384817898303,True,True,0.01042384817898303,0.0613954305477466,0.07326432817919004,True,True,0.07326432817919004
+A-field:sec1west_2016|D1|K9_wrong_pi,A-field:sec1west_2016,D1,K9_wrong_pi,rule (3),covered by Theorem 1,T1_K9_D1,0.011198559499722174,0.016163143259272594,True,True,0.016163143259272594,0.08072964520883039,0.09397275255368667,True,True,0.09397275255368667
+A-field:sec1west_2016|D2|K0_base,A-field:sec1west_2016,D2,K0_base,rule (3),covered by Theorem 1,T1_BASE,0.014801974131486232,0.018678217787788626,True,True,0.018678217787788626,0.08848934360021625,0.09707382000750124,True,True,0.09707382000750124
+A-field:sec1west_2016|D2|K10_binary_candidates,A-field:sec1west_2016,D2,K10_binary_candidates,rule (3),covered by Theorem 1,T1_BASE,0.06838674540103423,0.07527905929535915,True,True,0.07527905929535915,0.15497071995396106,0.16424908937683613,True,True,0.16424908937683613
+A-field:sec1west_2016|D2|K11_no_room,A-field:sec1west_2016,D2,K11_no_room,rule (3),covered by Theorem 1,T1_BASE,0.015208676576802185,0.020684189352163353,True,True,0.020684189352163353,0.0977714054588323,0.11347623170643159,True,True,0.11347623170643159
+A-field:sec1west_2016|D2|K1_dep_iid,A-field:sec1west_2016,D2,K1_dep_iid,rule (3),covered by Theorem 1,T1_BASE,0.01105373577753403,0.016010472206940074,True,True,0.016010472206940074,0.07595914028719508,0.08858511753745768,True,True,0.08858511753745768
+A-field:sec1west_2016|D2|K2_dep_high,A-field:sec1west_2016,D2,K2_dep_high,rule (3),covered by Theorem 1,T1_BASE,0.011662844412985,0.017159125289837027,True,True,0.017159125289837027,0.08403466194677403,0.09759570859868194,True,True,0.09759570859868194
+A-field:sec1west_2016|D2|K3_hetero_dose,A-field:sec1west_2016,D2,K3_hetero_dose,rule (3),covered by Theorem 1,T1_BASE,0.014152264857881191,0.020724953879044796,True,True,0.020724953879044796,0.08033385166758272,0.09337065595714111,True,True,0.09337065595714111
+A-field:sec1west_2016|D2|K4_family_lp,A-field:sec1west_2016,D2,K4_family_lp,rule (3),covered by Theorem 1,T1_BASE,0.016401783370191395,0.021956240103289774,True,True,0.021956240103289774,0.08918535998544334,0.1030628984832981,True,True,0.1030628984832981
+A-field:sec1west_2016|D2|K5_family_mitscherlich,A-field:sec1west_2016,D2,K5_family_mitscherlich,rule (3),covered by Theorem 1,T1_BASE,0.005296477317558342,0.008608464902770391,True,True,0.008608464902770391,0.06999582838995541,0.08228122421484543,True,True,0.08228122421484543
+A-field:sec1west_2016|D2|K6_family_qp_decline,A-field:sec1west_2016,D2,K6_family_qp_decline,rule (3),covered by Theorem 1,T1_BASE,0.01600171306646773,0.02314917993472482,True,True,0.02314917993472482,0.08848868991702276,0.10217381868483,True,True,0.10217381868483
+A-field:sec1west_2016|D2|K7_interference,A-field:sec1west_2016,D2,K7_interference,rule (3),covered by neither,N_K7,0.005915309681966685,0.009925778558219047,True,True,0.009925778558219047,0.06968956927561548,0.08280949495504607,True,True,0.08280949495504607
+A-field:sec1west_2016|D2|K9_wrong_pi,A-field:sec1west_2016,D2,K9_wrong_pi,rule (3),covered by Theorem 1,T1_K9_D2,0.012542786499094323,0.01867296584333629,True,True,0.01867296584333629,0.08830019072748732,0.10217188685171497,True,True,0.10217188685171497
+A-field:sec1west_2016|D3|K0_base,A-field:sec1west_2016,D3,K0_base,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2016|D3|K10_binary_candidates,A-field:sec1west_2016,D3,K10_binary_candidates,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2016|D3|K11_no_room,A-field:sec1west_2016,D3,K11_no_room,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2016|D3|K1_dep_iid,A-field:sec1west_2016,D3,K1_dep_iid,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2016|D3|K2_dep_high,A-field:sec1west_2016,D3,K2_dep_high,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2016|D3|K3_hetero_dose,A-field:sec1west_2016,D3,K3_hetero_dose,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2016|D3|K4_family_lp,A-field:sec1west_2016,D3,K4_family_lp,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2016|D3|K5_family_mitscherlich,A-field:sec1west_2016,D3,K5_family_mitscherlich,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2016|D3|K6_family_qp_decline,A-field:sec1west_2016,D3,K6_family_qp_decline,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2016|D3|K7_interference,A-field:sec1west_2016,D3,K7_interference,rule (3),covered by neither,N_K7,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2016|D3|K9_wrong_pi,A-field:sec1west_2016,D3,K9_wrong_pi,rule (3),covered by neither,N_K9_STRATA,0.015408727954214572,0.022320443695406686,True,True,0.022320443695406686,0.08066551608396708,0.09399145385407662,True,True,0.09399145385407662
+A-field:sec1west_2016|D4|K0_base,A-field:sec1west_2016,D4,K0_base,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2016|D4|K10_binary_candidates,A-field:sec1west_2016,D4,K10_binary_candidates,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2016|D4|K11_no_room,A-field:sec1west_2016,D4,K11_no_room,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2016|D4|K1_dep_iid,A-field:sec1west_2016,D4,K1_dep_iid,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2016|D4|K2_dep_high,A-field:sec1west_2016,D4,K2_dep_high,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2016|D4|K3_hetero_dose,A-field:sec1west_2016,D4,K3_hetero_dose,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2016|D4|K4_family_lp,A-field:sec1west_2016,D4,K4_family_lp,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2016|D4|K5_family_mitscherlich,A-field:sec1west_2016,D4,K5_family_mitscherlich,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2016|D4|K6_family_qp_decline,A-field:sec1west_2016,D4,K6_family_qp_decline,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2016|D4|K7_interference,A-field:sec1west_2016,D4,K7_interference,rule (3),covered by neither,N_K7,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2016|D4|K9_wrong_pi,A-field:sec1west_2016,D4,K9_wrong_pi,rule (3),covered by neither,N_K9_STRATA,0.04264067815315562,0.05170964239323856,True,True,0.05170964239323856,0.12410030399201993,0.13880092060996652,True,True,0.13880092060996652
+A-field:sec1west_2016|D5|K0_base,A-field:sec1west_2016,D5,K0_base,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0002925066941989205,0.0005682131587086707,True,True,0.0
+A-field:sec1west_2016|D5|K10_binary_candidates,A-field:sec1west_2016,D5,K10_binary_candidates,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0007505018096825154,0.0011551840660662398,True,True,0.0
+A-field:sec1west_2016|D5|K11_no_room,A-field:sec1west_2016,D5,K11_no_room,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.00025014132278123235,0.0006124185322237866,True,True,0.0
+A-field:sec1west_2016|D5|K1_dep_iid,A-field:sec1west_2016,D5,K1_dep_iid,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.00032791292085316415,0.0006468579859399805,True,True,0.0
+A-field:sec1west_2016|D5|K2_dep_high,A-field:sec1west_2016,D5,K2_dep_high,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.00023941532258064515,0.0005899838972636083,True,True,0.0
+A-field:sec1west_2016|D5|K3_hetero_dose,A-field:sec1west_2016,D5,K3_hetero_dose,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.00017551892551892552,0.0004192824313446951,True,True,0.0
+A-field:sec1west_2016|D5|K4_family_lp,A-field:sec1west_2016,D5,K4_family_lp,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0006532656778558419,0.0014351384208841254,True,True,0.0
+A-field:sec1west_2016|D5|K5_family_mitscherlich,A-field:sec1west_2016,D5,K5_family_mitscherlich,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0007760960009935419,0.0017173515106021797,True,True,0.0
+A-field:sec1west_2016|D5|K6_family_qp_decline,A-field:sec1west_2016,D5,K6_family_qp_decline,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,True,0.0
+A-field:sec1west_2016|D5|K7_interference,A-field:sec1west_2016,D5,K7_interference,rule (5),covered by neither,N_D5_K7,0.0,0.0,True,False,0.0,0.0003179569959230976,0.0006274519018879066,True,True,0.0
+A-field:sec1west_2016|D5|K9_wrong_pi,A-field:sec1west_2016,D5,K9_wrong_pi,rule (5),covered by neither,N_D5_K9,0.0,0.0,True,True,0.022569060537076018,0.0049783907029285965,0.006794324380603684,True,True,0.09007460082872727
+A-field:sec1west_2019|D1|K0_base,A-field:sec1west_2019,D1,K0_base,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D1|K10_binary_candidates,A-field:sec1west_2019,D1,K10_binary_candidates,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.021816025641025638,0.0280056160648369,True,True,0.0280056160648369
+A-field:sec1west_2019|D1|K11_no_room,A-field:sec1west_2019,D1,K11_no_room,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D1|K1_dep_iid,A-field:sec1west_2019,D1,K1_dep_iid,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D1|K2_dep_high,A-field:sec1west_2019,D1,K2_dep_high,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D1|K3_hetero_dose,A-field:sec1west_2019,D1,K3_hetero_dose,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D1|K4_family_lp,A-field:sec1west_2019,D1,K4_family_lp,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D1|K5_family_mitscherlich,A-field:sec1west_2019,D1,K5_family_mitscherlich,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D1|K6_family_qp_decline,A-field:sec1west_2019,D1,K6_family_qp_decline,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D1|K7_interference,A-field:sec1west_2019,D1,K7_interference,rule (3),covered by neither,N_K7,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D1|K9_wrong_pi,A-field:sec1west_2019,D1,K9_wrong_pi,rule (3),covered by Theorem 1,T1_K9_D1,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D2|K0_base,A-field:sec1west_2019,D2,K0_base,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D2|K10_binary_candidates,A-field:sec1west_2019,D2,K10_binary_candidates,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.024,0.030564542525604834,True,True,0.030564542525604834
+A-field:sec1west_2019|D2|K11_no_room,A-field:sec1west_2019,D2,K11_no_room,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D2|K1_dep_iid,A-field:sec1west_2019,D2,K1_dep_iid,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D2|K2_dep_high,A-field:sec1west_2019,D2,K2_dep_high,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D2|K3_hetero_dose,A-field:sec1west_2019,D2,K3_hetero_dose,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D2|K4_family_lp,A-field:sec1west_2019,D2,K4_family_lp,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D2|K5_family_mitscherlich,A-field:sec1west_2019,D2,K5_family_mitscherlich,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D2|K6_family_qp_decline,A-field:sec1west_2019,D2,K6_family_qp_decline,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D2|K7_interference,A-field:sec1west_2019,D2,K7_interference,rule (3),covered by neither,N_K7,0.0,0.0,True,False,0.0,0.005,0.0148,True,True,0.0148
+A-field:sec1west_2019|D2|K9_wrong_pi,A-field:sec1west_2019,D2,K9_wrong_pi,rule (3),covered by Theorem 1,T1_K9_D2,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D3|K0_base,A-field:sec1west_2019,D3,K0_base,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D3|K10_binary_candidates,A-field:sec1west_2019,D3,K10_binary_candidates,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D3|K11_no_room,A-field:sec1west_2019,D3,K11_no_room,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D3|K1_dep_iid,A-field:sec1west_2019,D3,K1_dep_iid,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D3|K2_dep_high,A-field:sec1west_2019,D3,K2_dep_high,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D3|K3_hetero_dose,A-field:sec1west_2019,D3,K3_hetero_dose,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D3|K4_family_lp,A-field:sec1west_2019,D3,K4_family_lp,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D3|K5_family_mitscherlich,A-field:sec1west_2019,D3,K5_family_mitscherlich,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D3|K6_family_qp_decline,A-field:sec1west_2019,D3,K6_family_qp_decline,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D3|K7_interference,A-field:sec1west_2019,D3,K7_interference,rule (3),covered by neither,N_K7,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D3|K9_wrong_pi,A-field:sec1west_2019,D3,K9_wrong_pi,rule (3),covered by neither,N_K9_STRATA,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D4|K0_base,A-field:sec1west_2019,D4,K0_base,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D4|K10_binary_candidates,A-field:sec1west_2019,D4,K10_binary_candidates,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D4|K11_no_room,A-field:sec1west_2019,D4,K11_no_room,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D4|K1_dep_iid,A-field:sec1west_2019,D4,K1_dep_iid,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D4|K2_dep_high,A-field:sec1west_2019,D4,K2_dep_high,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D4|K3_hetero_dose,A-field:sec1west_2019,D4,K3_hetero_dose,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D4|K4_family_lp,A-field:sec1west_2019,D4,K4_family_lp,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D4|K5_family_mitscherlich,A-field:sec1west_2019,D4,K5_family_mitscherlich,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D4|K6_family_qp_decline,A-field:sec1west_2019,D4,K6_family_qp_decline,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D4|K7_interference,A-field:sec1west_2019,D4,K7_interference,rule (3),covered by neither,N_K7,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D4|K9_wrong_pi,A-field:sec1west_2019,D4,K9_wrong_pi,rule (3),covered by neither,N_K9_STRATA,0.0,0.0,True,False,0.0,0.0015625,0.004625,True,True,0.004625
+A-field:sec1west_2019|D5|K0_base,A-field:sec1west_2019,D5,K0_base,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D5|K10_binary_candidates,A-field:sec1west_2019,D5,K10_binary_candidates,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D5|K11_no_room,A-field:sec1west_2019,D5,K11_no_room,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D5|K1_dep_iid,A-field:sec1west_2019,D5,K1_dep_iid,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D5|K2_dep_high,A-field:sec1west_2019,D5,K2_dep_high,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D5|K3_hetero_dose,A-field:sec1west_2019,D5,K3_hetero_dose,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D5|K4_family_lp,A-field:sec1west_2019,D5,K4_family_lp,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D5|K5_family_mitscherlich,A-field:sec1west_2019,D5,K5_family_mitscherlich,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D5|K6_family_qp_decline,A-field:sec1west_2019,D5,K6_family_qp_decline,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D5|K7_interference,A-field:sec1west_2019,D5,K7_interference,rule (5),covered by neither,N_D5_K7,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec1west_2019|D5|K9_wrong_pi,A-field:sec1west_2019,D5,K9_wrong_pi,rule (5),covered by neither,N_D5_K9,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec35middle_2018|D1|K0_base,A-field:sec35middle_2018,D1,K0_base,rule (3),covered by Theorem 1,T1_BASE,0.003692028985507246,0.006088038855777198,True,True,0.006088038855777198,0.07964279287455489,0.08989083963697855,True,True,0.08989083963697855
+A-field:sec35middle_2018|D1|K10_binary_candidates,A-field:sec35middle_2018,D1,K10_binary_candidates,rule (3),covered by Theorem 1,T1_BASE,0.008382646339168078,0.011934511453489734,True,True,0.011934511453489734,0.08784373417269259,0.0975557591044762,True,True,0.0975557591044762
+A-field:sec35middle_2018|D1|K11_no_room,A-field:sec35middle_2018,D1,K11_no_room,rule (3),covered by Theorem 1,T1_BASE,0.004230072463768116,0.008307779681934678,True,True,0.008307779681934678,0.07350127032027333,0.08992565088576598,True,True,0.08992565088576598
+A-field:sec35middle_2018|D1|K1_dep_iid,A-field:sec35middle_2018,D1,K1_dep_iid,rule (3),covered by Theorem 1,T1_BASE,0.001703722002635046,0.003450634602933947,True,True,0.003450634602933947,0.06662445117212733,0.08249737173076474,True,True,0.08249737173076474
+A-field:sec35middle_2018|D1|K2_dep_high,A-field:sec35middle_2018,D1,K2_dep_high,rule (3),covered by Theorem 1,T1_BASE,0.006182476943346509,0.01050894958084574,True,True,0.01050894958084574,0.07870073997577746,0.09548133265660357,True,True,0.09548133265660357
+A-field:sec35middle_2018|D1|K3_hetero_dose,A-field:sec35middle_2018,D1,K3_hetero_dose,rule (3),covered by Theorem 1,T1_BASE,0.008769586391869,0.015097578738509521,True,True,0.015097578738509521,0.08667483390616823,0.10529706800586737,True,True,0.10529706800586737
+A-field:sec35middle_2018|D1|K4_family_lp,A-field:sec35middle_2018,D1,K4_family_lp,rule (3),covered by Theorem 1,T1_BASE,0.006509230503795722,0.013241215565149823,True,True,0.013241215565149823,0.0798060375032264,0.09779661755361865,True,True,0.09779661755361865
+A-field:sec35middle_2018|D1|K5_family_mitscherlich,A-field:sec35middle_2018,D1,K5_family_mitscherlich,rule (3),covered by Theorem 1,T1_BASE,0.0041472567287784675,0.00735069491180421,True,True,0.00735069491180421,0.09523320066157398,0.11422339683153654,True,True,0.11422339683153654
+A-field:sec35middle_2018|D1|K6_family_qp_decline,A-field:sec35middle_2018,D1,K6_family_qp_decline,rule (3),covered by Theorem 1,T1_BASE,0.0019293478260869565,0.003648522033732781,True,True,0.003648522033732781,0.07254402128911125,0.08915247883748964,True,True,0.08915247883748964
+A-field:sec35middle_2018|D1|K7_interference,A-field:sec35middle_2018,D1,K7_interference,rule (3),covered by neither,N_K7,0.011597496706192359,0.018859345581208338,True,True,0.018859345581208338,0.11548546382256365,0.13746358373716921,True,True,0.13746358373716921
+A-field:sec35middle_2018|D1|K9_wrong_pi,A-field:sec35middle_2018,D1,K9_wrong_pi,rule (3),covered by Theorem 1,T1_K9_D1,0.006750658761528328,0.011746543084870751,True,True,0.011746543084870751,0.0813962978604697,0.09590920658354088,True,True,0.09590920658354088
+A-field:sec35middle_2018|D2|K0_base,A-field:sec35middle_2018,D2,K0_base,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.09901905279291992,0.11020597553487678,True,True,0.11020597553487678
+A-field:sec35middle_2018|D2|K10_binary_candidates,A-field:sec35middle_2018,D2,K10_binary_candidates,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.10498637553381078,0.11503033798922298,True,True,0.11503033798922298
+A-field:sec35middle_2018|D2|K11_no_room,A-field:sec35middle_2018,D2,K11_no_room,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.07553300703128289,0.09274326429083851,True,True,0.09274326429083851
+A-field:sec35middle_2018|D2|K1_dep_iid,A-field:sec35middle_2018,D2,K1_dep_iid,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.08993677814841608,0.10826636355010522,True,True,0.10826636355010522
+A-field:sec35middle_2018|D2|K2_dep_high,A-field:sec35middle_2018,D2,K2_dep_high,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.09318054684778822,0.11118384406894538,True,True,0.11118384406894538
+A-field:sec35middle_2018|D2|K3_hetero_dose,A-field:sec35middle_2018,D2,K3_hetero_dose,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.10009913979213081,0.1187840424235279,True,True,0.1187840424235279
+A-field:sec35middle_2018|D2|K4_family_lp,A-field:sec35middle_2018,D2,K4_family_lp,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0813544608648057,0.09852488539701774,True,True,0.09852488539701774
+A-field:sec35middle_2018|D2|K5_family_mitscherlich,A-field:sec35middle_2018,D2,K5_family_mitscherlich,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.11408024714748852,0.13607080576935,True,True,0.13607080576935
+A-field:sec35middle_2018|D2|K6_family_qp_decline,A-field:sec35middle_2018,D2,K6_family_qp_decline,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.09267339806897529,0.10992554548223721,True,True,0.10992554548223721
+A-field:sec35middle_2018|D2|K7_interference,A-field:sec35middle_2018,D2,K7_interference,rule (3),covered by neither,N_K7,0.0,0.0,True,False,0.0,0.12052754935108759,0.14122435452676732,True,True,0.14122435452676732
+A-field:sec35middle_2018|D2|K9_wrong_pi,A-field:sec35middle_2018,D2,K9_wrong_pi,rule (3),covered by Theorem 1,T1_K9_D2,0.0,0.0,True,False,0.0,0.08759549336359682,0.1045030751872271,True,True,0.1045030751872271
+A-field:sec35middle_2018|D3|K0_base,A-field:sec35middle_2018,D3,K0_base,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec35middle_2018|D3|K10_binary_candidates,A-field:sec35middle_2018,D3,K10_binary_candidates,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec35middle_2018|D3|K11_no_room,A-field:sec35middle_2018,D3,K11_no_room,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec35middle_2018|D3|K1_dep_iid,A-field:sec35middle_2018,D3,K1_dep_iid,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec35middle_2018|D3|K2_dep_high,A-field:sec35middle_2018,D3,K2_dep_high,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec35middle_2018|D3|K3_hetero_dose,A-field:sec35middle_2018,D3,K3_hetero_dose,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec35middle_2018|D3|K4_family_lp,A-field:sec35middle_2018,D3,K4_family_lp,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec35middle_2018|D3|K5_family_mitscherlich,A-field:sec35middle_2018,D3,K5_family_mitscherlich,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec35middle_2018|D3|K6_family_qp_decline,A-field:sec35middle_2018,D3,K6_family_qp_decline,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec35middle_2018|D3|K7_interference,A-field:sec35middle_2018,D3,K7_interference,rule (3),covered by neither,N_K7,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec35middle_2018|D3|K9_wrong_pi,A-field:sec35middle_2018,D3,K9_wrong_pi,rule (3),covered by neither,N_K9_STRATA,0.00041666666666666664,0.0012333333333333332,True,True,0.0012333333333333332,0.08351228714092283,0.10009092918485693,True,True,0.10009092918485693
+A-field:sec35middle_2018|D4|K0_base,A-field:sec35middle_2018,D4,K0_base,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec35middle_2018|D4|K10_binary_candidates,A-field:sec35middle_2018,D4,K10_binary_candidates,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec35middle_2018|D4|K11_no_room,A-field:sec35middle_2018,D4,K11_no_room,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec35middle_2018|D4|K1_dep_iid,A-field:sec35middle_2018,D4,K1_dep_iid,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec35middle_2018|D4|K2_dep_high,A-field:sec35middle_2018,D4,K2_dep_high,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec35middle_2018|D4|K3_hetero_dose,A-field:sec35middle_2018,D4,K3_hetero_dose,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec35middle_2018|D4|K4_family_lp,A-field:sec35middle_2018,D4,K4_family_lp,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec35middle_2018|D4|K5_family_mitscherlich,A-field:sec35middle_2018,D4,K5_family_mitscherlich,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec35middle_2018|D4|K6_family_qp_decline,A-field:sec35middle_2018,D4,K6_family_qp_decline,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec35middle_2018|D4|K7_interference,A-field:sec35middle_2018,D4,K7_interference,rule (3),covered by neither,N_K7,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec35middle_2018|D4|K9_wrong_pi,A-field:sec35middle_2018,D4,K9_wrong_pi,rule (3),covered by neither,N_K9_STRATA,0.03876635390304794,0.05244566127155418,True,True,0.05244566127155418,0.10827108044822072,0.1267883621366789,True,True,0.1267883621366789
+A-field:sec35middle_2018|D5|K0_base,A-field:sec35middle_2018,D5,K0_base,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec35middle_2018|D5|K10_binary_candidates,A-field:sec35middle_2018,D5,K10_binary_candidates,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec35middle_2018|D5|K11_no_room,A-field:sec35middle_2018,D5,K11_no_room,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec35middle_2018|D5|K1_dep_iid,A-field:sec35middle_2018,D5,K1_dep_iid,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec35middle_2018|D5|K2_dep_high,A-field:sec35middle_2018,D5,K2_dep_high,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec35middle_2018|D5|K3_hetero_dose,A-field:sec35middle_2018,D5,K3_hetero_dose,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec35middle_2018|D5|K4_family_lp,A-field:sec35middle_2018,D5,K4_family_lp,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec35middle_2018|D5|K5_family_mitscherlich,A-field:sec35middle_2018,D5,K5_family_mitscherlich,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec35middle_2018|D5|K6_family_qp_decline,A-field:sec35middle_2018,D5,K6_family_qp_decline,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec35middle_2018|D5|K7_interference,A-field:sec35middle_2018,D5,K7_interference,rule (5),covered by neither,N_D5_K7,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-field:sec35middle_2018|D5|K9_wrong_pi,A-field:sec35middle_2018,D5,K9_wrong_pi,rule (5),covered by neither,N_D5_K9,0.0,0.0,True,False,0.0037,0.001896876271876272,0.003156556276076367,True,True,0.08859708641180758
+A-synth|D1|K0_base,A-synth,D1,K0_base,rule (3),covered by Theorem 1,T1_BASE,0.01334445795914138,0.017235179572181236,True,True,0.017235179572181236,0.0887976443256113,0.09744384331742216,True,True,0.09744384331742216
+A-synth|D1|K10_binary_candidates,A-synth,D1,K10_binary_candidates,rule (3),covered by Theorem 1,T1_BASE,0.057343408027133176,0.06331332713615456,True,True,0.06331332713615456,0.143295684028108,0.15127817283250844,True,True,0.15127817283250844
+A-synth|D1|K11_no_room,A-synth,D1,K11_no_room,rule (3),covered by Theorem 1,T1_BASE,0.02087601918538474,0.028757498532095284,True,True,0.028757498532095284,0.10997865623211711,0.12816739949930545,True,True,0.12816739949930545
+A-synth|D1|K1_dep_iid,A-synth,D1,K1_dep_iid,rule (3),covered by Theorem 1,T1_BASE,0.012746844823273089,0.018055593710840888,True,True,0.018055593710840888,0.0923330868748107,0.10661315508044408,True,True,0.10661315508044408
+A-synth|D1|K2_dep_high,A-synth,D1,K2_dep_high,rule (3),covered by Theorem 1,T1_BASE,0.012116251771123418,0.0174300994293959,True,True,0.0174300994293959,0.08257465838022181,0.09561892609302572,True,True,0.09561892609302572
+A-synth|D1|K3_hetero_dose,A-synth,D1,K3_hetero_dose,rule (3),covered by Theorem 1,T1_BASE,0.009429080859928494,0.014301057431883202,True,True,0.014301057431883202,0.08554440898627756,0.09905640345165938,True,True,0.09905640345165938
+A-synth|D1|K4_family_lp,A-synth,D1,K4_family_lp,rule (3),covered by Theorem 1,T1_BASE,0.01463331304268077,0.019973778843483878,True,True,0.019973778843483878,0.08123049215509635,0.09517439822662146,True,True,0.09517439822662146
+A-synth|D1|K5_family_mitscherlich,A-synth,D1,K5_family_mitscherlich,rule (3),covered by Theorem 1,T1_BASE,0.011345056316266906,0.016977474807432114,True,True,0.016977474807432114,0.07616655207075369,0.08942086247659194,True,True,0.08942086247659194
+A-synth|D1|K6_family_qp_decline,A-synth,D1,K6_family_qp_decline,rule (3),covered by Theorem 1,T1_BASE,0.015504117073509958,0.021942129237901193,True,True,0.021942129237901193,0.08740588047824399,0.10039084576570095,True,True,0.10039084576570095
+A-synth|D1|K7_interference,A-synth,D1,K7_interference,rule (3),covered by Theorem 1,T1_K7_BUFFER,0.011608852778343002,0.016777962747126937,True,True,0.016777962747126937,0.08638587934027456,0.10040755195760767,True,True,0.10040755195760767
+A-synth|D1|K9_wrong_pi,A-synth,D1,K9_wrong_pi,rule (3),covered by Theorem 1,T1_K9_D1,0.014101661321127683,0.020324662540833944,True,True,0.020324662540833944,0.08345732943584128,0.09590203777265462,True,True,0.09590203777265462
+A-synth|D2|K0_base,A-synth,D2,K0_base,rule (3),covered by Theorem 1,T1_BASE,0.012150316972554018,0.015452899787806116,True,True,0.015452899787806116,0.09354914170452648,0.10168258387614096,True,True,0.10168258387614096
+A-synth|D2|K10_binary_candidates,A-synth,D2,K10_binary_candidates,rule (3),covered by Theorem 1,T1_BASE,0.06446670042145813,0.07087076767456371,True,True,0.07087076767456371,0.14048605539978656,0.14839710708081688,True,True,0.14839710708081688
+A-synth|D2|K11_no_room,A-synth,D2,K11_no_room,rule (3),covered by Theorem 1,T1_BASE,0.026175758311145696,0.034903917825059326,True,True,0.034903917825059326,0.10551028441698178,0.12191243459717432,True,True,0.12191243459717432
+A-synth|D2|K1_dep_iid,A-synth,D2,K1_dep_iid,rule (3),covered by Theorem 1,T1_BASE,0.010253001299419126,0.0146918929790271,True,True,0.0146918929790271,0.09363438635498157,0.10741687119696373,True,True,0.10741687119696373
+A-synth|D2|K2_dep_high,A-synth,D2,K2_dep_high,rule (3),covered by Theorem 1,T1_BASE,0.009688390569767565,0.014164449783680144,True,True,0.014164449783680144,0.09323672761762289,0.1064752462573371,True,True,0.1064752462573371
+A-synth|D2|K3_hetero_dose,A-synth,D2,K3_hetero_dose,rule (3),covered by Theorem 1,T1_BASE,0.01110922435862531,0.016465180869676185,True,True,0.016465180869676185,0.07705567453030183,0.08996980246009802,True,True,0.08996980246009802
+A-synth|D2|K4_family_lp,A-synth,D2,K4_family_lp,rule (3),covered by Theorem 1,T1_BASE,0.021030137679434454,0.02994443829517724,True,True,0.02994443829517724,0.08400695796639875,0.09891566897250596,True,True,0.09891566897250596
+A-synth|D2|K5_family_mitscherlich,A-synth,D2,K5_family_mitscherlich,rule (3),covered by Theorem 1,T1_BASE,0.008785381427484333,0.013182536568493903,True,True,0.013182536568493903,0.07879303449665807,0.09275251828782688,True,True,0.09275251828782688
+A-synth|D2|K6_family_qp_decline,A-synth,D2,K6_family_qp_decline,rule (3),covered by Theorem 1,T1_BASE,0.014645974212803772,0.02145997976539668,True,True,0.02145997976539668,0.08868595555067886,0.10216439589810636,True,True,0.10216439589810636
+A-synth|D2|K7_interference,A-synth,D2,K7_interference,rule (3),covered by Theorem 1,T1_K7_BUFFER,0.013201296392473218,0.01861069966597765,True,True,0.01861069966597765,0.09455294734208279,0.10812517755285739,True,True,0.10812517755285739
+A-synth|D2|K9_wrong_pi,A-synth,D2,K9_wrong_pi,rule (3),covered by Theorem 1,T1_K9_D2,0.01013322964930107,0.014338302106941304,True,True,0.014338302106941304,0.08948002143280882,0.10273521452773669,True,True,0.10273521452773669
+A-synth|D3|K0_base,A-synth,D3,K0_base,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-synth|D3|K10_binary_candidates,A-synth,D3,K10_binary_candidates,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-synth|D3|K11_no_room,A-synth,D3,K11_no_room,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-synth|D3|K1_dep_iid,A-synth,D3,K1_dep_iid,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-synth|D3|K2_dep_high,A-synth,D3,K2_dep_high,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-synth|D3|K3_hetero_dose,A-synth,D3,K3_hetero_dose,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-synth|D3|K4_family_lp,A-synth,D3,K4_family_lp,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-synth|D3|K5_family_mitscherlich,A-synth,D3,K5_family_mitscherlich,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-synth|D3|K6_family_qp_decline,A-synth,D3,K6_family_qp_decline,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-synth|D3|K7_interference,A-synth,D3,K7_interference,rule (3),covered by Theorem 1,T1_K7_BUFFER,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-synth|D3|K9_wrong_pi,A-synth,D3,K9_wrong_pi,rule (3),covered by neither,N_K9_STRATA,0.005848395222290157,0.009268396089366438,True,True,0.009268396089366438,0.08008101234832415,0.09256663999418863,True,True,0.09256663999418863
+A-synth|D4|K0_base,A-synth,D4,K0_base,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-synth|D4|K10_binary_candidates,A-synth,D4,K10_binary_candidates,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-synth|D4|K11_no_room,A-synth,D4,K11_no_room,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-synth|D4|K1_dep_iid,A-synth,D4,K1_dep_iid,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-synth|D4|K2_dep_high,A-synth,D4,K2_dep_high,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-synth|D4|K3_hetero_dose,A-synth,D4,K3_hetero_dose,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-synth|D4|K4_family_lp,A-synth,D4,K4_family_lp,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-synth|D4|K5_family_mitscherlich,A-synth,D4,K5_family_mitscherlich,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-synth|D4|K6_family_qp_decline,A-synth,D4,K6_family_qp_decline,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-synth|D4|K7_interference,A-synth,D4,K7_interference,rule (3),covered by Theorem 1,T1_K7_BUFFER,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+A-synth|D4|K9_wrong_pi,A-synth,D4,K9_wrong_pi,rule (3),covered by neither,N_K9_STRATA,0.04424653278654309,0.05355680710647069,True,True,0.05355680710647069,0.1337273366447215,0.1502536088776752,True,True,0.1502536088776752
+A-synth|D5|K0_base,A-synth,D5,K0_base,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0006456407376625076,0.0010640752469412936,True,True,0.0
+A-synth|D5|K10_binary_candidates,A-synth,D5,K10_binary_candidates,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0009778104150569677,0.0014162686198566136,True,True,0.0
+A-synth|D5|K11_no_room,A-synth,D5,K11_no_room,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0007330940988835727,0.001468516446483995,True,True,0.0
+A-synth|D5|K1_dep_iid,A-synth,D5,K1_dep_iid,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,7.352941176470588e-05,0.00021764705882352937,True,True,0.0
+A-synth|D5|K2_dep_high,A-synth,D5,K2_dep_high,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.000677087362272272,0.0012945551160026508,True,True,0.0
+A-synth|D5|K3_hetero_dose,A-synth,D5,K3_hetero_dose,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0006314968049428968,0.0013093008849611848,True,True,0.0
+A-synth|D5|K4_family_lp,A-synth,D5,K4_family_lp,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0011945898368688021,0.0021983964162767974,True,True,0.0
+A-synth|D5|K5_family_mitscherlich,A-synth,D5,K5_family_mitscherlich,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0004879610655737705,0.001039602428368693,True,True,0.0
+A-synth|D5|K6_family_qp_decline,A-synth,D5,K6_family_qp_decline,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0004868725391528506,0.0008716904804066835,True,True,0.0
+A-synth|D5|K7_interference,A-synth,D5,K7_interference,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0003325060062182024,0.0007351745852029136,True,True,0.0
+A-synth|D5|K9_wrong_pi,A-synth,D5,K9_wrong_pi,rule (5),covered by neither,N_D5_K9,7.692307692307693e-05,0.00022769230769230766,True,True,0.019950886826160356,0.002994882421096601,0.004184111642729645,True,True,0.10168127910978045
+B:6D7C|D1|K0_base,B:6D7C,D1,K0_base,rule (3),covered by Theorem 1,T1_BASE,0.00834226954012404,0.01147862180799644,True,True,0.01147862180799644,0.06981376175498633,0.07933511663487856,True,True,0.07933511663487856
+B:6D7C|D1|K10_binary_candidates,B:6D7C,D1,K10_binary_candidates,rule (3),covered by Theorem 1,T1_BASE,0.016078244647043313,0.020277704480790155,True,True,0.020277704480790155,0.09708619138012053,0.1056645061478773,True,True,0.1056645061478773
+B:6D7C|D1|K11_no_room,B:6D7C,D1,K11_no_room,rule (3),covered by Theorem 1,T1_BASE,0.006312369082530373,0.010144700155042026,True,True,0.010144700155042026,0.05956807236261663,0.07483378151115663,True,True,0.07483378151115663
+B:6D7C|D1|K1_dep_iid,B:6D7C,D1,K1_dep_iid,rule (3),covered by Theorem 1,T1_BASE,0.00487717307951596,0.008576467179126478,True,True,0.008576467179126478,0.06888475059907995,0.08383848383373432,True,True,0.08383848383373432
+B:6D7C|D1|K2_dep_high,B:6D7C,D1,K2_dep_high,rule (3),covered by Theorem 1,T1_BASE,0.004903769690789991,0.009101213853815345,True,True,0.009101213853815345,0.0731673513812102,0.08857514181969695,True,True,0.08857514181969695
+B:6D7C|D1|K3_hetero_dose,B:6D7C,D1,K3_hetero_dose,rule (3),covered by Theorem 1,T1_BASE,0.01073325907963005,0.015967486605018663,True,True,0.015967486605018663,0.0758901838634892,0.09182256095264667,True,True,0.09182256095264667
+B:6D7C|D1|K4_family_lp,B:6D7C,D1,K4_family_lp,rule (3),covered by Theorem 1,T1_BASE,0.007475509862370868,0.012718562311733444,True,True,0.012718562311733444,0.059116877790322125,0.07344415092498724,True,True,0.07344415092498724
+B:6D7C|D1|K5_family_mitscherlich,B:6D7C,D1,K5_family_mitscherlich,rule (3),covered by Theorem 1,T1_BASE,0.012156895107117576,0.019259102879091716,True,True,0.019259102879091716,0.055094942366260995,0.06865051233039238,True,True,0.06865051233039238
+B:6D7C|D1|K6_family_qp_decline,B:6D7C,D1,K6_family_qp_decline,rule (3),covered by Theorem 1,T1_BASE,0.012256327527218796,0.01924709722984471,True,True,0.01924709722984471,0.07137958278758268,0.08488559971385883,True,True,0.08488559971385883
+B:6D7C|D1|K7_interference,B:6D7C,D1,K7_interference,rule (3),covered by Theorem 1,T1_K7_BUFFER,0.0075126802681724815,0.012423686465702414,True,True,0.012423686465702414,0.06951868439948199,0.08402086476526074,True,True,0.08402086476526074
+B:6D7C|D1|K9_wrong_pi,B:6D7C,D1,K9_wrong_pi,rule (3),covered by Theorem 1,T1_K9_D1,0.006820381231671555,0.010777655402921017,True,True,0.010777655402921017,0.07889781516325468,0.09533354249755784,True,True,0.09533354249755784
+B:6D7C|D2|K0_base,B:6D7C,D2,K0_base,rule (3),covered by Theorem 1,T1_BASE,0.005674242424242424,0.008879596593286524,True,True,0.008879596593286524,0.07643195842220248,0.08621850321940847,True,True,0.08621850321940847
+B:6D7C|D2|K10_binary_candidates,B:6D7C,D2,K10_binary_candidates,rule (3),covered by Theorem 1,T1_BASE,0.00558767316017316,0.007998641921852727,True,True,0.007998641921852727,0.09968066122990905,0.10774322097003873,True,True,0.10774322097003873
+B:6D7C|D2|K11_no_room,B:6D7C,D2,K11_no_room,rule (3),covered by Theorem 1,T1_BASE,0.007742830086580086,0.013026839288973798,True,True,0.013026839288973798,0.062291474056840886,0.07696501278053076,True,True,0.07696501278053076
+B:6D7C|D2|K1_dep_iid,B:6D7C,D2,K1_dep_iid,rule (3),covered by Theorem 1,T1_BASE,0.006860795454545455,0.011510199347680184,True,True,0.011510199347680184,0.06706781671735601,0.08168648888478482,True,True,0.08168648888478482
+B:6D7C|D2|K2_dep_high,B:6D7C,D2,K2_dep_high,rule (3),covered by Theorem 1,T1_BASE,0.004408143939393939,0.007767696276653087,True,True,0.007767696276653087,0.08372381429344865,0.09993376391260966,True,True,0.09993376391260966
+B:6D7C|D2|K3_hetero_dose,B:6D7C,D2,K3_hetero_dose,rule (3),covered by Theorem 1,T1_BASE,0.0069274098746081505,0.01201462214629942,True,True,0.01201462214629942,0.0668296586175445,0.08112599291116844,True,True,0.08112599291116844
+B:6D7C|D2|K4_family_lp,B:6D7C,D2,K4_family_lp,rule (3),covered by Theorem 1,T1_BASE,0.004278950216450216,0.007295364291082693,True,True,0.007295364291082693,0.06970447292485632,0.08448335061527606,True,True,0.08448335061527606
+B:6D7C|D2|K5_family_mitscherlich,B:6D7C,D2,K5_family_mitscherlich,rule (3),covered by Theorem 1,T1_BASE,0.003933842737722047,0.007738641689132431,True,True,0.007738641689132431,0.06291552632095229,0.07824990683969835,True,True,0.07824990683969835
+B:6D7C|D2|K6_family_qp_decline,B:6D7C,D2,K6_family_qp_decline,rule (3),covered by Theorem 1,T1_BASE,0.004583333333333333,0.008946875088529389,True,True,0.008946875088529389,0.06522985977831997,0.0791335705925863,True,True,0.0791335705925863
+B:6D7C|D2|K7_interference,B:6D7C,D2,K7_interference,rule (3),covered by Theorem 1,T1_K7_BUFFER,0.005035037878787879,0.009635498252226971,True,True,0.009635498252226971,0.07893827665576764,0.09478213671416774,True,True,0.09478213671416774
+B:6D7C|D2|K9_wrong_pi,B:6D7C,D2,K9_wrong_pi,rule (3),covered by Theorem 1,T1_K9_D2,0.0036837121212121215,0.007394918947645728,True,True,0.007394918947645728,0.05815475259621932,0.07030144074943027,True,True,0.07030144074943027
+B:6D7C|D3|K0_base,B:6D7C,D3,K0_base,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:6D7C|D3|K10_binary_candidates,B:6D7C,D3,K10_binary_candidates,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:6D7C|D3|K11_no_room,B:6D7C,D3,K11_no_room,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:6D7C|D3|K1_dep_iid,B:6D7C,D3,K1_dep_iid,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:6D7C|D3|K2_dep_high,B:6D7C,D3,K2_dep_high,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:6D7C|D3|K3_hetero_dose,B:6D7C,D3,K3_hetero_dose,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:6D7C|D3|K4_family_lp,B:6D7C,D3,K4_family_lp,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:6D7C|D3|K5_family_mitscherlich,B:6D7C,D3,K5_family_mitscherlich,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:6D7C|D3|K6_family_qp_decline,B:6D7C,D3,K6_family_qp_decline,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:6D7C|D3|K7_interference,B:6D7C,D3,K7_interference,rule (3),covered by Theorem 1,T1_K7_BUFFER,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:6D7C|D3|K9_wrong_pi,B:6D7C,D3,K9_wrong_pi,rule (3),covered by neither,N_K9_STRATA,0.00882163367546432,0.013396714863181102,True,True,0.013396714863181102,0.06829875031944209,0.08232781677974296,True,True,0.08232781677974296
+B:6D7C|D4|K0_base,B:6D7C,D4,K0_base,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:6D7C|D4|K10_binary_candidates,B:6D7C,D4,K10_binary_candidates,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:6D7C|D4|K11_no_room,B:6D7C,D4,K11_no_room,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:6D7C|D4|K1_dep_iid,B:6D7C,D4,K1_dep_iid,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:6D7C|D4|K2_dep_high,B:6D7C,D4,K2_dep_high,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:6D7C|D4|K3_hetero_dose,B:6D7C,D4,K3_hetero_dose,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:6D7C|D4|K4_family_lp,B:6D7C,D4,K4_family_lp,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:6D7C|D4|K5_family_mitscherlich,B:6D7C,D4,K5_family_mitscherlich,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:6D7C|D4|K6_family_qp_decline,B:6D7C,D4,K6_family_qp_decline,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:6D7C|D4|K7_interference,B:6D7C,D4,K7_interference,rule (3),covered by Theorem 1,T1_K7_BUFFER,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:6D7C|D4|K9_wrong_pi,B:6D7C,D4,K9_wrong_pi,rule (3),covered by neither,N_K9_STRATA,0.03218299257527607,0.04160157502090825,True,True,0.04160157502090825,0.10161456705032541,0.11612052997926597,True,True,0.11612052997926597
+B:6D7C|D5|K0_base,B:6D7C,D5,K0_base,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:6D7C|D5|K10_binary_candidates,B:6D7C,D5,K10_binary_candidates,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:6D7C|D5|K11_no_room,B:6D7C,D5,K11_no_room,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:6D7C|D5|K1_dep_iid,B:6D7C,D5,K1_dep_iid,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:6D7C|D5|K2_dep_high,B:6D7C,D5,K2_dep_high,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:6D7C|D5|K3_hetero_dose,B:6D7C,D5,K3_hetero_dose,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:6D7C|D5|K4_family_lp,B:6D7C,D5,K4_family_lp,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:6D7C|D5|K5_family_mitscherlich,B:6D7C,D5,K5_family_mitscherlich,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:6D7C|D5|K6_family_qp_decline,B:6D7C,D5,K6_family_qp_decline,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:6D7C|D5|K7_interference,B:6D7C,D5,K7_interference,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:6D7C|D5|K9_wrong_pi,B:6D7C,D5,K9_wrong_pi,rule (5),covered by neither,N_D5_K9,0.0,0.0,True,True,0.0013304322626850103,0.00015151515151515152,0.0004484848484848485,True,True,0.07261858069201307
+B:B0CF|D1|K0_base,B:B0CF,D1,K0_base,rule (3),covered by Theorem 1,T1_BASE,0.007257474464136456,0.010823645849356658,True,True,0.010823645849356658,0.06874995225549431,0.07839478360965656,True,True,0.07839478360965656
+B:B0CF|D1|K10_binary_candidates,B:B0CF,D1,K10_binary_candidates,rule (3),covered by Theorem 1,T1_BASE,0.01623260945895576,0.020175852310558927,True,True,0.020175852310558927,0.10290740489609143,0.1120297622080878,True,True,0.1120297622080878
+B:B0CF|D1|K11_no_room,B:B0CF,D1,K11_no_room,rule (3),covered by Theorem 1,T1_BASE,0.00937787187784407,0.016125444327154216,True,True,0.016125444327154216,0.07762015021522892,0.09671407362608607,True,True,0.09671407362608607
+B:B0CF|D1|K1_dep_iid,B:B0CF,D1,K1_dep_iid,rule (3),covered by Theorem 1,T1_BASE,0.012404438975003491,0.020503737546522002,True,True,0.020503737546522002,0.07644680875666929,0.09162171413672154,True,True,0.09162171413672154
+B:B0CF|D1|K2_dep_high,B:B0CF,D1,K2_dep_high,rule (3),covered by Theorem 1,T1_BASE,0.005878390762463343,0.009951046040665754,True,True,0.009951046040665754,0.08690117386288926,0.10444503736530711,True,True,0.10444503736530711
+B:B0CF|D1|K3_hetero_dose,B:B0CF,D1,K3_hetero_dose,rule (3),covered by Theorem 1,T1_BASE,0.008051066240026196,0.013642568088870623,True,True,0.013642568088870623,0.06175048533661766,0.07489295507142485,True,True,0.07489295507142485
+B:B0CF|D1|K4_family_lp,B:B0CF,D1,K4_family_lp,rule (3),covered by Theorem 1,T1_BASE,0.00947856444630638,0.015404881565619817,True,True,0.015404881565619817,0.08097321360380196,0.09875987861364185,True,True,0.09875987861364185
+B:B0CF|D1|K5_family_mitscherlich,B:B0CF,D1,K5_family_mitscherlich,rule (3),covered by Theorem 1,T1_BASE,0.006722113375130616,0.011818154811821958,True,True,0.011818154811821958,0.06932876110251812,0.0846810762813637,True,True,0.0846810762813637
+B:B0CF|D1|K6_family_qp_decline,B:B0CF,D1,K6_family_qp_decline,rule (3),covered by Theorem 1,T1_BASE,0.010323597136549028,0.01617294777106618,True,True,0.01617294777106618,0.06589353041607729,0.07951825159605032,True,True,0.07951825159605032
+B:B0CF|D1|K7_interference,B:B0CF,D1,K7_interference,rule (3),covered by neither,N_K7,0.007238230519480519,0.011908990309494046,True,True,0.011908990309494046,0.06877155256469211,0.08301932832489337,True,True,0.08301932832489337
+B:B0CF|D1|K9_wrong_pi,B:B0CF,D1,K9_wrong_pi,rule (3),covered by Theorem 1,T1_K9_D1,0.01067317762882279,0.016584090274534058,True,True,0.016584090274534058,0.0730504825160262,0.08837313262931333,True,True,0.08837313262931333
+B:B0CF|D2|K0_base,B:B0CF,D2,K0_base,rule (3),covered by Theorem 1,T1_BASE,0.002850378787878788,0.005368958256479929,True,True,0.005368958256479929,0.06900095428341005,0.07833696081751212,True,True,0.07833696081751212
+B:B0CF|D2|K10_binary_candidates,B:B0CF,D2,K10_binary_candidates,rule (3),covered by Theorem 1,T1_BASE,0.008967177937005523,0.01253500825091754,True,True,0.01253500825091754,0.0970922737297006,0.10579647302976208,True,True,0.10579647302976208
+B:B0CF|D2|K11_no_room,B:B0CF,D2,K11_no_room,rule (3),covered by Theorem 1,T1_BASE,0.007211174242424241,0.013936115719172361,True,True,0.013936115719172361,0.07479026842836958,0.09385228805465917,True,True,0.09385228805465917
+B:B0CF|D2|K1_dep_iid,B:B0CF,D2,K1_dep_iid,rule (3),covered by Theorem 1,T1_BASE,0.0059299895506792055,0.011235967658551345,True,True,0.011235967658551345,0.06735033772592457,0.08272135205976955,True,True,0.08272135205976955
+B:B0CF|D2|K2_dep_high,B:B0CF,D2,K2_dep_high,rule (3),covered by Theorem 1,T1_BASE,0.005880994005994006,0.010509515861096972,True,True,0.010509515861096972,0.08586697899005241,0.10212032357140081,True,True,0.10212032357140081
+B:B0CF|D2|K3_hetero_dose,B:B0CF,D2,K3_hetero_dose,rule (3),covered by Theorem 1,T1_BASE,0.0041382575757575755,0.008203390587944951,True,True,0.008203390587944951,0.08488055692115441,0.10157073296460346,True,True,0.10157073296460346
+B:B0CF|D2|K4_family_lp,B:B0CF,D2,K4_family_lp,rule (3),covered by Theorem 1,T1_BASE,0.00196969696969697,0.0047330784253525535,True,True,0.0047330784253525535,0.07382493063595837,0.08803430772175969,True,True,0.08803430772175969
+B:B0CF|D2|K5_family_mitscherlich,B:B0CF,D2,K5_family_mitscherlich,rule (3),covered by Theorem 1,T1_BASE,0.00537405303030303,0.00997318877051457,True,True,0.00997318877051457,0.06434594162994689,0.07906678301688214,True,True,0.07906678301688214
+B:B0CF|D2|K6_family_qp_decline,B:B0CF,D2,K6_family_qp_decline,rule (3),covered by Theorem 1,T1_BASE,0.0029081439393939396,0.005603068985615557,True,True,0.005603068985615557,0.08082975524991529,0.09723656526037773,True,True,0.09723656526037773
+B:B0CF|D2|K7_interference,B:B0CF,D2,K7_interference,rule (3),covered by neither,N_K7,0.003214962121212121,0.005841407181783258,True,True,0.005841407181783258,0.05683061781412977,0.07053750719184197,True,True,0.07053750719184197
+B:B0CF|D2|K9_wrong_pi,B:B0CF,D2,K9_wrong_pi,rule (3),covered by Theorem 1,T1_K9_D2,0.003361742424242424,0.006516681957358316,True,True,0.006516681957358316,0.06358584744198759,0.07939999000488615,True,True,0.07939999000488615
+B:B0CF|D3|K0_base,B:B0CF,D3,K0_base,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:B0CF|D3|K10_binary_candidates,B:B0CF,D3,K10_binary_candidates,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:B0CF|D3|K11_no_room,B:B0CF,D3,K11_no_room,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:B0CF|D3|K1_dep_iid,B:B0CF,D3,K1_dep_iid,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:B0CF|D3|K2_dep_high,B:B0CF,D3,K2_dep_high,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:B0CF|D3|K3_hetero_dose,B:B0CF,D3,K3_hetero_dose,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:B0CF|D3|K4_family_lp,B:B0CF,D3,K4_family_lp,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:B0CF|D3|K5_family_mitscherlich,B:B0CF,D3,K5_family_mitscherlich,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:B0CF|D3|K6_family_qp_decline,B:B0CF,D3,K6_family_qp_decline,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:B0CF|D3|K7_interference,B:B0CF,D3,K7_interference,rule (3),covered by neither,N_K7,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:B0CF|D3|K9_wrong_pi,B:B0CF,D3,K9_wrong_pi,rule (3),covered by neither,N_K9_STRATA,0.0035394367057673508,0.007230474272322556,True,True,0.007230474272322556,0.06471601861931096,0.0774730451983711,True,True,0.0774730451983711
+B:B0CF|D4|K0_base,B:B0CF,D4,K0_base,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:B0CF|D4|K10_binary_candidates,B:B0CF,D4,K10_binary_candidates,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:B0CF|D4|K11_no_room,B:B0CF,D4,K11_no_room,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:B0CF|D4|K1_dep_iid,B:B0CF,D4,K1_dep_iid,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:B0CF|D4|K2_dep_high,B:B0CF,D4,K2_dep_high,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:B0CF|D4|K3_hetero_dose,B:B0CF,D4,K3_hetero_dose,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:B0CF|D4|K4_family_lp,B:B0CF,D4,K4_family_lp,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:B0CF|D4|K5_family_mitscherlich,B:B0CF,D4,K5_family_mitscherlich,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:B0CF|D4|K6_family_qp_decline,B:B0CF,D4,K6_family_qp_decline,rule (3),covered by Theorem 1,T1_BASE,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:B0CF|D4|K7_interference,B:B0CF,D4,K7_interference,rule (3),covered by neither,N_K7,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:B0CF|D4|K9_wrong_pi,B:B0CF,D4,K9_wrong_pi,rule (3),covered by neither,N_K9_STRATA,0.030726460980055253,0.03944315183449085,True,True,0.03944315183449085,0.10391999298485181,0.11811826560451433,True,True,0.11811826560451433
+B:B0CF|D5|K0_base,B:B0CF,D5,K0_base,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:B0CF|D5|K10_binary_candidates,B:B0CF,D5,K10_binary_candidates,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:B0CF|D5|K11_no_room,B:B0CF,D5,K11_no_room,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:B0CF|D5|K1_dep_iid,B:B0CF,D5,K1_dep_iid,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:B0CF|D5|K2_dep_high,B:B0CF,D5,K2_dep_high,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:B0CF|D5|K3_hetero_dose,B:B0CF,D5,K3_hetero_dose,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:B0CF|D5|K4_family_lp,B:B0CF,D5,K4_family_lp,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:B0CF|D5|K5_family_mitscherlich,B:B0CF,D5,K5_family_mitscherlich,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:B0CF|D5|K6_family_qp_decline,B:B0CF,D5,K6_family_qp_decline,rule (5),covered by neither,N_D5,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:B0CF|D5|K7_interference,B:B0CF,D5,K7_interference,rule (5),covered by neither,N_D5_K7,0.0,0.0,True,False,0.0,0.0,0.0,True,False,0.0
+B:B0CF|D5|K9_wrong_pi,B:B0CF,D5,K9_wrong_pi,rule (5),covered by neither,N_D5_K9,0.0,0.0,True,True,0.008585305154099549,0.000304147465437788,0.0007253931843470877,True,True,0.08943956554362117

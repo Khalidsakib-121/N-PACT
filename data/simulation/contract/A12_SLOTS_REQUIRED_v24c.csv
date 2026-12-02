@@ -1,0 +1,283 @@
+macro_id,type,decimals,rounding,printed_form,used_in
+R4H1-band-e20-N,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),staged tables
+R4H1-band-e20-ex,configurations exceeding / total (own: on the method's own target),0,exact,"""k/n"", e.g. 0/12",staged tables
+R4H1-cert-e20-N,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),staged tables
+R4H1-cert-e20-ex,configurations exceeding / total (own: on the method's own target),0,exact,"""k/n"", e.g. 0/12",staged tables
+R4H1-iid-e20-N,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),staged tables
+R4H1-iid-e20-absdN,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),wording v2.4 d861ede0
+R4H1-iid-e20-dN,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),staged tables; wording v2.4 d861ede0
+R4H1-iid-e20-ex,configurations exceeding / total (own: on the method's own target),0,exact,"""k/n"", e.g. 0/12",staged tables
+R4H1-iid-e20-hi,"kg N/ha, interval upper end",1,UP (BOUND:UPPER),e.g. 2.1,staged tables; wording v2.4 d861ede0
+R4H1-iid-e20-levH,interval level in percent,2,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",e.g. 98.75,wording v2.4 d861ede0
+R4H1-iid-e20-levT,interval level in percent,2,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",e.g. 98.75,wording v2.4 d861ede0
+R4H1-iid-e20-lo,"kg N/ha, interval lower end",1,DOWN (BOUND:LOWER),e.g. -3.4 (minus as $-$ by the typesetter),staged tables; wording v2.4 d861ede0
+R4H1-iid-e20-own,configurations exceeding / total (own: on the method's own target),0,exact,"""k/n"", e.g. 0/12",staged tables
+R4H1-iid-e20-pH,Holm-adjusted p,3,"nearest; below 0.001 print ""<0.001""",e.g. 0.031,staged tables; wording v2.4 d861ede0
+R4H1-iid-e20-tosthi,"kg N/ha, interval upper end",1,UP (BOUND:UPPER),e.g. 2.1,wording v2.4 d861ede0
+R4H1-iid-e20-tostlo,"kg N/ha, interval lower end",1,DOWN (BOUND:LOWER),e.g. -3.4 (minus as $-$ by the typesetter),wording v2.4 d861ede0
+R4H1-ipw-e20-N,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),staged tables
+R4H1-ipw-e20-absdN,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),wording v2.4 d861ede0
+R4H1-ipw-e20-dN,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),staged tables; wording v2.4 d861ede0
+R4H1-ipw-e20-ex,configurations exceeding / total (own: on the method's own target),0,exact,"""k/n"", e.g. 0/12",staged tables
+R4H1-ipw-e20-hi,"kg N/ha, interval upper end",1,UP (BOUND:UPPER),e.g. 2.1,staged tables; wording v2.4 d861ede0
+R4H1-ipw-e20-levH,interval level in percent,2,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",e.g. 98.75,wording v2.4 d861ede0
+R4H1-ipw-e20-levT,interval level in percent,2,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",e.g. 98.75,wording v2.4 d861ede0
+R4H1-ipw-e20-lo,"kg N/ha, interval lower end",1,DOWN (BOUND:LOWER),e.g. -3.4 (minus as $-$ by the typesetter),staged tables; wording v2.4 d861ede0
+R4H1-ipw-e20-own,configurations exceeding / total (own: on the method's own target),0,exact,"""k/n"", e.g. 0/12",staged tables
+R4H1-ipw-e20-pH,Holm-adjusted p,3,"nearest; below 0.001 print ""<0.001""",e.g. 0.031,staged tables; wording v2.4 d861ede0
+R4H1-ipw-e20-tosthi,"kg N/ha, interval upper end",1,UP (BOUND:UPPER),e.g. 2.1,wording v2.4 d861ede0
+R4H1-ipw-e20-tostlo,"kg N/ha, interval lower end",1,DOWN (BOUND:LOWER),e.g. -3.4 (minus as $-$ by the typesetter),wording v2.4 d861ede0
+R4H1-ltt-e20-N,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),staged tables
+R4H1-ltt-e20-absdN,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),wording v2.4 d861ede0
+R4H1-ltt-e20-dN,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),staged tables; wording v2.4 d861ede0
+R4H1-ltt-e20-ex,configurations exceeding / total (own: on the method's own target),0,exact,"""k/n"", e.g. 0/12",staged tables
+R4H1-ltt-e20-hi,"kg N/ha, interval upper end",1,UP (BOUND:UPPER),e.g. 2.1,staged tables; wording v2.4 d861ede0
+R4H1-ltt-e20-levH,interval level in percent,2,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",e.g. 98.75,wording v2.4 d861ede0
+R4H1-ltt-e20-levT,interval level in percent,2,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",e.g. 98.75,wording v2.4 d861ede0
+R4H1-ltt-e20-lo,"kg N/ha, interval lower end",1,DOWN (BOUND:LOWER),e.g. -3.4 (minus as $-$ by the typesetter),staged tables; wording v2.4 d861ede0
+R4H1-ltt-e20-own,configurations exceeding / total (own: on the method's own target),0,exact,"""k/n"", e.g. 0/12",staged tables
+R4H1-ltt-e20-pH,Holm-adjusted p,3,"nearest; below 0.001 print ""<0.001""",e.g. 0.031,staged tables; wording v2.4 d861ede0
+R4H1-ltt-e20-tosthi,"kg N/ha, interval upper end",1,UP (BOUND:UPPER),e.g. 2.1,wording v2.4 d861ede0
+R4H1-ltt-e20-tostlo,"kg N/ha, interval lower end",1,DOWN (BOUND:LOWER),e.g. -3.4 (minus as $-$ by the typesetter),wording v2.4 d861ede0
+R4H1-p14-e20-N,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),staged tables
+R4H1-p14-e20-ex,configurations exceeding / total (own: on the method's own target),0,exact,"""k/n"", e.g. 0/12",staged tables
+R4H1-pg-e20-N,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),staged tables
+R4H1-pg-e20-ex,configurations exceeding / total (own: on the method's own target),0,exact,"""k/n"", e.g. 0/12",staged tables
+R4H1-unc-e20-N,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),staged tables
+R4H1-unc-e20-ex,configurations exceeding / total (own: on the method's own target),0,exact,"""k/n"", e.g. 0/12",staged tables
+R4H1B-iid-e20-N,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),staged tables
+R4H1B-iid-e20-absdN,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),wording v2.4 d861ede0
+R4H1B-iid-e20-dN,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),staged tables; wording v2.4 d861ede0
+R4H1B-iid-e20-ex,configurations exceeding / total (own: on the method's own target),0,exact,"""k/n"", e.g. 0/12",staged tables
+R4H1B-iid-e20-hi,"kg N/ha, interval upper end",1,UP (BOUND:UPPER),e.g. 2.1,staged tables; wording v2.4 d861ede0
+R4H1B-iid-e20-levH,interval level in percent,2,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",e.g. 98.75,wording v2.4 d861ede0
+R4H1B-iid-e20-levT,interval level in percent,2,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",e.g. 98.75,wording v2.4 d861ede0
+R4H1B-iid-e20-lo,"kg N/ha, interval lower end",1,DOWN (BOUND:LOWER),e.g. -3.4 (minus as $-$ by the typesetter),staged tables; wording v2.4 d861ede0
+R4H1B-iid-e20-own,configurations exceeding / total (own: on the method's own target),0,exact,"""k/n"", e.g. 0/12",staged tables
+R4H1B-iid-e20-pH,Holm-adjusted p,3,"nearest; below 0.001 print ""<0.001""",e.g. 0.031,staged tables; wording v2.4 d861ede0
+R4H1B-iid-e20-tosthi,"kg N/ha, interval upper end",1,UP (BOUND:UPPER),e.g. 2.1,wording v2.4 d861ede0
+R4H1B-iid-e20-tostlo,"kg N/ha, interval lower end",1,DOWN (BOUND:LOWER),e.g. -3.4 (minus as $-$ by the typesetter),wording v2.4 d861ede0
+R4H1B-ipw-e20-N,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),staged tables
+R4H1B-ipw-e20-absdN,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),wording v2.4 d861ede0
+R4H1B-ipw-e20-dN,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),staged tables; wording v2.4 d861ede0
+R4H1B-ipw-e20-ex,configurations exceeding / total (own: on the method's own target),0,exact,"""k/n"", e.g. 0/12",staged tables
+R4H1B-ipw-e20-hi,"kg N/ha, interval upper end",1,UP (BOUND:UPPER),e.g. 2.1,staged tables; wording v2.4 d861ede0
+R4H1B-ipw-e20-levH,interval level in percent,2,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",e.g. 98.75,wording v2.4 d861ede0
+R4H1B-ipw-e20-levT,interval level in percent,2,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",e.g. 98.75,wording v2.4 d861ede0
+R4H1B-ipw-e20-lo,"kg N/ha, interval lower end",1,DOWN (BOUND:LOWER),e.g. -3.4 (minus as $-$ by the typesetter),staged tables; wording v2.4 d861ede0
+R4H1B-ipw-e20-own,configurations exceeding / total (own: on the method's own target),0,exact,"""k/n"", e.g. 0/12",staged tables
+R4H1B-ipw-e20-pH,Holm-adjusted p,3,"nearest; below 0.001 print ""<0.001""",e.g. 0.031,staged tables; wording v2.4 d861ede0
+R4H1B-ipw-e20-tosthi,"kg N/ha, interval upper end",1,UP (BOUND:UPPER),e.g. 2.1,wording v2.4 d861ede0
+R4H1B-ipw-e20-tostlo,"kg N/ha, interval lower end",1,DOWN (BOUND:LOWER),e.g. -3.4 (minus as $-$ by the typesetter),wording v2.4 d861ede0
+R4H1B-ltt-e20-N,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),staged tables
+R4H1B-ltt-e20-absdN,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),wording v2.4 d861ede0
+R4H1B-ltt-e20-dN,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),staged tables; wording v2.4 d861ede0
+R4H1B-ltt-e20-ex,configurations exceeding / total (own: on the method's own target),0,exact,"""k/n"", e.g. 0/12",staged tables
+R4H1B-ltt-e20-hi,"kg N/ha, interval upper end",1,UP (BOUND:UPPER),e.g. 2.1,staged tables; wording v2.4 d861ede0
+R4H1B-ltt-e20-levH,interval level in percent,2,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",e.g. 98.75,wording v2.4 d861ede0
+R4H1B-ltt-e20-levT,interval level in percent,2,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",e.g. 98.75,wording v2.4 d861ede0
+R4H1B-ltt-e20-lo,"kg N/ha, interval lower end",1,DOWN (BOUND:LOWER),e.g. -3.4 (minus as $-$ by the typesetter),staged tables; wording v2.4 d861ede0
+R4H1B-ltt-e20-own,configurations exceeding / total (own: on the method's own target),0,exact,"""k/n"", e.g. 0/12",staged tables
+R4H1B-ltt-e20-pH,Holm-adjusted p,3,"nearest; below 0.001 print ""<0.001""",e.g. 0.031,staged tables; wording v2.4 d861ede0
+R4H1B-ltt-e20-tosthi,"kg N/ha, interval upper end",1,UP (BOUND:UPPER),e.g. 2.1,wording v2.4 d861ede0
+R4H1B-ltt-e20-tostlo,"kg N/ha, interval lower end",1,DOWN (BOUND:LOWER),e.g. -3.4 (minus as $-$ by the typesetter),wording v2.4 d861ede0
+R4H2-hi-e20-dN,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),staged tables
+R4H2-hi-e20-ddef,deferral-share difference,2,nearest,"e.g. -0.04 [CI as ""lo, hi"" in the same cell, 2 decimals]",staged tables
+R4H2-hi-e20-dsk,pinball-loss difference (t/ha),2,nearest,e.g. 0.01,staged tables
+R4H2-hi-e20-hi,"kg N/ha, interval upper end",1,UP (BOUND:UPPER),e.g. 2.1,staged tables
+R4H2-hi-e20-lo,"kg N/ha, interval lower end",1,DOWN (BOUND:LOWER),e.g. -3.4 (minus as $-$ by the typesetter),staged tables
+R4H2-nc-e20-dN,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),staged tables
+R4H2-nc-e20-ddef,deferral-share difference,2,nearest,"e.g. -0.04 [CI as ""lo, hi"" in the same cell, 2 decimals]",staged tables
+R4H2-nc-e20-dsk,pinball-loss difference (t/ha),2,nearest,e.g. 0.01,staged tables
+R4H2-nc-e20-hi,"kg N/ha, interval upper end",1,UP (BOUND:UPPER),e.g. 2.1,staged tables
+R4H2-nc-e20-lo,"kg N/ha, interval lower end",1,DOWN (BOUND:LOWER),e.g. -3.4 (minus as $-$ by the typesetter),staged tables
+R4H2-nc-e20-read,negative-control reading,,exact text,"""no leak"" | ""leak""",staged tables
+R4H2-s2-e20-dN,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),staged tables
+R4H2-s2-e20-ddef,deferral-share difference,2,nearest,"e.g. -0.04 [CI as ""lo, hi"" in the same cell, 2 decimals]",staged tables
+R4H2-s2-e20-dsk,pinball-loss difference (t/ha),2,nearest,e.g. 0.01,staged tables
+R4H2-s2-e20-hi,"kg N/ha, interval upper end",1,UP (BOUND:UPPER),e.g. 2.1,staged tables
+R4H2-s2-e20-lo,"kg N/ha, interval lower end",1,DOWN (BOUND:LOWER),e.g. -3.4 (minus as $-$ by the typesetter),staged tables
+R4H2-tp-e20-absdN,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),wording v2.4 d861ede0
+R4H2-tp-e20-dN,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),staged tables; wording v2.4 d861ede0
+R4H2-tp-e20-ddef,deferral-share difference,2,nearest,"e.g. -0.04 [CI as ""lo, hi"" in the same cell, 2 decimals]",staged tables
+R4H2-tp-e20-dsk,pinball-loss difference (t/ha),2,nearest,e.g. 0.01,staged tables
+R4H2-tp-e20-hi,"kg N/ha, interval upper end",1,UP (BOUND:UPPER),e.g. 2.1,staged tables; wording v2.4 d861ede0
+R4H2-tp-e20-levH,interval level in percent,2,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",e.g. 98.75,wording v2.4 d861ede0
+R4H2-tp-e20-levT,interval level in percent,2,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",e.g. 98.75,wording v2.4 d861ede0
+R4H2-tp-e20-lo,"kg N/ha, interval lower end",1,DOWN (BOUND:LOWER),e.g. -3.4 (minus as $-$ by the typesetter),staged tables; wording v2.4 d861ede0
+R4H2-tp-e20-ncfg,count,0,exact (integer),e.g. 23,wording v2.4 d861ede0
+R4H2-tp-e20-nfail,count,0,exact (integer),e.g. 23,wording v2.4 d861ede0
+R4H2-tp-e20-pH,Holm-adjusted p,3,"nearest; below 0.001 print ""<0.001""",e.g. 0.031,staged tables; wording v2.4 d861ede0
+R4H2-tp-e20-read,H2 reading (pre-fixed rule),,exact text,"gain | no material change | inconclusive | loss | unstable | gain, validity failure",staged tables
+R4H2-tp-e20-tosthi,"kg N/ha, interval upper end",1,UP (BOUND:UPPER),e.g. 2.1,wording v2.4 d861ede0
+R4H2-tp-e20-tostlo,"kg N/ha, interval lower end",1,DOWN (BOUND:LOWER),e.g. -3.4 (minus as $-$ by the typesetter),wording v2.4 d861ede0
+R4H2-tps-e20-absdN,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),wording v2.4 d861ede0
+R4H2-tps-e20-dN,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),staged tables; wording v2.4 d861ede0
+R4H2-tps-e20-ddef,deferral-share difference,2,nearest,"e.g. -0.04 [CI as ""lo, hi"" in the same cell, 2 decimals]",staged tables
+R4H2-tps-e20-dsk,pinball-loss difference (t/ha),2,nearest,e.g. 0.01,staged tables
+R4H2-tps-e20-hi,"kg N/ha, interval upper end",1,UP (BOUND:UPPER),e.g. 2.1,staged tables; wording v2.4 d861ede0
+R4H2-tps-e20-levH,interval level in percent,2,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",e.g. 98.75,wording v2.4 d861ede0
+R4H2-tps-e20-levT,interval level in percent,2,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",e.g. 98.75,wording v2.4 d861ede0
+R4H2-tps-e20-lo,"kg N/ha, interval lower end",1,DOWN (BOUND:LOWER),e.g. -3.4 (minus as $-$ by the typesetter),staged tables; wording v2.4 d861ede0
+R4H2-tps-e20-ncfg,count,0,exact (integer),e.g. 23,wording v2.4 d861ede0
+R4H2-tps-e20-nfail,count,0,exact (integer),e.g. 23,wording v2.4 d861ede0
+R4H2-tps-e20-pH,Holm-adjusted p,3,"nearest; below 0.001 print ""<0.001""",e.g. 0.031,staged tables; wording v2.4 d861ede0
+R4H2-tps-e20-read,H2 reading (pre-fixed rule),,exact text,"gain | no material change | inconclusive | loss | unstable | gain, validity failure",staged tables
+R4H2-tps-e20-tosthi,"kg N/ha, interval upper end",1,UP (BOUND:UPPER),e.g. 2.1,wording v2.4 d861ede0
+R4H2-tps-e20-tostlo,"kg N/ha, interval lower end",1,DOWN (BOUND:LOWER),e.g. -3.4 (minus as $-$ by the typesetter),wording v2.4 d861ede0
+R4H2-ts-e10-absdN,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),wording v2.4 d861ede0
+R4H2-ts-e10-dN,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),staged tables; wording v2.4 d861ede0
+R4H2-ts-e10-ddef,deferral-share difference,2,nearest,"e.g. -0.04 [CI as ""lo, hi"" in the same cell, 2 decimals]",staged tables
+R4H2-ts-e10-dsk,pinball-loss difference (t/ha),2,nearest,e.g. 0.01,staged tables
+R4H2-ts-e10-hi,"kg N/ha, interval upper end",1,UP (BOUND:UPPER),e.g. 2.1,staged tables; wording v2.4 d861ede0
+R4H2-ts-e10-levH,interval level in percent,2,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",e.g. 98.75,wording v2.4 d861ede0
+R4H2-ts-e10-levT,interval level in percent,2,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",e.g. 98.75,wording v2.4 d861ede0
+R4H2-ts-e10-lo,"kg N/ha, interval lower end",1,DOWN (BOUND:LOWER),e.g. -3.4 (minus as $-$ by the typesetter),staged tables; wording v2.4 d861ede0
+R4H2-ts-e10-ncfg,count,0,exact (integer),e.g. 23,wording v2.4 d861ede0
+R4H2-ts-e10-nfail,count,0,exact (integer),e.g. 23,wording v2.4 d861ede0
+R4H2-ts-e10-pH,Holm-adjusted p,3,"nearest; below 0.001 print ""<0.001""",e.g. 0.031,staged tables; wording v2.4 d861ede0
+R4H2-ts-e10-read,H2 reading (pre-fixed rule),,exact text,"gain | no material change | inconclusive | loss | unstable | gain, validity failure",staged tables
+R4H2-ts-e10-tosthi,"kg N/ha, interval upper end",1,UP (BOUND:UPPER),e.g. 2.1,wording v2.4 d861ede0
+R4H2-ts-e10-tostlo,"kg N/ha, interval lower end",1,DOWN (BOUND:LOWER),e.g. -3.4 (minus as $-$ by the typesetter),wording v2.4 d861ede0
+R4H2-ts-e20-absdN,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),wording v2.4 d861ede0
+R4H2-ts-e20-dN,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),staged tables; wording v2.4 d861ede0
+R4H2-ts-e20-ddef,deferral-share difference,2,nearest,"e.g. -0.04 [CI as ""lo, hi"" in the same cell, 2 decimals]",staged tables
+R4H2-ts-e20-dsk,pinball-loss difference (t/ha),2,nearest,e.g. 0.01,staged tables
+R4H2-ts-e20-hi,"kg N/ha, interval upper end",1,UP (BOUND:UPPER),e.g. 2.1,staged tables; wording v2.4 d861ede0
+R4H2-ts-e20-levH,interval level in percent,2,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",e.g. 98.75,wording v2.4 d861ede0
+R4H2-ts-e20-levT,interval level in percent,2,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",e.g. 98.75,wording v2.4 d861ede0
+R4H2-ts-e20-lo,"kg N/ha, interval lower end",1,DOWN (BOUND:LOWER),e.g. -3.4 (minus as $-$ by the typesetter),staged tables; wording v2.4 d861ede0
+R4H2-ts-e20-ncfg,count,0,exact (integer),e.g. 23,wording v2.4 d861ede0
+R4H2-ts-e20-nfail,count,0,exact (integer),e.g. 23,wording v2.4 d861ede0
+R4H2-ts-e20-pH,Holm-adjusted p,3,"nearest; below 0.001 print ""<0.001""",e.g. 0.031,staged tables; wording v2.4 d861ede0
+R4H2-ts-e20-read,H2 reading (pre-fixed rule),,exact text,"gain | no material change | inconclusive | loss | unstable | gain, validity failure",staged tables
+R4H2-ts-e20-tosthi,"kg N/ha, interval upper end",1,UP (BOUND:UPPER),e.g. 2.1,wording v2.4 d861ede0
+R4H2-ts-e20-tostlo,"kg N/ha, interval lower end",1,DOWN (BOUND:LOWER),e.g. -3.4 (minus as $-$ by the typesetter),wording v2.4 d861ede0
+R4H5-e10-absdN,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),wording v2.4 d861ede0
+R4H5-e10-dN,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),wording v2.4 d861ede0
+R4H5-e10-hi,"kg N/ha, interval upper end",1,UP (BOUND:UPPER),e.g. 2.1,wording v2.4 d861ede0
+R4H5-e10-levH,interval level in percent,2,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",e.g. 98.75,wording v2.4 d861ede0
+R4H5-e10-levT,interval level in percent,2,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",e.g. 98.75,wording v2.4 d861ede0
+R4H5-e10-lo,"kg N/ha, interval lower end",1,DOWN (BOUND:LOWER),e.g. -3.4 (minus as $-$ by the typesetter),wording v2.4 d861ede0
+R4H5-e10-ncfg,count,0,exact (integer),e.g. 23,wording v2.4 d861ede0
+R4H5-e10-nfail,count,0,exact (integer),e.g. 23,wording v2.4 d861ede0
+R4H5-e10-pH,Holm-adjusted p,3,"nearest; below 0.001 print ""<0.001""",e.g. 0.031,wording v2.4 d861ede0
+R4H5-e10-tosthi,"kg N/ha, interval upper end",1,UP (BOUND:UPPER),e.g. 2.1,wording v2.4 d861ede0
+R4H5-e10-tostlo,"kg N/ha, interval lower end",1,DOWN (BOUND:LOWER),e.g. -3.4 (minus as $-$ by the typesetter),wording v2.4 d861ede0
+R4H5-e20-absdN,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),wording v2.4 d861ede0
+R4H5-e20-allN,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),wording v2.4 d861ede0
+R4H5-e20-dN,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),wording v2.4 d861ede0
+R4H5-e20-hi,"kg N/ha, interval upper end",1,UP (BOUND:UPPER),e.g. 2.1,wording v2.4 d861ede0
+R4H5-e20-levH,interval level in percent,2,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",e.g. 98.75,wording v2.4 d861ede0
+R4H5-e20-levT,interval level in percent,2,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",e.g. 98.75,wording v2.4 d861ede0
+R4H5-e20-lo,"kg N/ha, interval lower end",1,DOWN (BOUND:LOWER),e.g. -3.4 (minus as $-$ by the typesetter),wording v2.4 d861ede0
+R4H5-e20-ncfg,count,0,exact (integer),e.g. 23,wording v2.4 d861ede0
+R4H5-e20-nfail,count,0,exact (integer),e.g. 23,wording v2.4 d861ede0
+R4H5-e20-pH,Holm-adjusted p,3,"nearest; below 0.001 print ""<0.001""",e.g. 0.031,wording v2.4 d861ede0
+R4H5-e20-tosthi,"kg N/ha, interval upper end",1,UP (BOUND:UPPER),e.g. 2.1,wording v2.4 d861ede0
+R4H5-e20-tostlo,"kg N/ha, interval lower end",1,DOWN (BOUND:LOWER),e.g. -3.4 (minus as $-$ by the typesetter),wording v2.4 d861ede0
+R4RC-cellC,Table D: eligible / calibration cells,0,exact,"""N / n_cal"", e.g. 192 / 134",staged tables
+R4RC-cellP,Table D: eligible / calibration cells,0,exact,"""N / n_cal"", e.g. 192 / 134",staged tables
+R4RC-cellX,Table D: eligible / calibration cells,0,exact,"""N / n_cal"", e.g. 192 / 134",staged tables
+R4RC-colC,Table D: number of covariate columns,0,exact,e.g. 14,staged tables
+R4RC-colP,Table D: number of covariate columns,0,exact,e.g. 14,staged tables
+R4RC-colX,Table D: number of covariate columns,0,exact,e.g. 14,staged tables
+R4RC-lamC,Table D: group sizes and threshold,,exact text,"e.g. ""6, 4; 0.31"" (as in the reconciliation trace)",staged tables
+R4RC-lamP,Table D: group sizes and threshold,,exact text,"e.g. ""6, 4; 0.31"" (as in the reconciliation trace)",staged tables
+R4RC-lamX,Table D: group sizes and threshold,,exact text,"e.g. ""6, 4; 0.31"" (as in the reconciliation trace)",staged tables
+R4RC-ordmax,Table D: percent of decisions,1,nearest (ordmax UP),e.g. 4.3,staged tables
+R4RC-ordmean,Table D: percent of decisions,1,nearest (ordmax UP),e.g. 4.3,staged tables
+R4RC-q50C,Table D: largest absolute difference (t/ha),3,UP (a maximum),e.g. 0.004,staged tables
+R4RC-q50X,Table D: largest absolute difference (t/ha),3,UP (a maximum),e.g. 0.004,staged tables
+R4RC-recX,Table D: percent of decisions,1,nearest (ordmax UP),e.g. 4.3,staged tables
+R4RC-round,Table D: largest absolute difference (t/ha),3,UP (a maximum),e.g. 0.004,staged tables
+R4RD-16-e10-verd,earlier field-year verdict label,,exact text,certified | inconclusive | not certified | fail,staged tables
+R4RD-16-e20-verd,earlier field-year verdict label,,exact text,certified | inconclusive | not certified | fail,staged tables
+R4RD-16-phat,outcome-blind permutation probability,3,nearest,e.g. 0.061,staged tables
+R4RD-16-read,region reading,,exact text,"henrys 2018: ""invariant by construction""; earlier field-years: ""design-conditional; diagnostics adverse"" or ""design-conditional""",staged tables
+R4RD-18-Nn,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),staged tables; wording v2.4 d861ede0
+R4RD-18-Nu,kg N/ha,1,nearest,e.g. 12.3 (absdN: absolute value),staged tables; wording v2.4 d861ede0
+R4RD-18-ax5,metres (protocol constant),0,exact,5,wording v2.4 d861ede0
+R4RD-18-e20-est,"risk, point estimate",3,nearest,e.g. 0.112,wording v2.4 d861ede0
+R4RD-18-e20-flb,"risk, lower bound",3,DOWN (BOUND:LOWER),e.g. 0.041,wording v2.4 d861ede0
+R4RD-18-e20-lb,"risk, lower bound",3,DOWN (BOUND:LOWER),e.g. 0.041,wording v2.4 d861ede0
+R4RD-18-e20-ub,"risk, upper bound",3,UP (BOUND:UPPER),e.g. 0.183,wording v2.4 d861ede0
+R4RD-18-e20-verd,henrys 2018 verdict label,,exact text,certified | inconclusive | not certified | fail | vacuous (nothing prescribed) | ensembles disagree,staged tables
+R4RD-18-m2lb,"risk, lower bound",3,DOWN (BOUND:LOWER),e.g. 0.041,wording v2.4 d861ede0
+R4RD-18-m2ub,"risk, upper bound",3,UP (BOUND:UPPER),e.g. 0.183,wording v2.4 d861ede0
+R4RD-18-miss,count,0,exact (integer),e.g. 23,staged tables; wording v2.4 d861ede0
+R4RD-18-npa,count,0,exact (integer),e.g. 23,wording v2.4 d861ede0
+R4RD-18-npb,count,0,exact (integer),e.g. 23,wording v2.4 d861ede0
+R4RD-18-npres,count,0,exact (integer),e.g. 23,wording v2.4 d861ede0
+R4RD-18-read,region reading,,exact text,"henrys 2018: ""invariant by construction""; earlier field-years: ""design-conditional; diagnostics adverse"" or ""design-conditional""",staged tables
+R4RD-18-ux10,percent threshold (protocol constant),0,exact,"25, 10, 50",wording v2.4 d861ede0
+R4RD-18-ux25,percent threshold (protocol constant),0,exact,"25, 10, 50",wording v2.4 d861ede0
+R4RD-18-ux50,percent threshold (protocol constant),0,exact,"25, 10, 50",wording v2.4 d861ede0
+R4RD-s-core,count,0,exact (integer),e.g. 9,staged tables
+R4RD-s-e20-verd,earlier field-year verdict label,,exact text,certified | inconclusive | not certified | fail,staged tables
+R4RD-s-miss,count,0,exact (integer),e.g. 23,staged tables
+R4RD-s-read,region reading,,exact text,"henrys 2018: ""invariant by construction""; earlier field-years: ""design-conditional; diagnostics adverse"" or ""design-conditional""",staged tables
+R4CX-p9-A-e20-N,"kg N/ha, CONTEXT: the method's own mean N saved",1,nearest,e.g. 12.3,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p9-A-e20-lo,"kg N/ha, 95% cluster-t interval lower end, CONTEXT",1,DOWN (BOUND:LOWER),e.g. 10.1,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p9-A-e20-hi,"kg N/ha, 95% cluster-t interval upper end, CONTEXT",1,UP (BOUND:UPPER),e.g. 14.6,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p9-A-e20-ex,"configurations exceeding eps on R_cert / total, CONTEXT",0,exact,"""k/n"", e.g. 3/10",staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p9-A-e10-N,"kg N/ha, CONTEXT: the method's own mean N saved",1,nearest,e.g. 12.3,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p9-A-e10-lo,"kg N/ha, 95% cluster-t interval lower end, CONTEXT",1,DOWN (BOUND:LOWER),e.g. 10.1,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p9-A-e10-hi,"kg N/ha, 95% cluster-t interval upper end, CONTEXT",1,UP (BOUND:UPPER),e.g. 14.6,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p9-A-e10-ex,"configurations exceeding eps on R_cert / total, CONTEXT",0,exact,"""k/n"", e.g. 3/10",staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p9-B-e20-N,"kg N/ha, CONTEXT: the method's own mean N saved",1,nearest,e.g. 12.3,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p9-B-e20-lo,"kg N/ha, 95% cluster-t interval lower end, CONTEXT",1,DOWN (BOUND:LOWER),e.g. 10.1,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p9-B-e20-hi,"kg N/ha, 95% cluster-t interval upper end, CONTEXT",1,UP (BOUND:UPPER),e.g. 14.6,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p9-B-e20-ex,"configurations exceeding eps on R_cert / total, CONTEXT",0,exact,"""k/n"", e.g. 3/10",staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p9-B-e10-N,"kg N/ha, CONTEXT: the method's own mean N saved",1,nearest,e.g. 12.3,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p9-B-e10-lo,"kg N/ha, 95% cluster-t interval lower end, CONTEXT",1,DOWN (BOUND:LOWER),e.g. 10.1,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p9-B-e10-hi,"kg N/ha, 95% cluster-t interval upper end, CONTEXT",1,UP (BOUND:UPPER),e.g. 14.6,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p9-B-e10-ex,"configurations exceeding eps on R_cert / total, CONTEXT",0,exact,"""k/n"", e.g. 3/10",staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p9f-A-e20-N,"kg N/ha, CONTEXT: the method's own mean N saved",1,nearest,e.g. 12.3,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p9f-A-e20-lo,"kg N/ha, 95% cluster-t interval lower end, CONTEXT",1,DOWN (BOUND:LOWER),e.g. 10.1,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p9f-A-e20-hi,"kg N/ha, 95% cluster-t interval upper end, CONTEXT",1,UP (BOUND:UPPER),e.g. 14.6,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p9f-A-e20-ex,"configurations exceeding eps on R_cert / total, CONTEXT",0,exact,"""k/n"", e.g. 3/10",staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p9f-A-e10-N,"kg N/ha, CONTEXT: the method's own mean N saved",1,nearest,e.g. 12.3,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p9f-A-e10-lo,"kg N/ha, 95% cluster-t interval lower end, CONTEXT",1,DOWN (BOUND:LOWER),e.g. 10.1,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p9f-A-e10-hi,"kg N/ha, 95% cluster-t interval upper end, CONTEXT",1,UP (BOUND:UPPER),e.g. 14.6,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p9f-A-e10-ex,"configurations exceeding eps on R_cert / total, CONTEXT",0,exact,"""k/n"", e.g. 3/10",staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p9f-B-e20-N,"kg N/ha, CONTEXT: the method's own mean N saved",1,nearest,e.g. 12.3,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p9f-B-e20-lo,"kg N/ha, 95% cluster-t interval lower end, CONTEXT",1,DOWN (BOUND:LOWER),e.g. 10.1,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p9f-B-e20-hi,"kg N/ha, 95% cluster-t interval upper end, CONTEXT",1,UP (BOUND:UPPER),e.g. 14.6,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p9f-B-e20-ex,"configurations exceeding eps on R_cert / total, CONTEXT",0,exact,"""k/n"", e.g. 3/10",staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p9f-B-e10-N,"kg N/ha, CONTEXT: the method's own mean N saved",1,nearest,e.g. 12.3,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p9f-B-e10-lo,"kg N/ha, 95% cluster-t interval lower end, CONTEXT",1,DOWN (BOUND:LOWER),e.g. 10.1,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p9f-B-e10-hi,"kg N/ha, 95% cluster-t interval upper end, CONTEXT",1,UP (BOUND:UPPER),e.g. 14.6,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p9f-B-e10-ex,"configurations exceeding eps on R_cert / total, CONTEXT",0,exact,"""k/n"", e.g. 3/10",staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p10-A-e20-N,"kg N/ha, CONTEXT: the method's own mean N saved",1,nearest,e.g. 12.3,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p10-A-e20-lo,"kg N/ha, 95% cluster-t interval lower end, CONTEXT",1,DOWN (BOUND:LOWER),e.g. 10.1,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p10-A-e20-hi,"kg N/ha, 95% cluster-t interval upper end, CONTEXT",1,UP (BOUND:UPPER),e.g. 14.6,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p10-A-e20-ex,"configurations exceeding eps on R_cert / total, CONTEXT",0,exact,"""k/n"", e.g. 3/10",staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p10-A-e10-N,"kg N/ha, CONTEXT: the method's own mean N saved",1,nearest,e.g. 12.3,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p10-A-e10-lo,"kg N/ha, 95% cluster-t interval lower end, CONTEXT",1,DOWN (BOUND:LOWER),e.g. 10.1,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p10-A-e10-hi,"kg N/ha, 95% cluster-t interval upper end, CONTEXT",1,UP (BOUND:UPPER),e.g. 14.6,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p10-A-e10-ex,"configurations exceeding eps on R_cert / total, CONTEXT",0,exact,"""k/n"", e.g. 3/10",staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p10-B-e20-N,"kg N/ha, CONTEXT: the method's own mean N saved",1,nearest,e.g. 12.3,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p10-B-e20-lo,"kg N/ha, 95% cluster-t interval lower end, CONTEXT",1,DOWN (BOUND:LOWER),e.g. 10.1,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p10-B-e20-hi,"kg N/ha, 95% cluster-t interval upper end, CONTEXT",1,UP (BOUND:UPPER),e.g. 14.6,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p10-B-e20-ex,"configurations exceeding eps on R_cert / total, CONTEXT",0,exact,"""k/n"", e.g. 3/10",staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p10-B-e10-N,"kg N/ha, CONTEXT: the method's own mean N saved",1,nearest,e.g. 12.3,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p10-B-e10-lo,"kg N/ha, 95% cluster-t interval lower end, CONTEXT",1,DOWN (BOUND:LOWER),e.g. 10.1,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p10-B-e10-hi,"kg N/ha, 95% cluster-t interval upper end, CONTEXT",1,UP (BOUND:UPPER),e.g. 14.6,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p10-B-e10-ex,"configurations exceeding eps on R_cert / total, CONTEXT",0,exact,"""k/n"", e.g. 3/10",staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p11-A-e20-N,"kg N/ha, CONTEXT: the method's own mean N saved",1,nearest,e.g. 12.3,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p11-A-e20-lo,"kg N/ha, 95% cluster-t interval lower end, CONTEXT",1,DOWN (BOUND:LOWER),e.g. 10.1,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p11-A-e20-hi,"kg N/ha, 95% cluster-t interval upper end, CONTEXT",1,UP (BOUND:UPPER),e.g. 14.6,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p11-A-e20-ex,"configurations exceeding eps on R_cert / total, CONTEXT",0,exact,"""k/n"", e.g. 3/10",staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p11-A-e10-N,"kg N/ha, CONTEXT: the method's own mean N saved",1,nearest,e.g. 12.3,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p11-A-e10-lo,"kg N/ha, 95% cluster-t interval lower end, CONTEXT",1,DOWN (BOUND:LOWER),e.g. 10.1,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p11-A-e10-hi,"kg N/ha, 95% cluster-t interval upper end, CONTEXT",1,UP (BOUND:UPPER),e.g. 14.6,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p11-A-e10-ex,"configurations exceeding eps on R_cert / total, CONTEXT",0,exact,"""k/n"", e.g. 3/10",staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p11-B-e20-N,"kg N/ha, CONTEXT: the method's own mean N saved",1,nearest,e.g. 12.3,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p11-B-e20-lo,"kg N/ha, 95% cluster-t interval lower end, CONTEXT",1,DOWN (BOUND:LOWER),e.g. 10.1,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p11-B-e20-hi,"kg N/ha, 95% cluster-t interval upper end, CONTEXT",1,UP (BOUND:UPPER),e.g. 14.6,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p11-B-e20-ex,"configurations exceeding eps on R_cert / total, CONTEXT",0,exact,"""k/n"", e.g. 3/10",staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p11-B-e10-N,"kg N/ha, CONTEXT: the method's own mean N saved",1,nearest,e.g. 12.3,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p11-B-e10-lo,"kg N/ha, 95% cluster-t interval lower end, CONTEXT",1,DOWN (BOUND:LOWER),e.g. 10.1,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p11-B-e10-hi,"kg N/ha, 95% cluster-t interval upper end, CONTEXT",1,UP (BOUND:UPPER),e.g. 14.6,staged supplement table tab:h1context (DEV-R4-53)
+R4CX-p11-B-e10-ex,"configurations exceeding eps on R_cert / total, CONTEXT",0,exact,"""k/n"", e.g. 3/10",staged supplement table tab:h1context (DEV-R4-53)

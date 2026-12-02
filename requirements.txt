@@ -1,0 +1,19 @@
+# Pinned environment of every production run (CPython 3.12.10). Install with:  pip install -r requirements.txt
+# lightgbm must NOT be installed: the frozen learner (v3_core._make_regressor) would silently switch backend; the code asserts this.
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+joblib==1.5.2
+threadpoolctl==3.8.0
+matplotlib==3.10.8
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.68.0
+kiwisolver==1.5.1
+packaging==26.3
+pillow==13.0.0
+pyparsing==3.3.3
+python-dateutil==4.0.0
+pytz==2026.6
+tzdata==2026.6

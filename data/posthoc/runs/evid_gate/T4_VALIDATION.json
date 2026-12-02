@@ -1,0 +1,120 @@
+{
+ "what": "Validation V1-V4 of EVID_SPEC_T4.md; rules (3) and (4) only; no gated rule computed",
+ "spec_sha256": "12d67d4240c9517e84916ede51e0d09b020012a08ab621cdfcc495c4c83e06dd",
+ "inputs": {
+  "Y1_ARM_CELLS_part20261114T200520Z.csv.gz": "afdf298133c9c3286bc5a8fe13defff59118ab30f155e01cacfef2f51e194756",
+  "rows_2516_1794537781.jsonl.gz": "e64a3dcf6f8baa776b1fa413c2dccdb98cf39ac8e9d169fbcbed9666c888fb56"
+ },
+ "counts": {
+  "world_levels": 6000,
+  "cells": 420000,
+  "V1_Yobs_not_bitwise_equal": 0,
+  "aggregates_compared": 84000,
+  "stored_world_levels_rule3_prescribes_e0.1": 255,
+  "stored_world_levels_rule4_prescribes_e0.1": 315,
+  "stored_world_levels_rule3_prescribes_e0.2": 777,
+  "stored_world_levels_rule4_prescribes_e0.2": 979,
+  "worlds": 3000
+ },
+ "mismatches": {
+  "V1_A": 0,
+  "V1_Yobs_differs_1e-9": 0,
+  "V1_Yobs_nonfinite": 0,
+  "V1_Ypo": 0,
+  "V1_cal": 0,
+  "V1_cluster_id": 0,
+  "V1_stratum": 0,
+  "V2_base_iff_minus_inf": 0,
+  "V2_d": 0,
+  "V2_fail_d": 0,
+  "V2_fail_observed_yield": 0,
+  "V2_g": 0,
+  "V2_in_U": 0,
+  "V3_agg_n_saved_cert": 0,
+  "V3_agg_n_saved_kg_ha_all": 0,
+  "V3_agg_prescribed_share_all": 0,
+  "V3_agg_true_fail_obs": 0,
+  "V3_agg_true_fail_unobs": 0,
+  "V3_agg_true_n_saved_cal": 0,
+  "V3_agg_true_prescribed_share_cal": 0,
+  "V3_rule3_cells": 0,
+  "V4_agg_n_saved_cert": 0,
+  "V4_agg_n_saved_kg_ha_all": 0,
+  "V4_agg_prescribed_share_all": 0,
+  "V4_agg_true_fail_obs": 0,
+  "V4_agg_true_fail_unobs": 0,
+  "V4_agg_true_n_saved_cal": 0,
+  "V4_agg_true_prescribed_share_cal": 0,
+  "V4_rule4_cells_vs_frozen_function": 0
+ },
+ "rates_kg_ha_and_base_index": {
+  "A-field:sec1east_2017": [
+   [
+    0.0,
+    40.0,
+    80.0,
+    120.0,
+    160.0,
+    200.0
+   ],
+   4
+  ],
+  "A-field:sec1west_2016": [
+   [
+    0.0,
+    40.0,
+    80.0,
+    120.0,
+    160.0,
+    200.0
+   ],
+   4
+  ],
+  "A-field:sec1west_2019": [
+   [
+    0.0,
+    40.0,
+    80.0,
+    120.0,
+    160.0,
+    200.0
+   ],
+   4
+  ],
+  "A-field:sec35middle_2018": [
+   [
+    0.0,
+    40.0,
+    80.0,
+    120.0,
+    160.0,
+    200.0
+   ],
+   4
+  ],
+  "B:6D7C": [
+   [
+    0.0,
+    40.0,
+    80.0,
+    120.0,
+    160.0,
+    200.0
+   ],
+   4
+  ],
+  "B:B0CF": [
+   [
+    0.0,
+    40.0,
+    80.0,
+    120.0,
+    160.0,
+    200.0
+   ],
+   4
+  ]
+ },
+ "rule4_note": "No per-cell decision or threshold of rule (4) is stored. V4 compares with the frozen function on verified inputs and with the stored aggregates.",
+ "ALL_ZERO": true
+}

@@ -1,0 +1,28 @@
+{
+ "scorer": "npact_score_b.py",
+ "version": "a",
+ "finished_utc": "2026-11-21T19:54:10Z",
+ "wall_s": 174.7,
+ "prov": {
+  "scorer_sha256": "cc7f4b412f57f240bcdadd54f6482fdac712c8443755fb9301e75e3251a784ad",
+  "decisions_sha256": "6fcf5b32cdc45299f62d5e3abaae8996839b3ab57cf7f6d9335d73cd91bcdcbe",
+  "fields_sha256": "5606eee8ba9cb679a5037d1b09ade100a7676572025cc6429cd81ae6209ebbbb",
+  "truth_sha256": "8108b9e8b3cb47c2c0cee65c83336effaf9d6c8b17c18909acc894a060a23e37",
+  "manifest_sha256": "2bd6ff8bf5339d9f1e8c46a60522b345f100697e1611aa24cec26794288a2902",
+  "v3_core_sha256": "8d22507c958a599a0308f2683537b5b531c311381c64781dacb76e8ae301531a",
+  "M": 2000,
+  "observed_sha256": "435e7b7f75331b0ea0dcd40b9334085cab0ca518d1c6f0b632d6adb0c2c0c78b"
+ },
+ "n_rows": 216,
+ "numpy": "2.2.6",
+ "python": "3.12.10",
+ "se_convention": "sd(ddof=1)/sqrt(M)",
+ "all_lam_check_equal": true,
+ "all_presc_check_equal": true,
+ "rule3_indep_mismatch_total": 0,
+ "max_y_obs_check_maxabs": 0.0,
+ "n_rows_R_cert_mc_above_eps": 0,
+ "n_rows_R_cert_mc_above_eps_by_3se": 0,
+ "max_z_R_cert_mc_vs_eps": "-4.575709872237771",
+ "SCORES_sha256": "afe3c26412ad9b1a7039b60101da69a4b6cf406d0ccc72cdf0a1fd395b8e6267"
+}

@@ -1,0 +1,201 @@
+{
+ "infer_json_sha256": "2a8b0559ab723059d0d3240bb8b3e961f6c4d53dddb651b4f8db2483ffbb613d",
+ "decision_sha256": "98469921fbb8e25d12d9038223161d47394cd30dbbbb83f02a0ebf1211d74c81",
+ "slots_sha256": "b8e8f31eca15ac104591425e7acc39f17b96f0004aa150710d57bf57941c0b12",
+ "n_required": 282,
+ "n_filled": 241,
+ "unfillable": [
+  {
+   "macro_id": "R4RC-cellC",
+   "reason": "reconciliation ledger (gen_recon4_ledger), not infer"
+  },
+  {
+   "macro_id": "R4RC-cellP",
+   "reason": "reconciliation ledger (gen_recon4_ledger), not infer"
+  },
+  {
+   "macro_id": "R4RC-cellX",
+   "reason": "reconciliation ledger (gen_recon4_ledger), not infer"
+  },
+  {
+   "macro_id": "R4RC-colC",
+   "reason": "reconciliation ledger (gen_recon4_ledger), not infer"
+  },
+  {
+   "macro_id": "R4RC-colP",
+   "reason": "reconciliation ledger (gen_recon4_ledger), not infer"
+  },
+  {
+   "macro_id": "R4RC-colX",
+   "reason": "reconciliation ledger (gen_recon4_ledger), not infer"
+  },
+  {
+   "macro_id": "R4RC-lamC",
+   "reason": "reconciliation ledger (gen_recon4_ledger), not infer"
+  },
+  {
+   "macro_id": "R4RC-lamP",
+   "reason": "reconciliation ledger (gen_recon4_ledger), not infer"
+  },
+  {
+   "macro_id": "R4RC-lamX",
+   "reason": "reconciliation ledger (gen_recon4_ledger), not infer"
+  },
+  {
+   "macro_id": "R4RC-ordmax",
+   "reason": "reconciliation ledger (gen_recon4_ledger), not infer"
+  },
+  {
+   "macro_id": "R4RC-ordmean",
+   "reason": "reconciliation ledger (gen_recon4_ledger), not infer"
+  },
+  {
+   "macro_id": "R4RC-q50C",
+   "reason": "reconciliation ledger (gen_recon4_ledger), not infer"
+  },
+  {
+   "macro_id": "R4RC-q50X",
+   "reason": "reconciliation ledger (gen_recon4_ledger), not infer"
+  },
+  {
+   "macro_id": "R4RC-recX",
+   "reason": "reconciliation ledger (gen_recon4_ledger), not infer"
+  },
+  {
+   "macro_id": "R4RC-round",
+   "reason": "reconciliation ledger (gen_recon4_ledger), not infer"
+  },
+  {
+   "macro_id": "R4RD-16-e10-verd",
+   "reason": "real-data / henrys 2018 step-5 output, not infer"
+  },
+  {
+   "macro_id": "R4RD-16-e20-verd",
+   "reason": "real-data / henrys 2018 step-5 output, not infer"
+  },
+  {
+   "macro_id": "R4RD-16-phat",
+   "reason": "real-data / henrys 2018 step-5 output, not infer"
+  },
+  {
+   "macro_id": "R4RD-16-read",
+   "reason": "real-data / henrys 2018 step-5 output, not infer"
+  },
+  {
+   "macro_id": "R4RD-18-Nn",
+   "reason": "real-data / henrys 2018 step-5 output, not infer"
+  },
+  {
+   "macro_id": "R4RD-18-Nu",
+   "reason": "real-data / henrys 2018 step-5 output, not infer"
+  },
+  {
+   "macro_id": "R4RD-18-ax5",
+   "reason": "real-data / henrys 2018 step-5 output, not infer"
+  },
+  {
+   "macro_id": "R4RD-18-e20-est",
+   "reason": "real-data / henrys 2018 step-5 output, not infer"
+  },
+  {
+   "macro_id": "R4RD-18-e20-flb",
+   "reason": "real-data / henrys 2018 step-5 output, not infer"
+  },
+  {
+   "macro_id": "R4RD-18-e20-lb",
+   "reason": "real-data / henrys 2018 step-5 output, not infer"
+  },
+  {
+   "macro_id": "R4RD-18-e20-ub",
+   "reason": "real-data / henrys 2018 step-5 output, not infer"
+  },
+  {
+   "macro_id": "R4RD-18-e20-verd",
+   "reason": "real-data / henrys 2018 step-5 output, not infer"
+  },
+  {
+   "macro_id": "R4RD-18-m2lb",
+   "reason": "real-data / henrys 2018 step-5 output, not infer"
+  },
+  {
+   "macro_id": "R4RD-18-m2ub",
+   "reason": "real-data / henrys 2018 step-5 output, not infer"
+  },
+  {
+   "macro_id": "R4RD-18-miss",
+   "reason": "real-data / henrys 2018 step-5 output, not infer"
+  },
+  {
+   "macro_id": "R4RD-18-npa",
+   "reason": "real-data / henrys 2018 step-5 output, not infer"
+  },
+  {
+   "macro_id": "R4RD-18-npb",
+   "reason": "real-data / henrys 2018 step-5 output, not infer"
+  },
+  {
+   "macro_id": "R4RD-18-npres",
+   "reason": "real-data / henrys 2018 step-5 output, not infer"
+  },
+  {
+   "macro_id": "R4RD-18-read",
+   "reason": "real-data / henrys 2018 step-5 output, not infer"
+  },
+  {
+   "macro_id": "R4RD-18-ux10",
+   "reason": "real-data / henrys 2018 step-5 output, not infer"
+  },
+  {
+   "macro_id": "R4RD-18-ux25",
+   "reason": "real-data / henrys 2018 step-5 output, not infer"
+  },
+  {
+   "macro_id": "R4RD-18-ux50",
+   "reason": "real-data / henrys 2018 step-5 output, not infer"
+  },
+  {
+   "macro_id": "R4RD-s-core",
+   "reason": "real-data / henrys 2018 step-5 output, not infer"
+  },
+  {
+   "macro_id": "R4RD-s-e20-verd",
+   "reason": "real-data / henrys 2018 step-5 output, not infer"
+  },
+  {
+   "macro_id": "R4RD-s-miss",
+   "reason": "real-data / henrys 2018 step-5 output, not infer"
+  },
+  {
+   "macro_id": "R4RD-s-read",
+   "reason": "real-data / henrys 2018 step-5 output, not infer"
+  }
+ ],
+ "computed_but_not_required": [
+  "R4H1-iid-e20-ncfg",
+  "R4H1-iid-e20-nfail",
+  "R4H1-iid-e20-read",
+  "R4H1-ipw-e20-ncfg",
+  "R4H1-ipw-e20-nfail",
+  "R4H1-ipw-e20-read",
+  "R4H1-ltt-e20-ncfg",
+  "R4H1-ltt-e20-nfail",
+  "R4H1-ltt-e20-read",
+  "R4H1B-iid-e20-ncfg",
+  "R4H1B-iid-e20-nfail",
+  "R4H1B-iid-e20-read",
+  "R4H1B-ipw-e20-ncfg",
+  "R4H1B-ipw-e20-nfail",
+  "R4H1B-ipw-e20-read",
+  "R4H1B-ltt-e20-ncfg",
+  "R4H1B-ltt-e20-nfail",
+  "R4H1B-ltt-e20-read",
+  "R4H5-e10-read",
+  "R4H5-e20-read"
+ ],
+ "contract_sha256": {
+  "A12_CONTRACT_v24c.md": "1c375e0923260fbad0631f6ed2d9d034df88bbfa7b4be97543ccbea28d8fc2ac",
+  "A12_SLOTS_REQUIRED_v24c.csv": "65eeb4856a0745db5a5d29c8f68390314481afbb26df81a1e7a029c07fa86449",
+  "A12_DECISION_MOCK.json": "600da492a378f73b00b7d43c929a03b271530ce5b23136f4fc29da678102dca3"
+ },
+ "code_sha256": "8b1472b7ff23fa640033a5bd0d98972fe18eeaeaef533436d8d71b212f0158d6"
+}

@@ -1,0 +1,68 @@
+{
+ "field_year": "henrys_2018",
+ "atoms_native": [
+  0.0,
+  17.8,
+  42.9,
+  75.2,
+  88.2
+ ],
+ "native_unit_documented": "rate_appld (OFPEDATA doc conflict; primary reading lbs N/ac)",
+ "atoms_kg_N_ha_lbsN_reading": [
+  0.0,
+  19.95113,
+  48.084465,
+  84.28792,
+  98.85897
+ ],
+ "atoms_kg_N_ha_urea_reading": [
+  0.0,
+  9.17752,
+  22.118854,
+  38.772443,
+  45.475126
+ ],
+ "a_std_native": 75.2,
+ "stratum": "complete randomization, ONE stratum (no strata)",
+ "region_113": {
+  "rule": "all keepF2 cells (keepF2 fixed as an as-applied coverage property)",
+  "N": 113,
+  "counts": {
+   "0.0": 6,
+   "17.8": 24,
+   "42.9": 26,
+   "75.2": 26,
+   "88.2": 31
+  },
+  "pi": {
+   "0.0": 0.05309734513274336,
+   "17.8": 0.21238938053097345,
+   "42.9": 0.23008849557522124,
+   "75.2": 0.23008849557522124,
+   "88.2": 0.2743362831858407
+  }
+ },
+ "region_112_alt": {
+  "rule": "keepF2 minus the realized base block held fixed (Addendum 3)",
+  "N": 112,
+  "counts": {
+   "0.0": 6,
+   "17.8": 24,
+   "42.9": 26,
+   "75.2": 25,
+   "88.2": 31
+  },
+  "pi": {
+   "0.0": 0.05357142857142857,
+   "17.8": 0.21428571428571427,
+   "42.9": 0.23214285714285715,
+   "75.2": 0.22321428571428573,
+   "88.2": 0.2767857142857143
+  }
+ },
+ "candidate_rule_eps_0.20": "R6(c): all atoms infeasible at the fold size -> a_std + atoms with pi >= 0.1; atoms below a_std with pi >= 0.1 = {17.8, 42.9}",
+ "eps_0.10": "infeasible by design",
+ "rate_feature": "rate_std = assigned (or candidate) atom / the field's a_std (unit-invariant); learner column 0",
+ "split": "NOT drawn (waits for the A12 freeze)",
+ "outcomes": "none exported"
+}

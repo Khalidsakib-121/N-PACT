@@ -1,0 +1,186 @@
+{
+ "files": {
+  "runs/a12/henrys2018_prep/H18_OUT_112.csv": {
+   "sha256": "b152cbd67d16c9289a3083f486fb896b82b0f09a37d04b9cf095666c9f4e908d",
+   "sha_reported_by_evaluation": true,
+   "source": "06_evaluation/v3/runs/a12/henrys2018_prep/H18_OUT_112.csv"
+  },
+  "runs/a12/henrys2018_prep/H18_OUT_MANIFEST.json": {
+   "sha256": "c7fcd9a193c52ae3623722815e447921243f7be041a8a6a801e5753484444698",
+   "sha_reported_by_evaluation": true,
+   "source": "06_evaluation/v3/runs/a12/henrys2018_prep/H18_OUT_MANIFEST.json"
+  },
+  "runs/a12/henrys2018_prep/H18_SPLIT_112.csv": {
+   "sha256": "78f23878f338517dae7573e32201fc1a865a0fa71098c212df1ff900ee35ecd2",
+   "sha_reported_by_evaluation": true,
+   "source": "06_evaluation/v3/runs/a12/henrys2018_prep/H18_SPLIT_112.csv"
+  },
+  "runs/a12/henrys2018_prep/LS_henrys_2018.csv": {
+   "sha256": "263db90eb4cfd8e19e6466e881ba5af0443fcf8f1d4e1539bf5d46d92447ff86",
+   "sha_reported_by_evaluation": true,
+   "source": "06_evaluation/v3/runs/a12/henrys2018_prep/LS_henrys_2018.csv"
+  },
+  "runs/a12/henrys2018_prep/PREV_YIELD_henrys_2018.csv": {
+   "sha256": "6848126301bab664460742289487ef3226b0ccebd2984b924fe5df7ab461efb8",
+   "sha_reported_by_evaluation": false,
+   "source": "06_evaluation/v3/runs/a12/henrys2018_prep/PREV_YIELD_henrys_2018.csv"
+  },
+  "runs/a12/v4_real_export/EXPORT_META.json": {
+   "sha256": "694f095776672016fc8b5fde864cfce892d5c8de31cdea70b505ef6d1e0cd01b",
+   "sha_reported_by_evaluation": true,
+   "source": "06_evaluation/v3/runs/a12/v4_real_export/EXPORT_META.json"
+  },
+  "runs/a12/v4_real_export/H18_COV_R4SET9.csv": {
+   "sha256": "4b2bba3d92c77731005e7a64dc7bd00731f95ccdeffa17e60f029ee6240a7fcc",
+   "sha_reported_by_evaluation": true,
+   "source": "06_evaluation/v3/runs/a12/v4_real_export/H18_COV_R4SET9.csv"
+  },
+  "runs/a12/v4_real_export/H18_REGION_112.csv": {
+   "sha256": "27208621cdf58cc2c41aaa0141f2d5f0bdcd80cba9dafcaeebbc92e1c4e574a6",
+   "sha_reported_by_evaluation": true,
+   "source": "06_evaluation/v3/runs/a12/v4_real_export/H18_REGION_112.csv"
+  },
+  "runs/a12/v4_real_export/TRAIN_POOL_DEV_R4SET9.csv": {
+   "sha256": "3c701f27d1686f44e02bf9232205013afccc04dff37fd8a6db7e1f821cb40379",
+   "sha_reported_by_evaluation": true,
+   "source": "06_evaluation/v3/runs/a12/v4_real_export/TRAIN_POOL_DEV_R4SET9.csv"
+  },
+  "runs/a12/v4_real_export/TRAIN_POOL_DEV_YIELD.csv": {
+   "sha256": "f51aead10b187e50e871f8ec8ea1e07de06893fe29b41081ffb2fad1c1439401",
+   "sha_reported_by_evaluation": true,
+   "source": "06_evaluation/v3/runs/a12/v4_real_export/TRAIN_POOL_DEV_YIELD.csv"
+  },
+  "runs/a2_checks/V3_ANALYSIS_REGION_A3.csv": {
+   "sha256": "b47feccf17f2a3f84ef466d9e994ca87b3dc8b65e54b7129cc025d49361745df",
+   "sha_reported_by_evaluation": true,
+   "source": "06_evaluation/v3/runs/a2_checks/V3_ANALYSIS_REGION_A3.csv"
+  },
+  "runs/covariates/COV_henrys_2016.csv": {
+   "sha256": "f555b519cd7e96fc55ff40358a36804e2543041fb61c796408f13e330e733502",
+   "sha_reported_by_evaluation": true,
+   "source": "06_evaluation/v3/runs/covariates/COV_henrys_2016.csv"
+  },
+  "runs/covariates/COV_henrys_2018.csv": {
+   "sha256": "a8438360c96cae4d00931e43dcc6496b83b4f541c2ef850af2a944d8226b691f",
+   "sha_reported_by_evaluation": true,
+   "source": "06_evaluation/v3/runs/covariates/COV_henrys_2018.csv"
+  },
+  "runs/covariates/COV_sec1east_2017.csv": {
+   "sha256": "1555f5cfc38c1a6b7f4b1aeb9008769b35edf03abb23a0b221eedc22c706fcfa",
+   "sha_reported_by_evaluation": true,
+   "source": "06_evaluation/v3/runs/covariates/COV_sec1east_2017.csv"
+  },
+  "runs/covariates/COV_sec1east_2019.csv": {
+   "sha256": "38f3a4fe4a8a74fe88cc52ca9cc7c44a65d7bd50446072c7c56079c9d2245175",
+   "sha_reported_by_evaluation": true,
+   "source": "06_evaluation/v3/runs/covariates/COV_sec1east_2019.csv"
+  },
+  "runs/covariates/COV_sec1west_2016.csv": {
+   "sha256": "05e068b274ae3c482b844d6f8233a52a35a2a5cb01d256abba04eca44e7678fd",
+   "sha_reported_by_evaluation": true,
+   "source": "06_evaluation/v3/runs/covariates/COV_sec1west_2016.csv"
+  },
+  "runs/covariates/COV_sec1west_2019.csv": {
+   "sha256": "40135ed5ddfe4a7deacdd7f810c9c56a31a7c5d107f8a8da5c37641d94ac2061",
+   "sha_reported_by_evaluation": true,
+   "source": "06_evaluation/v3/runs/covariates/COV_sec1west_2019.csv"
+  },
+  "runs/covariates/COV_sec35middle_2016.csv": {
+   "sha256": "945eb208c3a8faeb764baa77613205fc2362b47de12b8976536672629dc690cb",
+   "sha_reported_by_evaluation": true,
+   "source": "06_evaluation/v3/runs/covariates/COV_sec35middle_2016.csv"
+  },
+  "runs/covariates/COV_sec35middle_2018.csv": {
+   "sha256": "95362e956a5dee878fddbeeb1bce2e838d60e7ce1d23f199010abc1d2eb28441",
+   "sha_reported_by_evaluation": true,
+   "source": "06_evaluation/v3/runs/covariates/COV_sec35middle_2018.csv"
+  },
+  "runs/covariates/LS_henrys_2016.csv": {
+   "sha256": "ecf5b70961b3f48a082cf01d12661f39d953d00ef76c7c26176c1e184735ecd6",
+   "sha_reported_by_evaluation": true,
+   "source": "06_evaluation/v3/runs/covariates/LS_henrys_2016.csv"
+  },
+  "runs/covariates/LS_sec1east_2017.csv": {
+   "sha256": "c1e666aac486492de8eee6479a8171ba065b7229fd46b918f6c3756003fb06ae",
+   "sha_reported_by_evaluation": true,
+   "source": "06_evaluation/v3/runs/covariates/LS_sec1east_2017.csv"
+  },
+  "runs/covariates/LS_sec1east_2019.csv": {
+   "sha256": "d799e9daf692942640b17aecfb792e7d317d4b484792643de156abe728649fed",
+   "sha_reported_by_evaluation": true,
+   "source": "06_evaluation/v3/runs/covariates/LS_sec1east_2019.csv"
+  },
+  "runs/covariates/LS_sec1west_2016.csv": {
+   "sha256": "d1999b77033cae3d05e98c9c998e48e23112f11a06574d05c619d611ad799c4c",
+   "sha_reported_by_evaluation": true,
+   "source": "06_evaluation/v3/runs/covariates/LS_sec1west_2016.csv"
+  },
+  "runs/covariates/LS_sec1west_2019.csv": {
+   "sha256": "205b6e5e4773ea1485c9188f6d6a6466b5d35ec0d93948d60ccb859e63afc3b8",
+   "sha_reported_by_evaluation": true,
+   "source": "06_evaluation/v3/runs/covariates/LS_sec1west_2019.csv"
+  },
+  "runs/covariates/LS_sec35middle_2016.csv": {
+   "sha256": "988e2dc8fbec399f22e86b4b66bc7e6623c317ee3b8ef19cc4ee2772b7eb8c72",
+   "sha_reported_by_evaluation": true,
+   "source": "06_evaluation/v3/runs/covariates/LS_sec35middle_2016.csv"
+  },
+  "runs/covariates/LS_sec35middle_2018.csv": {
+   "sha256": "8e7ae7e9a4499ec0213caaab99284268d0edfa9f4beb28c4ba04da576fe9f45e",
+   "sha_reported_by_evaluation": true,
+   "source": "06_evaluation/v3/runs/covariates/LS_sec35middle_2018.csv"
+  },
+  "runs/design_cells/V3_CELLS.csv": {
+   "sha256": "3f35c774a3e1ec8f8220f80faadc715ed2ea5be953b1215527fe0048f8639eb7",
+   "sha_reported_by_evaluation": true,
+   "source": "06_evaluation/v3/runs/design_cells/V3_CELLS.csv"
+  },
+  "runs/design_cells/V3_CELLS_ATOMS.csv": {
+   "sha256": "994b7b33cd86db53ee497d3521c7066d078f12626bc7d5198533f83e7d39df88",
+   "sha_reported_by_evaluation": true,
+   "source": "06_evaluation/v3/runs/design_cells/V3_CELLS_ATOMS.csv"
+  },
+  "runs/outcomes/OUT_henrys_2016.csv": {
+   "sha256": "953f590196c0be0ad36c06724ef89903f159f005a500a917038559d53a08a77a",
+   "sha_reported_by_evaluation": true,
+   "source": "06_evaluation/v3/runs/outcomes/OUT_henrys_2016.csv"
+  },
+  "runs/outcomes/OUT_sec1east_2017.csv": {
+   "sha256": "601e0818ca4c3762fc3cbfe566698129bd3138e050549ea99d2c18662af58099",
+   "sha_reported_by_evaluation": true,
+   "source": "06_evaluation/v3/runs/outcomes/OUT_sec1east_2017.csv"
+  },
+  "runs/outcomes/OUT_sec1east_2019.csv": {
+   "sha256": "7b6b697793dfb0de3a2a9060972e362e6ce37fe8412b115ddf929156f8ecb895",
+   "sha_reported_by_evaluation": true,
+   "source": "06_evaluation/v3/runs/outcomes/OUT_sec1east_2019.csv"
+  },
+  "runs/outcomes/OUT_sec1west_2016.csv": {
+   "sha256": "f04342529a62d9003a75cc5ab13724affce68c1adefe882dc267d766f7631eac",
+   "sha_reported_by_evaluation": true,
+   "source": "06_evaluation/v3/runs/outcomes/OUT_sec1west_2016.csv"
+  },
+  "runs/outcomes/OUT_sec1west_2019.csv": {
+   "sha256": "8f94f984bba67cd9a23453821a89d6437c4143258323a99ae1a6e4ad3c2266be",
+   "sha_reported_by_evaluation": true,
+   "source": "06_evaluation/v3/runs/outcomes/OUT_sec1west_2019.csv"
+  },
+  "runs/outcomes/OUT_sec35middle_2016.csv": {
+   "sha256": "0ec046857666ed8a80ead09f93d678d6ee55958e073de97549d663eb0a350c75",
+   "sha_reported_by_evaluation": true,
+   "source": "06_evaluation/v3/runs/outcomes/OUT_sec35middle_2016.csv"
+  },
+  "runs/outcomes/OUT_sec35middle_2018.csv": {
+   "sha256": "ae08cdfb8a1ae10abae528cd29b992f14c1ae56601cdad2a893ac47a4300f425",
+   "sha_reported_by_evaluation": true,
+   "source": "06_evaluation/v3/runs/outcomes/OUT_sec35middle_2018.csv"
+  },
+  "runs/preextract/V3_SEC1EAST2019_STRATA3.csv": {
+   "sha256": "b88a6bf766d664055827a8493e0a617ac302970a8e0723a8cedc372229e253a2",
+   "sha_reported_by_evaluation": false,
+   "source": "06_evaluation/v3/runs/preextract/V3_SEC1EAST2019_STRATA3.csv"
+  }
+ },
+ "n_files": 36,
+ "purpose": "R6 Y4 real-yield placebo sources, relayed byte-for-byte by the Developer for the Oracle (wall: the Oracle never opens 06_evaluation). Raw/derived field data; no evaluation output, no endpoint."
+}

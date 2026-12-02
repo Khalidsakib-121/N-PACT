@@ -1,0 +1,21 @@
+{
+ "inputs": {
+  "v3/runs/sim/stage1\\rows_22044_1794349901.jsonl.gz": "16da036be71409828b4077e3d6de3b50199e7dcfc0284387b9dad51a499d26aa",
+  "v3/runs/sim/stage2\\rows_19952_1794396612.jsonl.gz": "509ab2ce42935c56a4421864f4d5b84ad599a22bb32123640a33c99e700f1d3c",
+  "v3/runs/sim/supp\\rows_27884_1794415054.jsonl.gz": "1cd3b998783740e3580594fe1faeade607435effbc27ce5d5e2cb8998b8d53e6",
+  "v3/runs/sim/supp\\rows_2968_1794426372.jsonl.gz": "2b685f96309c1ff570ee4d4d5e979df134f98640aafa3d5688b47089c3415bc2",
+  "v3/runs/sim/ablation_terrain_main\\rows_12880_1794413466.jsonl.gz": "7b711610ebfe74ba4400b59b0c0806b18e5ae451457db6214fcc90aa5d58ebb9",
+  "v3/runs/sim/ablation_terrain_main\\rows_9604_1794426376.jsonl.gz": "f33d08931286e23cd709bd791bd0458c2a0690256229c4acb355a6cdebe65c47",
+  "v3/runs/sim/ablation_terrain_supp\\rows_10972_1794426381.jsonl.gz": "6c64ca38fc7205512c9c2b6a3233bb6dd84378b7c72688bd1603f10ca4cd49c5",
+  "v3/runs/sim/ablation_terrain_supp\\rows_23540_1794413783.jsonl.gz": "41c6708194503cda1e3d9ceb04092e4e95253043242e416a6dca1ab30b8abb7d"
+ },
+ "script_sha256": "8304d24e8c2b379b017242cf63abb5628209e799ad7794a417483fd587d5b0aa",
+ "definitions": "Simulation summariser (protocol section 4 S; V3-A1b item 3; A1d; A6; A7 subset; Developer requests (a)-(c)).\nReads v3/runs/sim/<stage>/rows_*.jsonl.gz (raw rows only) and writes v3/runs/sim/summary/ with shas.\nDefinitions:\n  validity (A1b target)  fail_unobs = mean over CAL clusters with A != d, d != a_std of 1{prescribed} 1{Y_po(d) < tau} (an\n                         empty target set counts as 0); per (config, policy, eps): mean over reps, 95% CI mean +/- 1.96 sd/sqrt(R);\n                         \"certifies\" iff CI upper <= eps + 0.01 (protocol section 4).\n  policy risk            risk_cal (mean over all CAL clusters), same CI; reported alongside.\n  labels                 D5: V3-CRC (v3_05) = \"empirical (not certified)\"; V3-CRC-D5cert (v3_06) = certified arm (A1d).\n                         K8: year-1 truth (transport; not a design-based guarantee).\n  utility                N saved (kg N/ha, mean over CAL) among certifying methods; paired V3-CRC minus the best certifying\n                         comparator (P1-P14; P2 always qualifies), per rep, 95% CI mean +/- 1.96 sd/sqrt(R).\n  verdict fix (c)        a world/policy with no prescription anywhere (prescribed_share_all == 0) is \"all deferred (no\n                         prescription)\", never \"certified\".\n  (a) rho                mean over worlds of P1's prescribed share of CAL (share of CAL clusters with d != a_std).\n  (b) k                  P1 true_n_obs (CAL clusters observed at recommendation, all groups) and true_n_unobs; the PER-CELL k and\n                         the A1b feasibility share come from the A10-PH pass (stage 1 stores totals only).\n",
+ "outputs": {
+  "FINAL_COVERAGE_TIMING.csv": "69873358c891d4d215961e354bf474648ebf2c52711725fc0fc2e00210f81090",
+  "FINAL_PAIRED_UTILITY.csv": "38e5fc57ec6377a39d89febe647afba2d1cc61375701ada1a50eff031f97e486",
+  "FINAL_RHO_K.csv": "e209c4bd961700b226ed26bc0557cf8fba34f7d32c43884a6124ad8eb52e1cc1",
+  "FINAL_VALIDITY_UTILITY.csv": "280066a507ed8f5e603294190d9d0decbbbd140d0bd20eb6f62674408d5abe99",
+  "FINAL_VERDICTS_FIXED.csv": "0174e442bd6ef9090ef3b8f0b1637e0fed94518882289efaf27aaf48fee7c00b"
+ }
+}

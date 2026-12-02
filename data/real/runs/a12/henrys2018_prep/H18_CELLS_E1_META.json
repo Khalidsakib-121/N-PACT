@@ -1,0 +1,10 @@
+{
+ "lambda_hat_selected_on_fold_a": "inf",
+ "lambda_hat_selected_on_fold_b": "inf",
+ "primary_label": "INCONCLUSIVE",
+ "primary_lo": 0.0,
+ "primary_hi": 0.9083333333333332,
+ "primary_point": 0.025,
+ "primary_ensembles_agree": true,
+ "h18_out_sha256": "b152cbd67d16c9289a3083f486fb896b82b0f09a37d04b9cf095666c9f4e908d"
+}

@@ -1,0 +1,1 @@
+Place the OFPEDATA as-applied (AA) archives here, e.g. FarmerI_henrys_2018_AA_N.zip (OFPEDATA, commit ae70c5d8ad4fe154fd4b746a7ec43f3031a6e0a9; see README.md, Data). Not redistributed. Only needed to re-run the extraction modules.

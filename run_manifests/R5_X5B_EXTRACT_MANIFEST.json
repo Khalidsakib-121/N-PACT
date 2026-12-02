@@ -1,0 +1,40 @@
+{
+ "what": "X5(b) LinQM raw rows, X2 extract format (keys + raw fields; ALL rows; each build applies keep-first itself)",
+ "source_file": "X5B_LINQM_ROWS.jsonl.gz",
+ "source_sha256": "c8849a77378fc1b7b478ca4c5e72025324260b134600b2856aa1fb1c49a067b3",
+ "source_lines": 672000,
+ "extract": {
+  "X5B_LINQM_data.csv": {
+   "sha256": "79f27de8918677aa883f0a04b0d6d7719047acbaae55044bcc072af7725e058b",
+   "rows": 672000
+  }
+ },
+ "columns": [
+  "source_file",
+  "line_no",
+  "hyp",
+  "stage",
+  "config",
+  "rep",
+  "arm",
+  "rho_label",
+  "eps",
+  "policy",
+  "learner",
+  "n_train",
+  "prescribed_share_all",
+  "N_pop",
+  "n_cal",
+  "true_prescribed_share_cal",
+  "true_deferred_share_cal",
+  "true_risk_cal",
+  "true_fail_unobs",
+  "true_n_unobs",
+  "true_n_obs",
+  "n_saved_cert",
+  "true_n_saved_cal",
+  "n_saved_kg_ha_all",
+  "lambda_hat"
+ ],
+ "code_sha256": "0ac893134556bbde44eb8a593ae002f48726c3b1d62182b5cc2e519b167183f6"
+}

@@ -1,0 +1,104 @@
+{
+ "N": 112,
+ "n_train": 38,
+ "n_cal": 74,
+ "folds": [
+  34,
+  40
+ ],
+ "delta": 3.3069225000000007,
+ "missing": {
+  "total": 0,
+  "by_role_fold": {
+   "TRAIN": 0,
+   "CAL_a": 0,
+   "CAL_b": 0
+  },
+  "by_assigned_atom": {
+   "0.0": 0,
+   "17.8": 0,
+   "42.9": 0,
+   "75.2": 0,
+   "88.2": 0
+  }
+ },
+ "per_eps": {
+  "0.1": {
+   "label": "certification infeasible by design",
+   "candidate_set": "certification infeasible by design",
+   "analysed": false
+  },
+  "0.2": {
+   "candidate_set": "restricted pi>=0.1",
+   "candidates_lower": [
+    17.8,
+    42.9
+   ],
+   "ensembles": {
+    "1": {
+     "hi_missing_as_failure": 0.9083333333333332,
+     "lo_missing_as_success": 0.0,
+     "lo_literal_failure_imputed": 0.0,
+     "point_failure_imputed": 0.025,
+     "point_success_imputed": 0.025,
+     "label": "INCONCLUSIVE",
+     "U_per_fold": [
+      10,
+      12
+     ],
+     "cells_per_fold": [
+      2,
+      1
+     ],
+     "lambda_hat_deployed": "inf",
+     "lambda_fold_a": "inf",
+     "lambda_fold_b": "inf",
+     "recommended_share_cal": 0.36486486486486486,
+     "prescribed_share_all": 0.0,
+     "prescribed_share_cal": 0.0,
+     "n_saved_kg_ha_all_lbN": 0.0,
+     "n_saved_kg_ha_all_urea": 0.0,
+     "n_saved_kg_ha_cal_lbN": 0.0,
+     "n_saved_kg_ha_cal_urea": 0.0,
+     "n_saved_cert_kg_ha_lbN": 0.0,
+     "n_saved_cert_kg_ha_urea": 0.0
+    },
+    "2": {
+     "hi_missing_as_failure": 0.9083333333333332,
+     "lo_missing_as_success": 0.0,
+     "lo_literal_failure_imputed": 0.0,
+     "point_failure_imputed": 0.025,
+     "point_success_imputed": 0.025,
+     "label": "INCONCLUSIVE",
+     "U_per_fold": [
+      10,
+      12
+     ],
+     "cells_per_fold": [
+      2,
+      1
+     ],
+     "lambda_hat_deployed": "inf",
+     "lambda_fold_a": "inf",
+     "lambda_fold_b": "inf",
+     "recommended_share_cal": 0.36486486486486486,
+     "prescribed_share_all": 0.0,
+     "prescribed_share_cal": 0.0,
+     "n_saved_kg_ha_all_lbN": 0.0,
+     "n_saved_kg_ha_all_urea": 0.0,
+     "n_saved_kg_ha_cal_lbN": 0.0,
+     "n_saved_kg_ha_cal_urea": 0.0,
+     "n_saved_cert_kg_ha_lbN": 0.0,
+     "n_saved_cert_kg_ha_urea": 0.0
+    }
+   },
+   "primary_label": "INCONCLUSIVE",
+   "ensembles_agree": true
+  }
+ },
+ "outcomes_file": "data/real/runs/a12/henrys2018_prep/H18_OUT_112.csv (archived run: 06_evaluation/v3/runs/a12/henrys2018_prep/H18_OUT_112.csv)",
+ "outcomes_sha256": "b152cbd67d16c9289a3083f486fb896b82b0f09a37d04b9cf095666c9f4e908d",
+ "wall_s": 329.8,
+ "code_sha256": "e3aa2a8861d7deea00d9d6e4eb060490296b97506fa50eb481cf72a1adcf3696",
+ "created_utc": "2026-11-12T11:32:05Z"
+}

@@ -1,0 +1,43 @@
+{
+ "v3_core_sha256": "8d22507c958a599a0308f2683537b5b531c311381c64781dacb76e8ae301531a",
+ "toy_lambda_hat": {
+  "missing_as_-inf (production encoding)": 1.0,
+  "missing_as_nan": 1.0,
+  "missing_imputed_as_failure (documented rule)": 10.0,
+  "missing_imputed_as_success": 1.0,
+  "missing_dropped (complete case)": 1.0
+ },
+ "toy_verdict": "-inf and NaN give the SAME lambda as missing-as-SUCCESS; the documented rule (failure) gives a larger lambda",
+ "prescribe_max_d_index_with_base_3": 3,
+ "henrys_2018_missing": {
+  "primary H18_OUT_112.csv": {
+   "sha256": "b152cbd67d16c9289a3083f486fb896b82b0f09a37d04b9cf095666c9f4e908d",
+   "n_missing": 0,
+   "cells": []
+  },
+  "5 m sensitivity H18_OUT_112_5M.csv": {
+   "sha256": "977b899a5212441d07ec59cf37e659edba0c01cc186a5e19055de4dfb67b8d98",
+   "n_missing": 3,
+   "cells": [
+    {
+     "cell_id": "henrys_2018_c00094",
+     "role": "TRAIN",
+     "fold": "-",
+     "assigned_atom": 88.2
+    },
+    {
+     "cell_id": "henrys_2018_c00127",
+     "role": "CAL",
+     "fold": "a",
+     "assigned_atom": 88.2
+    },
+    {
+     "cell_id": "henrys_2018_c00169",
+     "role": "CAL",
+     "fold": "a",
+     "assigned_atom": 75.2
+    }
+   ]
+  }
+ }
+}

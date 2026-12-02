@@ -1,0 +1,28 @@
+{
+ "spec": [
+  [
+   "FarmerI_YL18_YLD_2018_henrys.zip",
+   "yld_vl_d",
+   "dstnc_f",
+   "date"
+  ]
+ ],
+ "files": {
+  "FarmerI_YL18_YLD_2018_henrys.zip": {
+   "file_sha256": "db4e0a1afd1d6d2edf38a0cf3149dbe74106ca32f8c3fb1c80062a592a2c204f",
+   "shp": "FarmerI_YL18_YLD_2018_henrys.shp",
+   "n_points": 31276,
+   "n_other_year_removed": 0
+  }
+ },
+ "cleaning": {
+  "removed_a": 100,
+  "removed_b": 25,
+  "n_retained": 31151
+ },
+ "n_cells": 112,
+ "n_missing": 0,
+ "output_sha256": "b152cbd67d16c9289a3083f486fb896b82b0f09a37d04b9cf095666c9f4e908d",
+ "script_sha256": "4c4364d1de22111edbc3ec72887830d73ce86c958f2e37b99cb5607c4dd0e827",
+ "created_utc": "2026-11-12T11:26:09Z"
+}

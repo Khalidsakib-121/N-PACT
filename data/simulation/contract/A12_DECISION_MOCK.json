@@ -1,0 +1,192 @@
+{
+ "_schema": "A12_DECISION v2.4 (gen_outcome_text decide(); MOCK values, not results)",
+ "h1": {
+  "A": {
+   "ipw": {
+    "reject": false,
+    "lo": -2.0,
+    "hi": 3.0,
+    "tlo": -2.0,
+    "thi": 3.0,
+    "agree": true,
+    "valid_arm": true,
+    "valid_ref": true,
+    "comp_valid": true
+   },
+   "iid": {
+    "reject": false,
+    "lo": -2.0,
+    "hi": 3.0,
+    "tlo": -2.0,
+    "thi": 3.0,
+    "agree": true,
+    "valid_arm": true,
+    "valid_ref": true,
+    "comp_valid": false,
+    "theta": -1.5
+   },
+   "ltt": {
+    "reject": false,
+    "lo": -2.0,
+    "hi": 3.0,
+    "tlo": -2.0,
+    "thi": 3.0,
+    "agree": true,
+    "valid_arm": true,
+    "valid_ref": true,
+    "comp_valid": true
+   }
+  },
+  "B": {
+   "ipw": {
+    "reject": false,
+    "lo": -2.0,
+    "hi": 3.0,
+    "tlo": -2.0,
+    "thi": 3.0,
+    "agree": true,
+    "valid_arm": true,
+    "valid_ref": true,
+    "comp_valid": true
+   },
+   "iid": {
+    "reject": false,
+    "lo": -2.0,
+    "hi": 3.0,
+    "tlo": -2.0,
+    "thi": 3.0,
+    "agree": true,
+    "valid_arm": true,
+    "valid_ref": true,
+    "comp_valid": true
+   },
+   "ltt": {
+    "reject": false,
+    "lo": -2.0,
+    "hi": 3.0,
+    "tlo": -2.0,
+    "thi": 3.0,
+    "agree": true,
+    "valid_arm": true,
+    "valid_ref": true,
+    "comp_valid": true
+   }
+  }
+ },
+ "h2": {
+  "ts_e20": {
+   "reject": false,
+   "lo": -2.0,
+   "hi": 3.0,
+   "tlo": -2.0,
+   "thi": 3.0,
+   "agree": true,
+   "valid_arm": true,
+   "valid_ref": true
+  },
+  "ts_e10": {
+   "reject": false,
+   "lo": -2.0,
+   "hi": 3.0,
+   "tlo": -2.0,
+   "thi": 3.0,
+   "agree": true,
+   "valid_arm": true,
+   "valid_ref": true
+  },
+  "tps_e20": {
+   "reject": false,
+   "lo": -2.0,
+   "hi": 3.0,
+   "tlo": -2.0,
+   "thi": 3.0,
+   "agree": true,
+   "valid_arm": true,
+   "valid_ref": true
+  },
+  "tp_e20": {
+   "reject": false,
+   "lo": -2.0,
+   "hi": 3.0,
+   "tlo": -2.0,
+   "thi": 3.0,
+   "agree": true,
+   "valid_arm": true,
+   "valid_ref": true
+  },
+  "nc_lo95_e10": -0.5,
+  "nc_lo95_e20": -0.5,
+  "high_lo95": -1.0
+ },
+ "h5": {
+  "nfail": 0,
+  "nfail_e10": 0,
+  "e20": {
+   "reject": false,
+   "lo": -2.0,
+   "hi": 3.0,
+   "tlo": -2.0,
+   "thi": 3.0,
+   "agree": true,
+   "valid_arm": true,
+   "valid_ref": true
+  },
+  "e10": {
+   "reject": false,
+   "lo": -2.0,
+   "hi": 3.0,
+   "tlo": -2.0,
+   "thi": 3.0,
+   "agree": true,
+   "valid_arm": true,
+   "valid_ref": true
+  }
+ },
+ "real18": {
+  "label": {
+   "production": {
+    "1": "INCONCLUSIVE",
+    "2": "INCONCLUSIVE"
+   },
+   "clean-room": {
+    "1": "INCONCLUSIVE",
+    "2": "INCONCLUSIVE"
+   }
+  },
+  "n_a": {
+   "production": 3,
+   "clean-room": 3
+  },
+  "n_b": {
+   "production": 2,
+   "clean-room": 2
+  },
+  "ub": 0.3,
+  "lb": 0.1,
+  "est": 0.2,
+  "flb": 0.12,
+  "n_miss": 6,
+  "sens_label": {
+   "ux25": "certification infeasible by design",
+   "ux10": "certification infeasible by design",
+   "ux50": "INCONCLUSIVE",
+   "ax5": "INCONCLUSIVE"
+  },
+  "unit_label": "INCONCLUSIVE",
+  "m2_label": "INCONCLUSIVE",
+  "m2_lo": 0.05,
+  "m2_hi": 0.31
+ },
+ "holm": [
+  {
+   "family": "H2",
+   "contrast": "TS-T",
+   "sensitivity": "primary",
+   "eps": 0.2,
+   "metric": "n_saved",
+   "p_t": 0.04,
+   "alpha_j": 0.0125,
+   "reject": false
+  }
+ ]
+}

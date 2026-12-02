@@ -1,0 +1,1479 @@
+{
+ "generator": "generator_v7.py",
+ "generator_sha256": "3c650a6574804b6f7de1218f7976672bd5490189a6edb44e67ade1095563fc68",
+ "master": "NPACT-V7-AMEND1-20261122",
+ "rates_kg_n_ha": [
+  20.4,
+  40.0,
+  60.0,
+  80.0,
+  97.3
+ ],
+ "standard_rate_kg_n_ha": 97.3,
+ "design": "D2: uniform permutation of equal counts over the five rates within each field (one stratum)",
+ "split": "none in the data: the released N-PACT code applies its own assignment-independent hash split (30% training)",
+ "scenarios": [
+  "surplus",
+  "heterogeneous",
+  "limited"
+ ],
+ "sizes": [
+  100,
+  150
+ ],
+ "reps": 6,
+ "levels": [
+  {
+   "name": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25
+  },
+  {
+   "name": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0
+  }
+ ],
+ "primary": [
+  {
+   "field_year": "FY001",
+   "source_generator_id": "surplus_high_n100_r01",
+   "scenario_label": "surplus_high",
+   "response_scenario": "surplus",
+   "information_level": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25,
+   "replicate": 1,
+   "n": 100,
+   "rate_counts": {
+    "20.4": 20,
+    "40.0": 20,
+    "60.0": 20,
+    "80.0": 20,
+    "97.3": 20
+   },
+   "assignment_seed": 3673301482,
+   "potential_seed": 349884938
+  },
+  {
+   "field_year": "FY002",
+   "source_generator_id": "surplus_high_n100_r02",
+   "scenario_label": "surplus_high",
+   "response_scenario": "surplus",
+   "information_level": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25,
+   "replicate": 2,
+   "n": 100,
+   "rate_counts": {
+    "20.4": 20,
+    "40.0": 20,
+    "60.0": 20,
+    "80.0": 20,
+    "97.3": 20
+   },
+   "assignment_seed": 806187600,
+   "potential_seed": 2796074707
+  },
+  {
+   "field_year": "FY003",
+   "source_generator_id": "surplus_high_n100_r03",
+   "scenario_label": "surplus_high",
+   "response_scenario": "surplus",
+   "information_level": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25,
+   "replicate": 3,
+   "n": 100,
+   "rate_counts": {
+    "20.4": 20,
+    "40.0": 20,
+    "60.0": 20,
+    "80.0": 20,
+    "97.3": 20
+   },
+   "assignment_seed": 2372527043,
+   "potential_seed": 3920948702
+  },
+  {
+   "field_year": "FY004",
+   "source_generator_id": "surplus_high_n100_r04",
+   "scenario_label": "surplus_high",
+   "response_scenario": "surplus",
+   "information_level": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25,
+   "replicate": 4,
+   "n": 100,
+   "rate_counts": {
+    "20.4": 20,
+    "40.0": 20,
+    "60.0": 20,
+    "80.0": 20,
+    "97.3": 20
+   },
+   "assignment_seed": 3900299373,
+   "potential_seed": 352609872
+  },
+  {
+   "field_year": "FY005",
+   "source_generator_id": "surplus_high_n100_r05",
+   "scenario_label": "surplus_high",
+   "response_scenario": "surplus",
+   "information_level": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25,
+   "replicate": 5,
+   "n": 100,
+   "rate_counts": {
+    "20.4": 20,
+    "40.0": 20,
+    "60.0": 20,
+    "80.0": 20,
+    "97.3": 20
+   },
+   "assignment_seed": 3593054998,
+   "potential_seed": 3485923558
+  },
+  {
+   "field_year": "FY006",
+   "source_generator_id": "surplus_high_n100_r06",
+   "scenario_label": "surplus_high",
+   "response_scenario": "surplus",
+   "information_level": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25,
+   "replicate": 6,
+   "n": 100,
+   "rate_counts": {
+    "20.4": 20,
+    "40.0": 20,
+    "60.0": 20,
+    "80.0": 20,
+    "97.3": 20
+   },
+   "assignment_seed": 210357251,
+   "potential_seed": 2462056943
+  },
+  {
+   "field_year": "FY007",
+   "source_generator_id": "surplus_high_n150_r01",
+   "scenario_label": "surplus_high",
+   "response_scenario": "surplus",
+   "information_level": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25,
+   "replicate": 1,
+   "n": 150,
+   "rate_counts": {
+    "20.4": 30,
+    "40.0": 30,
+    "60.0": 30,
+    "80.0": 30,
+    "97.3": 30
+   },
+   "assignment_seed": 2314328791,
+   "potential_seed": 3614273585
+  },
+  {
+   "field_year": "FY008",
+   "source_generator_id": "surplus_high_n150_r02",
+   "scenario_label": "surplus_high",
+   "response_scenario": "surplus",
+   "information_level": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25,
+   "replicate": 2,
+   "n": 150,
+   "rate_counts": {
+    "20.4": 30,
+    "40.0": 30,
+    "60.0": 30,
+    "80.0": 30,
+    "97.3": 30
+   },
+   "assignment_seed": 2305611817,
+   "potential_seed": 2508418497
+  },
+  {
+   "field_year": "FY009",
+   "source_generator_id": "surplus_high_n150_r03",
+   "scenario_label": "surplus_high",
+   "response_scenario": "surplus",
+   "information_level": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25,
+   "replicate": 3,
+   "n": 150,
+   "rate_counts": {
+    "20.4": 30,
+    "40.0": 30,
+    "60.0": 30,
+    "80.0": 30,
+    "97.3": 30
+   },
+   "assignment_seed": 2077397167,
+   "potential_seed": 588298194
+  },
+  {
+   "field_year": "FY010",
+   "source_generator_id": "surplus_high_n150_r04",
+   "scenario_label": "surplus_high",
+   "response_scenario": "surplus",
+   "information_level": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25,
+   "replicate": 4,
+   "n": 150,
+   "rate_counts": {
+    "20.4": 30,
+    "40.0": 30,
+    "60.0": 30,
+    "80.0": 30,
+    "97.3": 30
+   },
+   "assignment_seed": 281628268,
+   "potential_seed": 2043605808
+  },
+  {
+   "field_year": "FY011",
+   "source_generator_id": "surplus_high_n150_r05",
+   "scenario_label": "surplus_high",
+   "response_scenario": "surplus",
+   "information_level": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25,
+   "replicate": 5,
+   "n": 150,
+   "rate_counts": {
+    "20.4": 30,
+    "40.0": 30,
+    "60.0": 30,
+    "80.0": 30,
+    "97.3": 30
+   },
+   "assignment_seed": 3647941166,
+   "potential_seed": 3885545238
+  },
+  {
+   "field_year": "FY012",
+   "source_generator_id": "surplus_high_n150_r06",
+   "scenario_label": "surplus_high",
+   "response_scenario": "surplus",
+   "information_level": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25,
+   "replicate": 6,
+   "n": 150,
+   "rate_counts": {
+    "20.4": 30,
+    "40.0": 30,
+    "60.0": 30,
+    "80.0": 30,
+    "97.3": 30
+   },
+   "assignment_seed": 499748317,
+   "potential_seed": 607164361
+  },
+  {
+   "field_year": "FY013",
+   "source_generator_id": "surplus_low_n100_r01",
+   "scenario_label": "surplus_low",
+   "response_scenario": "surplus",
+   "information_level": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0,
+   "replicate": 1,
+   "n": 100,
+   "rate_counts": {
+    "20.4": 20,
+    "40.0": 20,
+    "60.0": 20,
+    "80.0": 20,
+    "97.3": 20
+   },
+   "assignment_seed": 3936457570,
+   "potential_seed": 1506039192
+  },
+  {
+   "field_year": "FY014",
+   "source_generator_id": "surplus_low_n100_r02",
+   "scenario_label": "surplus_low",
+   "response_scenario": "surplus",
+   "information_level": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0,
+   "replicate": 2,
+   "n": 100,
+   "rate_counts": {
+    "20.4": 20,
+    "40.0": 20,
+    "60.0": 20,
+    "80.0": 20,
+    "97.3": 20
+   },
+   "assignment_seed": 1670288137,
+   "potential_seed": 673422050
+  },
+  {
+   "field_year": "FY015",
+   "source_generator_id": "surplus_low_n100_r03",
+   "scenario_label": "surplus_low",
+   "response_scenario": "surplus",
+   "information_level": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0,
+   "replicate": 3,
+   "n": 100,
+   "rate_counts": {
+    "20.4": 20,
+    "40.0": 20,
+    "60.0": 20,
+    "80.0": 20,
+    "97.3": 20
+   },
+   "assignment_seed": 2867705564,
+   "potential_seed": 2150058920
+  },
+  {
+   "field_year": "FY016",
+   "source_generator_id": "surplus_low_n100_r04",
+   "scenario_label": "surplus_low",
+   "response_scenario": "surplus",
+   "information_level": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0,
+   "replicate": 4,
+   "n": 100,
+   "rate_counts": {
+    "20.4": 20,
+    "40.0": 20,
+    "60.0": 20,
+    "80.0": 20,
+    "97.3": 20
+   },
+   "assignment_seed": 1205984217,
+   "potential_seed": 3694599424
+  },
+  {
+   "field_year": "FY017",
+   "source_generator_id": "surplus_low_n100_r05",
+   "scenario_label": "surplus_low",
+   "response_scenario": "surplus",
+   "information_level": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0,
+   "replicate": 5,
+   "n": 100,
+   "rate_counts": {
+    "20.4": 20,
+    "40.0": 20,
+    "60.0": 20,
+    "80.0": 20,
+    "97.3": 20
+   },
+   "assignment_seed": 1911715977,
+   "potential_seed": 2015653230
+  },
+  {
+   "field_year": "FY018",
+   "source_generator_id": "surplus_low_n100_r06",
+   "scenario_label": "surplus_low",
+   "response_scenario": "surplus",
+   "information_level": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0,
+   "replicate": 6,
+   "n": 100,
+   "rate_counts": {
+    "20.4": 20,
+    "40.0": 20,
+    "60.0": 20,
+    "80.0": 20,
+    "97.3": 20
+   },
+   "assignment_seed": 3389744246,
+   "potential_seed": 933375859
+  },
+  {
+   "field_year": "FY019",
+   "source_generator_id": "surplus_low_n150_r01",
+   "scenario_label": "surplus_low",
+   "response_scenario": "surplus",
+   "information_level": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0,
+   "replicate": 1,
+   "n": 150,
+   "rate_counts": {
+    "20.4": 30,
+    "40.0": 30,
+    "60.0": 30,
+    "80.0": 30,
+    "97.3": 30
+   },
+   "assignment_seed": 1418005668,
+   "potential_seed": 3399833817
+  },
+  {
+   "field_year": "FY020",
+   "source_generator_id": "surplus_low_n150_r02",
+   "scenario_label": "surplus_low",
+   "response_scenario": "surplus",
+   "information_level": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0,
+   "replicate": 2,
+   "n": 150,
+   "rate_counts": {
+    "20.4": 30,
+    "40.0": 30,
+    "60.0": 30,
+    "80.0": 30,
+    "97.3": 30
+   },
+   "assignment_seed": 4233066439,
+   "potential_seed": 3431514606
+  },
+  {
+   "field_year": "FY021",
+   "source_generator_id": "surplus_low_n150_r03",
+   "scenario_label": "surplus_low",
+   "response_scenario": "surplus",
+   "information_level": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0,
+   "replicate": 3,
+   "n": 150,
+   "rate_counts": {
+    "20.4": 30,
+    "40.0": 30,
+    "60.0": 30,
+    "80.0": 30,
+    "97.3": 30
+   },
+   "assignment_seed": 1498595763,
+   "potential_seed": 2363408831
+  },
+  {
+   "field_year": "FY022",
+   "source_generator_id": "surplus_low_n150_r04",
+   "scenario_label": "surplus_low",
+   "response_scenario": "surplus",
+   "information_level": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0,
+   "replicate": 4,
+   "n": 150,
+   "rate_counts": {
+    "20.4": 30,
+    "40.0": 30,
+    "60.0": 30,
+    "80.0": 30,
+    "97.3": 30
+   },
+   "assignment_seed": 1166756709,
+   "potential_seed": 1993959587
+  },
+  {
+   "field_year": "FY023",
+   "source_generator_id": "surplus_low_n150_r05",
+   "scenario_label": "surplus_low",
+   "response_scenario": "surplus",
+   "information_level": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0,
+   "replicate": 5,
+   "n": 150,
+   "rate_counts": {
+    "20.4": 30,
+    "40.0": 30,
+    "60.0": 30,
+    "80.0": 30,
+    "97.3": 30
+   },
+   "assignment_seed": 3916799077,
+   "potential_seed": 2440226811
+  },
+  {
+   "field_year": "FY024",
+   "source_generator_id": "surplus_low_n150_r06",
+   "scenario_label": "surplus_low",
+   "response_scenario": "surplus",
+   "information_level": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0,
+   "replicate": 6,
+   "n": 150,
+   "rate_counts": {
+    "20.4": 30,
+    "40.0": 30,
+    "60.0": 30,
+    "80.0": 30,
+    "97.3": 30
+   },
+   "assignment_seed": 2660110687,
+   "potential_seed": 2162204920
+  },
+  {
+   "field_year": "FY025",
+   "source_generator_id": "heterogeneous_high_n100_r01",
+   "scenario_label": "heterogeneous_high",
+   "response_scenario": "heterogeneous",
+   "information_level": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25,
+   "replicate": 1,
+   "n": 100,
+   "rate_counts": {
+    "20.4": 20,
+    "40.0": 20,
+    "60.0": 20,
+    "80.0": 20,
+    "97.3": 20
+   },
+   "assignment_seed": 365632770,
+   "potential_seed": 3989413302
+  },
+  {
+   "field_year": "FY026",
+   "source_generator_id": "heterogeneous_high_n100_r02",
+   "scenario_label": "heterogeneous_high",
+   "response_scenario": "heterogeneous",
+   "information_level": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25,
+   "replicate": 2,
+   "n": 100,
+   "rate_counts": {
+    "20.4": 20,
+    "40.0": 20,
+    "60.0": 20,
+    "80.0": 20,
+    "97.3": 20
+   },
+   "assignment_seed": 2047158789,
+   "potential_seed": 1899843908
+  },
+  {
+   "field_year": "FY027",
+   "source_generator_id": "heterogeneous_high_n100_r03",
+   "scenario_label": "heterogeneous_high",
+   "response_scenario": "heterogeneous",
+   "information_level": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25,
+   "replicate": 3,
+   "n": 100,
+   "rate_counts": {
+    "20.4": 20,
+    "40.0": 20,
+    "60.0": 20,
+    "80.0": 20,
+    "97.3": 20
+   },
+   "assignment_seed": 137677776,
+   "potential_seed": 3142233282
+  },
+  {
+   "field_year": "FY028",
+   "source_generator_id": "heterogeneous_high_n100_r04",
+   "scenario_label": "heterogeneous_high",
+   "response_scenario": "heterogeneous",
+   "information_level": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25,
+   "replicate": 4,
+   "n": 100,
+   "rate_counts": {
+    "20.4": 20,
+    "40.0": 20,
+    "60.0": 20,
+    "80.0": 20,
+    "97.3": 20
+   },
+   "assignment_seed": 1744527096,
+   "potential_seed": 3793580459
+  },
+  {
+   "field_year": "FY029",
+   "source_generator_id": "heterogeneous_high_n100_r05",
+   "scenario_label": "heterogeneous_high",
+   "response_scenario": "heterogeneous",
+   "information_level": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25,
+   "replicate": 5,
+   "n": 100,
+   "rate_counts": {
+    "20.4": 20,
+    "40.0": 20,
+    "60.0": 20,
+    "80.0": 20,
+    "97.3": 20
+   },
+   "assignment_seed": 623469836,
+   "potential_seed": 1281103316
+  },
+  {
+   "field_year": "FY030",
+   "source_generator_id": "heterogeneous_high_n100_r06",
+   "scenario_label": "heterogeneous_high",
+   "response_scenario": "heterogeneous",
+   "information_level": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25,
+   "replicate": 6,
+   "n": 100,
+   "rate_counts": {
+    "20.4": 20,
+    "40.0": 20,
+    "60.0": 20,
+    "80.0": 20,
+    "97.3": 20
+   },
+   "assignment_seed": 1621902891,
+   "potential_seed": 4084801014
+  },
+  {
+   "field_year": "FY031",
+   "source_generator_id": "heterogeneous_high_n150_r01",
+   "scenario_label": "heterogeneous_high",
+   "response_scenario": "heterogeneous",
+   "information_level": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25,
+   "replicate": 1,
+   "n": 150,
+   "rate_counts": {
+    "20.4": 30,
+    "40.0": 30,
+    "60.0": 30,
+    "80.0": 30,
+    "97.3": 30
+   },
+   "assignment_seed": 4127255787,
+   "potential_seed": 3859015922
+  },
+  {
+   "field_year": "FY032",
+   "source_generator_id": "heterogeneous_high_n150_r02",
+   "scenario_label": "heterogeneous_high",
+   "response_scenario": "heterogeneous",
+   "information_level": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25,
+   "replicate": 2,
+   "n": 150,
+   "rate_counts": {
+    "20.4": 30,
+    "40.0": 30,
+    "60.0": 30,
+    "80.0": 30,
+    "97.3": 30
+   },
+   "assignment_seed": 2471451223,
+   "potential_seed": 1681701714
+  },
+  {
+   "field_year": "FY033",
+   "source_generator_id": "heterogeneous_high_n150_r03",
+   "scenario_label": "heterogeneous_high",
+   "response_scenario": "heterogeneous",
+   "information_level": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25,
+   "replicate": 3,
+   "n": 150,
+   "rate_counts": {
+    "20.4": 30,
+    "40.0": 30,
+    "60.0": 30,
+    "80.0": 30,
+    "97.3": 30
+   },
+   "assignment_seed": 562456491,
+   "potential_seed": 3860327729
+  },
+  {
+   "field_year": "FY034",
+   "source_generator_id": "heterogeneous_high_n150_r04",
+   "scenario_label": "heterogeneous_high",
+   "response_scenario": "heterogeneous",
+   "information_level": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25,
+   "replicate": 4,
+   "n": 150,
+   "rate_counts": {
+    "20.4": 30,
+    "40.0": 30,
+    "60.0": 30,
+    "80.0": 30,
+    "97.3": 30
+   },
+   "assignment_seed": 3112034936,
+   "potential_seed": 2641087505
+  },
+  {
+   "field_year": "FY035",
+   "source_generator_id": "heterogeneous_high_n150_r05",
+   "scenario_label": "heterogeneous_high",
+   "response_scenario": "heterogeneous",
+   "information_level": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25,
+   "replicate": 5,
+   "n": 150,
+   "rate_counts": {
+    "20.4": 30,
+    "40.0": 30,
+    "60.0": 30,
+    "80.0": 30,
+    "97.3": 30
+   },
+   "assignment_seed": 2898460973,
+   "potential_seed": 777454299
+  },
+  {
+   "field_year": "FY036",
+   "source_generator_id": "heterogeneous_high_n150_r06",
+   "scenario_label": "heterogeneous_high",
+   "response_scenario": "heterogeneous",
+   "information_level": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25,
+   "replicate": 6,
+   "n": 150,
+   "rate_counts": {
+    "20.4": 30,
+    "40.0": 30,
+    "60.0": 30,
+    "80.0": 30,
+    "97.3": 30
+   },
+   "assignment_seed": 3635375884,
+   "potential_seed": 1930381985
+  },
+  {
+   "field_year": "FY037",
+   "source_generator_id": "heterogeneous_low_n100_r01",
+   "scenario_label": "heterogeneous_low",
+   "response_scenario": "heterogeneous",
+   "information_level": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0,
+   "replicate": 1,
+   "n": 100,
+   "rate_counts": {
+    "20.4": 20,
+    "40.0": 20,
+    "60.0": 20,
+    "80.0": 20,
+    "97.3": 20
+   },
+   "assignment_seed": 3432219045,
+   "potential_seed": 3389696320
+  },
+  {
+   "field_year": "FY038",
+   "source_generator_id": "heterogeneous_low_n100_r02",
+   "scenario_label": "heterogeneous_low",
+   "response_scenario": "heterogeneous",
+   "information_level": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0,
+   "replicate": 2,
+   "n": 100,
+   "rate_counts": {
+    "20.4": 20,
+    "40.0": 20,
+    "60.0": 20,
+    "80.0": 20,
+    "97.3": 20
+   },
+   "assignment_seed": 3027695772,
+   "potential_seed": 4143634736
+  },
+  {
+   "field_year": "FY039",
+   "source_generator_id": "heterogeneous_low_n100_r03",
+   "scenario_label": "heterogeneous_low",
+   "response_scenario": "heterogeneous",
+   "information_level": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0,
+   "replicate": 3,
+   "n": 100,
+   "rate_counts": {
+    "20.4": 20,
+    "40.0": 20,
+    "60.0": 20,
+    "80.0": 20,
+    "97.3": 20
+   },
+   "assignment_seed": 1826039841,
+   "potential_seed": 247122086
+  },
+  {
+   "field_year": "FY040",
+   "source_generator_id": "heterogeneous_low_n100_r04",
+   "scenario_label": "heterogeneous_low",
+   "response_scenario": "heterogeneous",
+   "information_level": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0,
+   "replicate": 4,
+   "n": 100,
+   "rate_counts": {
+    "20.4": 20,
+    "40.0": 20,
+    "60.0": 20,
+    "80.0": 20,
+    "97.3": 20
+   },
+   "assignment_seed": 1077482587,
+   "potential_seed": 40092699
+  },
+  {
+   "field_year": "FY041",
+   "source_generator_id": "heterogeneous_low_n100_r05",
+   "scenario_label": "heterogeneous_low",
+   "response_scenario": "heterogeneous",
+   "information_level": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0,
+   "replicate": 5,
+   "n": 100,
+   "rate_counts": {
+    "20.4": 20,
+    "40.0": 20,
+    "60.0": 20,
+    "80.0": 20,
+    "97.3": 20
+   },
+   "assignment_seed": 1059275908,
+   "potential_seed": 1599864708
+  },
+  {
+   "field_year": "FY042",
+   "source_generator_id": "heterogeneous_low_n100_r06",
+   "scenario_label": "heterogeneous_low",
+   "response_scenario": "heterogeneous",
+   "information_level": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0,
+   "replicate": 6,
+   "n": 100,
+   "rate_counts": {
+    "20.4": 20,
+    "40.0": 20,
+    "60.0": 20,
+    "80.0": 20,
+    "97.3": 20
+   },
+   "assignment_seed": 1818299376,
+   "potential_seed": 3297399729
+  },
+  {
+   "field_year": "FY043",
+   "source_generator_id": "heterogeneous_low_n150_r01",
+   "scenario_label": "heterogeneous_low",
+   "response_scenario": "heterogeneous",
+   "information_level": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0,
+   "replicate": 1,
+   "n": 150,
+   "rate_counts": {
+    "20.4": 30,
+    "40.0": 30,
+    "60.0": 30,
+    "80.0": 30,
+    "97.3": 30
+   },
+   "assignment_seed": 1518075424,
+   "potential_seed": 3724537837
+  },
+  {
+   "field_year": "FY044",
+   "source_generator_id": "heterogeneous_low_n150_r02",
+   "scenario_label": "heterogeneous_low",
+   "response_scenario": "heterogeneous",
+   "information_level": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0,
+   "replicate": 2,
+   "n": 150,
+   "rate_counts": {
+    "20.4": 30,
+    "40.0": 30,
+    "60.0": 30,
+    "80.0": 30,
+    "97.3": 30
+   },
+   "assignment_seed": 3056155212,
+   "potential_seed": 429214877
+  },
+  {
+   "field_year": "FY045",
+   "source_generator_id": "heterogeneous_low_n150_r03",
+   "scenario_label": "heterogeneous_low",
+   "response_scenario": "heterogeneous",
+   "information_level": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0,
+   "replicate": 3,
+   "n": 150,
+   "rate_counts": {
+    "20.4": 30,
+    "40.0": 30,
+    "60.0": 30,
+    "80.0": 30,
+    "97.3": 30
+   },
+   "assignment_seed": 2308886136,
+   "potential_seed": 2215670136
+  },
+  {
+   "field_year": "FY046",
+   "source_generator_id": "heterogeneous_low_n150_r04",
+   "scenario_label": "heterogeneous_low",
+   "response_scenario": "heterogeneous",
+   "information_level": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0,
+   "replicate": 4,
+   "n": 150,
+   "rate_counts": {
+    "20.4": 30,
+    "40.0": 30,
+    "60.0": 30,
+    "80.0": 30,
+    "97.3": 30
+   },
+   "assignment_seed": 1897760967,
+   "potential_seed": 1840092987
+  },
+  {
+   "field_year": "FY047",
+   "source_generator_id": "heterogeneous_low_n150_r05",
+   "scenario_label": "heterogeneous_low",
+   "response_scenario": "heterogeneous",
+   "information_level": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0,
+   "replicate": 5,
+   "n": 150,
+   "rate_counts": {
+    "20.4": 30,
+    "40.0": 30,
+    "60.0": 30,
+    "80.0": 30,
+    "97.3": 30
+   },
+   "assignment_seed": 3987288970,
+   "potential_seed": 4069126442
+  },
+  {
+   "field_year": "FY048",
+   "source_generator_id": "heterogeneous_low_n150_r06",
+   "scenario_label": "heterogeneous_low",
+   "response_scenario": "heterogeneous",
+   "information_level": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0,
+   "replicate": 6,
+   "n": 150,
+   "rate_counts": {
+    "20.4": 30,
+    "40.0": 30,
+    "60.0": 30,
+    "80.0": 30,
+    "97.3": 30
+   },
+   "assignment_seed": 3226849421,
+   "potential_seed": 2651959995
+  },
+  {
+   "field_year": "FY049",
+   "source_generator_id": "limited_high_n100_r01",
+   "scenario_label": "limited_high",
+   "response_scenario": "limited",
+   "information_level": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25,
+   "replicate": 1,
+   "n": 100,
+   "rate_counts": {
+    "20.4": 20,
+    "40.0": 20,
+    "60.0": 20,
+    "80.0": 20,
+    "97.3": 20
+   },
+   "assignment_seed": 3015572217,
+   "potential_seed": 2733075555
+  },
+  {
+   "field_year": "FY050",
+   "source_generator_id": "limited_high_n100_r02",
+   "scenario_label": "limited_high",
+   "response_scenario": "limited",
+   "information_level": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25,
+   "replicate": 2,
+   "n": 100,
+   "rate_counts": {
+    "20.4": 20,
+    "40.0": 20,
+    "60.0": 20,
+    "80.0": 20,
+    "97.3": 20
+   },
+   "assignment_seed": 3558626852,
+   "potential_seed": 3312375950
+  },
+  {
+   "field_year": "FY051",
+   "source_generator_id": "limited_high_n100_r03",
+   "scenario_label": "limited_high",
+   "response_scenario": "limited",
+   "information_level": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25,
+   "replicate": 3,
+   "n": 100,
+   "rate_counts": {
+    "20.4": 20,
+    "40.0": 20,
+    "60.0": 20,
+    "80.0": 20,
+    "97.3": 20
+   },
+   "assignment_seed": 545407920,
+   "potential_seed": 3554341155
+  },
+  {
+   "field_year": "FY052",
+   "source_generator_id": "limited_high_n100_r04",
+   "scenario_label": "limited_high",
+   "response_scenario": "limited",
+   "information_level": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25,
+   "replicate": 4,
+   "n": 100,
+   "rate_counts": {
+    "20.4": 20,
+    "40.0": 20,
+    "60.0": 20,
+    "80.0": 20,
+    "97.3": 20
+   },
+   "assignment_seed": 1206528417,
+   "potential_seed": 429610342
+  },
+  {
+   "field_year": "FY053",
+   "source_generator_id": "limited_high_n100_r05",
+   "scenario_label": "limited_high",
+   "response_scenario": "limited",
+   "information_level": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25,
+   "replicate": 5,
+   "n": 100,
+   "rate_counts": {
+    "20.4": 20,
+    "40.0": 20,
+    "60.0": 20,
+    "80.0": 20,
+    "97.3": 20
+   },
+   "assignment_seed": 3895826399,
+   "potential_seed": 1684870048
+  },
+  {
+   "field_year": "FY054",
+   "source_generator_id": "limited_high_n100_r06",
+   "scenario_label": "limited_high",
+   "response_scenario": "limited",
+   "information_level": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25,
+   "replicate": 6,
+   "n": 100,
+   "rate_counts": {
+    "20.4": 20,
+    "40.0": 20,
+    "60.0": 20,
+    "80.0": 20,
+    "97.3": 20
+   },
+   "assignment_seed": 1871599399,
+   "potential_seed": 3637847449
+  },
+  {
+   "field_year": "FY055",
+   "source_generator_id": "limited_high_n150_r01",
+   "scenario_label": "limited_high",
+   "response_scenario": "limited",
+   "information_level": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25,
+   "replicate": 1,
+   "n": 150,
+   "rate_counts": {
+    "20.4": 30,
+    "40.0": 30,
+    "60.0": 30,
+    "80.0": 30,
+    "97.3": 30
+   },
+   "assignment_seed": 2386396229,
+   "potential_seed": 1302525765
+  },
+  {
+   "field_year": "FY056",
+   "source_generator_id": "limited_high_n150_r02",
+   "scenario_label": "limited_high",
+   "response_scenario": "limited",
+   "information_level": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25,
+   "replicate": 2,
+   "n": 150,
+   "rate_counts": {
+    "20.4": 30,
+    "40.0": 30,
+    "60.0": 30,
+    "80.0": 30,
+    "97.3": 30
+   },
+   "assignment_seed": 3015193248,
+   "potential_seed": 1351956670
+  },
+  {
+   "field_year": "FY057",
+   "source_generator_id": "limited_high_n150_r03",
+   "scenario_label": "limited_high",
+   "response_scenario": "limited",
+   "information_level": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25,
+   "replicate": 3,
+   "n": 150,
+   "rate_counts": {
+    "20.4": 30,
+    "40.0": 30,
+    "60.0": 30,
+    "80.0": 30,
+    "97.3": 30
+   },
+   "assignment_seed": 208382186,
+   "potential_seed": 3754565299
+  },
+  {
+   "field_year": "FY058",
+   "source_generator_id": "limited_high_n150_r04",
+   "scenario_label": "limited_high",
+   "response_scenario": "limited",
+   "information_level": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25,
+   "replicate": 4,
+   "n": 150,
+   "rate_counts": {
+    "20.4": 30,
+    "40.0": 30,
+    "60.0": 30,
+    "80.0": 30,
+    "97.3": 30
+   },
+   "assignment_seed": 852782753,
+   "potential_seed": 3916136648
+  },
+  {
+   "field_year": "FY059",
+   "source_generator_id": "limited_high_n150_r05",
+   "scenario_label": "limited_high",
+   "response_scenario": "limited",
+   "information_level": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25,
+   "replicate": 5,
+   "n": 150,
+   "rate_counts": {
+    "20.4": 30,
+    "40.0": 30,
+    "60.0": 30,
+    "80.0": 30,
+    "97.3": 30
+   },
+   "assignment_seed": 2197436779,
+   "potential_seed": 2550238883
+  },
+  {
+   "field_year": "FY060",
+   "source_generator_id": "limited_high_n150_r06",
+   "scenario_label": "limited_high",
+   "response_scenario": "limited",
+   "information_level": "high",
+   "proxy_mult": 0.25,
+   "noise_mult": 0.25,
+   "replicate": 6,
+   "n": 150,
+   "rate_counts": {
+    "20.4": 30,
+    "40.0": 30,
+    "60.0": 30,
+    "80.0": 30,
+    "97.3": 30
+   },
+   "assignment_seed": 1969746633,
+   "potential_seed": 1870310686
+  },
+  {
+   "field_year": "FY061",
+   "source_generator_id": "limited_low_n100_r01",
+   "scenario_label": "limited_low",
+   "response_scenario": "limited",
+   "information_level": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0,
+   "replicate": 1,
+   "n": 100,
+   "rate_counts": {
+    "20.4": 20,
+    "40.0": 20,
+    "60.0": 20,
+    "80.0": 20,
+    "97.3": 20
+   },
+   "assignment_seed": 3071018442,
+   "potential_seed": 1248684894
+  },
+  {
+   "field_year": "FY062",
+   "source_generator_id": "limited_low_n100_r02",
+   "scenario_label": "limited_low",
+   "response_scenario": "limited",
+   "information_level": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0,
+   "replicate": 2,
+   "n": 100,
+   "rate_counts": {
+    "20.4": 20,
+    "40.0": 20,
+    "60.0": 20,
+    "80.0": 20,
+    "97.3": 20
+   },
+   "assignment_seed": 824788720,
+   "potential_seed": 2370787264
+  },
+  {
+   "field_year": "FY063",
+   "source_generator_id": "limited_low_n100_r03",
+   "scenario_label": "limited_low",
+   "response_scenario": "limited",
+   "information_level": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0,
+   "replicate": 3,
+   "n": 100,
+   "rate_counts": {
+    "20.4": 20,
+    "40.0": 20,
+    "60.0": 20,
+    "80.0": 20,
+    "97.3": 20
+   },
+   "assignment_seed": 1969455161,
+   "potential_seed": 3895290229
+  },
+  {
+   "field_year": "FY064",
+   "source_generator_id": "limited_low_n100_r04",
+   "scenario_label": "limited_low",
+   "response_scenario": "limited",
+   "information_level": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0,
+   "replicate": 4,
+   "n": 100,
+   "rate_counts": {
+    "20.4": 20,
+    "40.0": 20,
+    "60.0": 20,
+    "80.0": 20,
+    "97.3": 20
+   },
+   "assignment_seed": 2331591846,
+   "potential_seed": 2048021399
+  },
+  {
+   "field_year": "FY065",
+   "source_generator_id": "limited_low_n100_r05",
+   "scenario_label": "limited_low",
+   "response_scenario": "limited",
+   "information_level": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0,
+   "replicate": 5,
+   "n": 100,
+   "rate_counts": {
+    "20.4": 20,
+    "40.0": 20,
+    "60.0": 20,
+    "80.0": 20,
+    "97.3": 20
+   },
+   "assignment_seed": 3741241893,
+   "potential_seed": 3927941153
+  },
+  {
+   "field_year": "FY066",
+   "source_generator_id": "limited_low_n100_r06",
+   "scenario_label": "limited_low",
+   "response_scenario": "limited",
+   "information_level": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0,
+   "replicate": 6,
+   "n": 100,
+   "rate_counts": {
+    "20.4": 20,
+    "40.0": 20,
+    "60.0": 20,
+    "80.0": 20,
+    "97.3": 20
+   },
+   "assignment_seed": 323816433,
+   "potential_seed": 744198340
+  },
+  {
+   "field_year": "FY067",
+   "source_generator_id": "limited_low_n150_r01",
+   "scenario_label": "limited_low",
+   "response_scenario": "limited",
+   "information_level": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0,
+   "replicate": 1,
+   "n": 150,
+   "rate_counts": {
+    "20.4": 30,
+    "40.0": 30,
+    "60.0": 30,
+    "80.0": 30,
+    "97.3": 30
+   },
+   "assignment_seed": 2728241444,
+   "potential_seed": 1837365800
+  },
+  {
+   "field_year": "FY068",
+   "source_generator_id": "limited_low_n150_r02",
+   "scenario_label": "limited_low",
+   "response_scenario": "limited",
+   "information_level": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0,
+   "replicate": 2,
+   "n": 150,
+   "rate_counts": {
+    "20.4": 30,
+    "40.0": 30,
+    "60.0": 30,
+    "80.0": 30,
+    "97.3": 30
+   },
+   "assignment_seed": 3231677292,
+   "potential_seed": 847079597
+  },
+  {
+   "field_year": "FY069",
+   "source_generator_id": "limited_low_n150_r03",
+   "scenario_label": "limited_low",
+   "response_scenario": "limited",
+   "information_level": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0,
+   "replicate": 3,
+   "n": 150,
+   "rate_counts": {
+    "20.4": 30,
+    "40.0": 30,
+    "60.0": 30,
+    "80.0": 30,
+    "97.3": 30
+   },
+   "assignment_seed": 503769562,
+   "potential_seed": 213657240
+  },
+  {
+   "field_year": "FY070",
+   "source_generator_id": "limited_low_n150_r04",
+   "scenario_label": "limited_low",
+   "response_scenario": "limited",
+   "information_level": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0,
+   "replicate": 4,
+   "n": 150,
+   "rate_counts": {
+    "20.4": 30,
+    "40.0": 30,
+    "60.0": 30,
+    "80.0": 30,
+    "97.3": 30
+   },
+   "assignment_seed": 990908874,
+   "potential_seed": 1796491971
+  },
+  {
+   "field_year": "FY071",
+   "source_generator_id": "limited_low_n150_r05",
+   "scenario_label": "limited_low",
+   "response_scenario": "limited",
+   "information_level": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0,
+   "replicate": 5,
+   "n": 150,
+   "rate_counts": {
+    "20.4": 30,
+    "40.0": 30,
+    "60.0": 30,
+    "80.0": 30,
+    "97.3": 30
+   },
+   "assignment_seed": 3664051788,
+   "potential_seed": 2443722592
+  },
+  {
+   "field_year": "FY072",
+   "source_generator_id": "limited_low_n150_r06",
+   "scenario_label": "limited_low",
+   "response_scenario": "limited",
+   "information_level": "low",
+   "proxy_mult": 1.44,
+   "noise_mult": 1.0,
+   "replicate": 6,
+   "n": 150,
+   "rate_counts": {
+    "20.4": 30,
+    "40.0": 30,
+    "60.0": 30,
+    "80.0": 30,
+    "97.3": 30
+   },
+   "assignment_seed": 1095842225,
+   "potential_seed": 4196172204
+  }
+ ]
+}

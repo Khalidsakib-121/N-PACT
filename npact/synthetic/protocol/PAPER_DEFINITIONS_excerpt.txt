@@ -1,0 +1,223 @@
+﻿# Excerpt of the V7 main paper text (PDF text extraction; line breaks as extracted). Section III-B (lines 382-571) and IV-D (857-884).
+
+B. Risk-Control Rule and Finite-Sample Bound
+Recommendation. A gradient-boosting quantile learner pre-
+dicts low, median and high yields, ˆqlo, ˆqmed and ˆqhi, from
+covariates u and nitrogen rate a, at quantiles 0.1, 0.5 and 0.9.
+Rate is a model input; predictions are constrained to be non-
+decreasing with rate, with at least 5 cells per leaf. To reduce
+input-column-order sensitivity, predictions are averaged across
+fixed sequences of 16 orders in simulations and 64 on field
+data. A second, disjoint sequence on field data checks decision
+stability; no positive risk-control conclusion is claimed if the
+two sequences produce different verdicts (Supplement G). For
+standard rate astd, the yield target is
+τ(u) = ˆqmed(u, astd) −δ,
+(1)
+where δ is 5% of the median recorded yield in the field’s
+training cells (2.5% and 10%: Supplement J.1). This target is
+set before calibration, so model accuracy affects its meaning,
+not the validity of the risk bound. The standard rate’s shortfall
+is reported for context (Supplement Table S6; post hoc results
+in Section V-A).
+The recommended rate ˆd(u) is the smallest candidate whose
+predicted median yield meets τ(u), or astd if none qualifies.
+Candidate rates may be restricted by design (Sections IV-B
+and III-E); otherwise, all design rates are considered. The mar-
+gin g(u) = ˆqlo(u, ˆd(u)) −τ(u) compares predicted low yield
+with the target. At threshold λ, the map uses ˆd(u) if g(u) ≥λ
+and otherwise retains astd. This is abstention, not failure. The
+initially frozen rule deferred every cell by construction and was
+replaced before any endpoint was computed (Supplement C).
+Risk event. A loss occurs when a cell is prescribed a lower
+rate and its potential yield at that rate falls below its target:
+ℓi(λ) = 1{g(Ui) ≥λ, ˆd(Ui)̸ = astd} 1{Yi( ˆd(Ui)) < τ(Ui)}.
+(2)
+This binary loss is non-increasing in λ and vanishes at λ = ∞
+when every cell is deferred. It records shortfall below a model-
+defined target, not yield loss relative to the standard rate, which
+can also miss the target. Standard-rate shortfall and excess risk
+provide context (Supplement Table S6; Section III-D).
+Conditions. Two conditions establish validity. (P) Rec-
+ommendations, margins, targets and satellite auxiliaries use
+only pre-treatment covariates and training-cell data; the train-
+ing/calibration split is independent of calibration assignments.
+Calibration outcomes must not inform recommendations. (F)
+Conditional on training information and the calibration rate
+counts, assignments are uniform within each stratum and in-
+dependent across strata. This includes D2; D3 given allocated
+counts; D4 and D6 with zones as strata; and D1 with stratum-
+constant assignment probabilities, conditional on counts. Any
+learner satisfying (P), including geographically weighted re-
+gression or causal forests, may generate recommendations.
+Learner quality affects nitrogen saving, not the design-based
+risk bound.
+Pooled threshold. Calibration cells in stratum s recom-
+mended the same lower rate d̸ = astd form group Ds,d.
+The subset Os,d actually received d. Let ks,d = |Os,d|,
+us,d = |Ds,d| −ks,d and u+ = ∑
+s,d us,d; us,d counts cells,
+unlike covariate u. The observed failure rate is ˆRs,d(λ) =
+k−1
+s,d
+∑
+i∈Os,d ℓi(λ), defined as zero when ks,d
+= 0. For
+ε ∈(0, 1) chosen before calibration, N-PACT selects
+ˆλ = min
+{
+λ ∈Λ :
+∑
+s,d
+us,d
+u+
+ks,d ˆRs,d(λ) + 1
+ks,d + 1
+≤ε
+}
+,
+(3)
+Here Λ contains all distinct finite margins of calibration
+cells recommended a lower rate and ∞. If none qualifies,
+ˆλ = ∞. This grid is equivalent to searching all real thresholds
+(Supplement A). The numerator adds one conservative failure
+
+=== PAGE 5
+5
+Pre-treatment 
+covariates
+Sentinel-2 / Landsat NDVI
+Fallow 
+NDVI · Elevation · Slope
+Quantile learner
+Training cells
+Recommended rate 
+d̂(u)
+Margin g(u)
+Recommendation 
+groups
+Stratum × recommended 
+rate
+Assigned that rate: Yes / No
+Risk-control rule
+Candidate margins
+Observed failures at 
+recommended rates
+Threshold λ̂
+Prescription map
+d̂(u) if g(u) ≥ λ̂
+Otherwise astd
+Rcert ≤ ε
+(a)
+(b)
+(c)
+(d)
+(e)
+Assignment-
+independent split
+Training / 
+Calibration
+Randomized design �
+Known rate assignments
+Feasibility: Necessary condition
+training
+calibration
+Fig. 2. Workflow of N-PACT. (a) Pre-treatment Sentinel-2, Landsat and terrain covariates. (b) A quantile learner fitted on training cells after an assignment-
+independent training/calibration split (bottom left) produces recommended rates and margins. (c) Calibration cells are grouped by stratum and recommended rate,
+distinguishing cells observed at that rate from those not observed. (d) The risk-control threshold uses candidate margins from the calibration recommendation
+groups and failures observed at the recommended rates, without inverse-probability weights. (e) The map prescribes the recommended lower rate when its
+margin is at or above the threshold and otherwise retains the standard rate. Under conditions (P) and (F) of Section III-B, the randomization-expected cut-
+and-shortfall share among calibration cells recommended a lower rate but not observed at it is at most ε for this season, not for any fixed location.
+to each group’s observed failures, weighted by its unobserved
+cell count; the smallest threshold meeting ε is selected.
+The realized share R is the fraction of the u+ calibration
+cells recommended a reduction but not observed at that rate
+that are both prescribed a cut and short of the target. Eligibility
+depends on random assignment; deferred cells contribute zero
+loss. Its conditional design expectation is Rcert, determined
+by the trained model, rate counts and fixed potential yields.
+This is not the failure rate among actual cuts: if five of one
+hundred eligible cells are cut and all five fall short, the joint
+share is 5/100, within ε = 0.20, although every cut fails.
+Theorem 1 (Exact risk control under fixed-count designs):
+Under (P) and (F), conditionally on the training information
+and on the realized rate counts of the calibration cells, and
+with the ratio defined as 0 when u+ = 0,
+Rcert := ED
+[ 1
+u+
+∑
+s,d
+∑
+i∈Ds,d\Os,d
+ℓi(ˆλ)
+]
+≤ε,
+exactly in finite samples, for every table of potential yields,
+with no model of spatial dependence.
+Within-group symmetry establishes the result (Supplement
+Theorem S11): given assignments outside a group and stra-
+tum counts, cells observed at the recommended rate are a
+uniformly random subset. Observed and unobserved members
+are exchangeable, avoiding inverse-probability weights. Losses
+are bounded by 1; failures among cells observed at their rec-
+ommended rate are measured, not bounded. Exact enumeration
+confirms the need for the +1 terms in (3) (Supplement A).
+The bound concerns the expectation over assignments, not
+every realized trial: R may exceed ε for a particular assign-
+ment. The cross-fit interval applies to each fold’s realized share
+at the other fold’s threshold under separate conditions; no
+theorem controls that cross-fit share (Section IV-B). No high-
+probability bound on Rcert is claimed. Finite-sample Learn-
+then-Test results concern other risks (Section III-D, Table IV).
+Feasibility. The +1 terms remain even with no observed fail-
+ures, so rule (3) can prescribe only if ∑
+s,d(us,d/u+)/(ks,d +
+1) ≤ε. Once groups are fixed, this necessary condition
+uses no calibration yields (Supplement Lemma S17). For
+fixed-count designs and restricted designs with uniform-on-
+admissible weights, the design also rules out a trial when
+ncal
+s,d + 1 < 1/ε for every s, d, provided u+ > 0; this does
+not apply to arbitrary non-uniform assignment laws. Here
+ncal
+s,d counts calibration cells in stratum s assigned rate d
+(Supplement Corollary S18). Alternatively, each group can use
+its own threshold:
+ˆλs,d = min{λ ∈Λ : (ks,d ˆRs,d(λ) + 1)/(ks,d + 1) ≤ε}. (4)
+Each group must then satisfy the bound separately (Supple-
+ment Corollary S12). Groups with ks,d + 1 < 1/ε must defer,
+whereas the pooled rule (3) needs only the weighted condi-
+tion. Design determines feasibility; observed yields determine
+whether a reduction is ultimately supported (Section VI-B).
+
+# ---- Section IV-D Evaluation Metrics
+
+D. Evaluation Metrics
+Simulation validity is assessed using Rcert, calculated ex-
+actly from the simulated potential yields, with a 95% interval
+over replications. A configuration passes the numerical veri-
+fication criterion when its interval upper bound is no greater
+than ε plus 0.01. This allowance covers Monte Carlo error
+and is not part of the theoretical bound. The original, pre-
+specified primary utility endpoint compares nitrogen saved
+relative to the standard rate with the best baseline satisfying the
+validity criterion in each replication. Because the comparator
+is selected using simulated truth, it is an oracle unavailable to
+farmers (Supplement D).
+A subsequent protocol amendment made pairwise compar-
+isons between N-PACT and each fixed risk-control baseline
+a primary analysis. All methods are evaluated on Rcert us-
+ing fresh seeds and Holm adjustment. Method comparisons,
+imagery value and trial design form separate pre-specified
+confirmatory families, each with its own family-wise error rate
+and Holm correction; no combined claim is made. Contrast
+intervals use their Holm levels, while equivalence intervals use
+twice the corresponding error rate. A difference is claimed only
+if cluster-t, bootstrap and sign tests agree in sign; equivalence
+uses ±1 kg N/ha. For the risk-control-oriented design, nitrogen
+saving is measured only on calibration cells not observed at
+their recommended rate; cells directly assigned a lower rate by
+design contribute nothing to this endpoint. Planning used other
+field-years, including two years from the same field, which may
+favor the design on those layouts.

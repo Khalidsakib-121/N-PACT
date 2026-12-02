@@ -1,0 +1,107 @@
+{
+ "source": "runs/a12/v4ns/LAUNCH_NS.log (START / END / task-count lines only; no row file read)",
+ "log_sha256_at_generation": "686eb18201e0dadf00f45e0fa26a5377bfeed81b150afa6ec5980be116569fab",
+ "generated_utc": "2026-11-13T08:49:52Z",
+ "machine": {
+  "cpu": "13th Gen Intel(R) Core(TM) i7-13700",
+  "physical_cores": 16,
+  "logical_cpus": 24,
+  "ram_gb": 31.7,
+  "os": "Microsoft Windows 11 Business 10.0.26100",
+  "python": "3.12.10",
+  "scikit_learn": "1.7.2",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "pandas": "2.3.3",
+  "threads_per_worker": 1,
+  "pool": "multiprocessing spawn, 22 workers per block"
+ },
+ "blocks": [
+  {
+   "block": "H2",
+   "folder": "H2",
+   "reps": "1000-1499",
+   "workers": 22,
+   "attempts": 1,
+   "status": "done",
+   "start_utc": "2026-11-12T16:43:50Z",
+   "end_utc": "2026-11-12T23:32:00Z",
+   "tasks": 56000,
+   "wall_s": 24490,
+   "wall_h": 6.8,
+   "worker_s_per_task": 9.6,
+   "tasks_per_min": 137.2,
+   "cpu_hours_upper": 149.7
+  },
+  {
+   "block": "H5",
+   "folder": "H5",
+   "reps": "1000-1499",
+   "workers": 22,
+   "attempts": 1,
+   "status": "done",
+   "start_utc": "2026-11-12T23:32:00Z",
+   "end_utc": "2026-11-13T02:42:55Z",
+   "tasks": 2000,
+   "wall_s": 11455,
+   "wall_h": 3.18,
+   "worker_s_per_task": 126.0,
+   "tasks_per_min": 10.5,
+   "cpu_hours_upper": 70.0
+  },
+  {
+   "block": "H1 cheap",
+   "folder": "H1_cheap",
+   "reps": "1000-1499",
+   "workers": 22,
+   "attempts": 1,
+   "status": "done",
+   "start_utc": "2026-11-13T02:42:55Z",
+   "end_utc": "2026-11-13T06:52:05Z",
+   "tasks": 30000,
+   "wall_s": 14950,
+   "wall_h": 4.15,
+   "worker_s_per_task": 11.0,
+   "tasks_per_min": 120.4,
+   "cpu_hours_upper": 91.4
+  },
+  {
+   "block": "H1 costly",
+   "folder": "H1_costly",
+   "reps": "1000-1099",
+   "workers": 22,
+   "attempts": 1,
+   "status": "done",
+   "start_utc": "2026-11-13T06:52:05Z",
+   "end_utc": "2026-11-13T08:49:27Z",
+   "tasks": 6000,
+   "wall_s": 7042,
+   "wall_h": 1.96,
+   "worker_s_per_task": 25.8,
+   "tasks_per_min": 51.1,
+   "cpu_hours_upper": 43.0
+  }
+ ],
+ "side_jobs": [
+  {
+   "job": "Gate V4-sim sets (v3_a12_ns_sets d040628d)",
+   "workers": 4,
+   "start": "2026-11-13T05:21:54Z",
+   "end": "2026-11-13T06:04:24Z",
+   "note": "ran beside H1 cheap on the same machine (Developer GO 05:21:02Z)",
+   "wall_s": 2550,
+   "cpu_hours_upper": 2.8
+  }
+ ],
+ "total": {
+  "blocks_done": 4,
+  "slots_left": [],
+  "wall_h_done": 16.09,
+  "cpu_hours_upper_done": 356.9
+ },
+ "definitions": {
+  "worker_s_per_task": "wall x workers / tasks",
+  "cpu_hours_upper": "workers x wall / 3600 (upper bound; single-threaded workers at about 98% of one logical CPU)"
+ },
+ "code_sha256": "d7c9b9c485987f38f503bbab4ca931c236626bcabb8baa57706ec9c292d7a3d3"
+}

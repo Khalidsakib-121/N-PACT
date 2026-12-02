@@ -1,0 +1,9 @@
+# Optional: only for re-running the extraction of the derived real-field files from the raw public data
+# (npact/evaluation/v3/v3_design_cells.py, v3_covariates.py, v3_landsat.py, v3_cell_outcomes.py, v3_a12_henrys2018_prep*.py, ...).
+-r requirements.txt
+geopandas==1.1.4
+pyogrio==0.13.0
+pyproj==3.7.1
+rasterio==1.5.2
+shapely==2.1.2
+requests==2.34.2

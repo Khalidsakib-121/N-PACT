@@ -1,0 +1,100 @@
+{
+ "checks": {
+  "checksums": true,
+  "fields_expected": true,
+  "equal_counts_per_rate": true,
+  "observed_equals_potential_at_assigned_rate": true,
+  "no_truth_column_in_observed": true,
+  "limited_loss80_ge_1p5_delta_every_field": true,
+  "surplus_oracle_saving_ge_20_every_field": true
+ },
+ "limited_loss80_over_delta_min": 1.8038029740420585,
+ "surplus_oracle_saving_min": 31.500000000000014,
+ "by_cell": [
+  {
+   "response": "heterogeneous",
+   "level": "high",
+   "n": 100,
+   "loss80_over_delta": 0.386,
+   "oracle_saving": 25.572
+  },
+  {
+   "response": "heterogeneous",
+   "level": "high",
+   "n": 150,
+   "loss80_over_delta": 0.342,
+   "oracle_saving": 27.031
+  },
+  {
+   "response": "heterogeneous",
+   "level": "low",
+   "n": 100,
+   "loss80_over_delta": 0.299,
+   "oracle_saving": 26.939
+  },
+  {
+   "response": "heterogeneous",
+   "level": "low",
+   "n": 150,
+   "loss80_over_delta": 0.302,
+   "oracle_saving": 27.58
+  },
+  {
+   "response": "limited",
+   "level": "high",
+   "n": 100,
+   "loss80_over_delta": 2.087,
+   "oracle_saving": 0.086
+  },
+  {
+   "response": "limited",
+   "level": "high",
+   "n": 150,
+   "loss80_over_delta": 1.983,
+   "oracle_saving": 0.423
+  },
+  {
+   "response": "limited",
+   "level": "low",
+   "n": 100,
+   "loss80_over_delta": 2.027,
+   "oracle_saving": 0.346
+  },
+  {
+   "response": "limited",
+   "level": "low",
+   "n": 150,
+   "loss80_over_delta": 2.06,
+   "oracle_saving": 0.0
+  },
+  {
+   "response": "surplus",
+   "level": "high",
+   "n": 100,
+   "loss80_over_delta": 0.138,
+   "oracle_saving": 33.533
+  },
+  {
+   "response": "surplus",
+   "level": "high",
+   "n": 150,
+   "loss80_over_delta": 0.137,
+   "oracle_saving": 33.833
+  },
+  {
+   "response": "surplus",
+   "level": "low",
+   "n": 100,
+   "loss80_over_delta": 0.13,
+   "oracle_saving": 34.6
+  },
+  {
+   "response": "surplus",
+   "level": "low",
+   "n": 150,
+   "loss80_over_delta": 0.148,
+   "oracle_saving": 34.878
+  }
+ ],
+ "accepted": true
+}

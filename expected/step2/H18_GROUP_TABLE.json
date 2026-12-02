@@ -1,0 +1,98 @@
+{
+ "source": {
+  "cells": "H18_CELLS_E1.csv 2b187a491990f5245e51c2e89065d86986e4aa7e17a03bedfbbe0456cafe61b4",
+  "provenance": "H18_CELLS_E1_PROVENANCE.json b807097158c56ce32fc8d54e8b64e254bc3588eabe17340650342b664b880135",
+  "counts": "H18_COUNTS_E1.json bb7452a6f46a0bb0174947261e071a639488b8e69fa252487db49034a97051e4",
+  "rule": "v3_a12_h18.py l.149-154 (crc_fixedcount, strata None, missing = failure l.150); bound v3_core.py l.222-239; cells l.210-219"
+ },
+ "eps": 0.2,
+ "a_std_rate": 75.2,
+ "lower_rates": [
+  0.0,
+  17.8,
+  42.9
+ ],
+ "ensemble": 1,
+ "selections": {
+  "fold_a": {
+   "n_cells": 34,
+   "groups": [
+    {
+     "stratum": "single",
+     "recommended_rate": 17.8,
+     "D": 1,
+     "k": 0,
+     "u": 1,
+     "S_observed_failures": 0,
+     "S_of_which_missing": 0
+    },
+    {
+     "stratum": "single",
+     "recommended_rate": 42.9,
+     "D": 12,
+     "k": 3,
+     "u": 9,
+     "S_observed_failures": 1,
+     "S_of_which_missing": 0
+    }
+   ],
+   "U": 10,
+   "count_only_bound": 0.325,
+   "feasible_at_nf0": false,
+   "lambda_rederived": "inf",
+   "lambda_logged": "inf",
+   "reason_lambda_inf": "count-driven: even with zero observed failures the bound sum (u/U)/(k+1) exceeds eps, so no finite lambda can satisfy it (design + recommendation groups, outcome-free given the groups)"
+  },
+  "fold_b": {
+   "n_cells": 40,
+   "groups": [
+    {
+     "stratum": "single",
+     "recommended_rate": 42.9,
+     "D": 14,
+     "k": 2,
+     "u": 12,
+     "S_observed_failures": 0,
+     "S_of_which_missing": 0
+    }
+   ],
+   "U": 12,
+   "count_only_bound": 0.3333333333333333,
+   "feasible_at_nf0": false,
+   "lambda_rederived": "inf",
+   "lambda_logged": "inf",
+   "reason_lambda_inf": "count-driven: even with zero observed failures the bound sum (u/U)/(k+1) exceeds eps, so no finite lambda can satisfy it (design + recommendation groups, outcome-free given the groups)"
+  },
+  "all_CAL": {
+   "n_cells": 74,
+   "groups": [
+    {
+     "stratum": "single",
+     "recommended_rate": 17.8,
+     "D": 1,
+     "k": 0,
+     "u": 1,
+     "S_observed_failures": 0,
+     "S_of_which_missing": 0
+    },
+    {
+     "stratum": "single",
+     "recommended_rate": 42.9,
+     "D": 26,
+     "k": 5,
+     "u": 21,
+     "S_observed_failures": 1,
+     "S_of_which_missing": 0
+    }
+   ],
+   "U": 22,
+   "count_only_bound": 0.20454545454545453,
+   "feasible_at_nf0": false,
+   "lambda_rederived": "inf",
+   "lambda_logged": "inf",
+   "reason_lambda_inf": "count-driven: even with zero observed failures the bound sum (u/U)/(k+1) exceeds eps, so no finite lambda can satisfy it (design + recommendation groups, outcome-free given the groups)"
+  }
+ },
+ "eps_0.10_note": "eps 0.10 was not analysed: design-only infeasible (v3_a12_h18.py l.142-145; candidate_atoms v3_core.py l.148-163)",
+ "code_sha256": "0a0e4494245c52aaf300ba9bda02b2d68065f55df964398a7bb8e00d7062297a"
+}

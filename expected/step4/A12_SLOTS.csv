@@ -1,0 +1,283 @@
+macro_id,printed,value,rounding,source_field
+R4H1-band-e20-N,8.0,8.042893704324344,nearest,"table_a[P6,A,0.20].theta_hat"
+R4H1-band-e20-ex,0/40,0/40,exact,"exceed_counts[P6,A,0.20,R_cert].n_exceed/n_cfg"
+R4H1-cert-e20-N,5.3,5.255115789350551,nearest,"table_a[CertiN,A,0.20].theta_hat"
+R4H1-cert-e20-ex,0/40,0/40,exact,"exceed_counts[CertiN,A,0.20,R_cert].n_exceed/n_cfg"
+R4H1-iid-e20-N,8.6,8.593971651207866,nearest,"table_a[P13,A,0.20].theta_hat"
+R4H1-iid-e20-absdN,3.3,3.3388558618573154,nearest,|families.H1.contrasts[1].theta_hat|
+R4H1-iid-e20-dN,-3.3,-3.3388558618573154,nearest,families.H1.contrasts[1].theta_hat
+R4H1-iid-e20-ex,0/40,0/40,exact,"exceed_counts[P13,A,0.20,R_cert].n_exceed/n_cfg"
+R4H1-iid-e20-hi,-2.9,-2.9208855073952753,UP (BOUND:UPPER),families.H1.contrasts[1].t_hi_aj
+R4H1-iid-e20-levH,98.33,98.33333333333333,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",100(1-families.H1.contrasts[1].alpha_j)
+R4H1-iid-e20-levT,96.67,96.66666666666667,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",100(1-2 families.H1.contrasts[1].alpha_j)
+R4H1-iid-e20-lo,-3.8,-3.7568262163193555,DOWN (BOUND:LOWER),families.H1.contrasts[1].t_lo_aj
+R4H1-iid-e20-own,0/40,0/40,exact,"exceed_counts[P13,A,0.20,R_pool].n_exceed/n_cfg"
+R4H1-iid-e20-pH,<0.001,1.228444419664017e-74,"nearest; below 0.001 print ""<0.001""",Holm-adjusted from families.H1.contrasts[].p_t
+R4H1-iid-e20-tosthi,-2.9,-2.9673715347643834,UP (BOUND:UPPER),families.H1.contrasts[1].tost_hi
+R4H1-iid-e20-tostlo,-3.8,-3.7103401889502474,DOWN (BOUND:LOWER),families.H1.contrasts[1].tost_lo
+R4H1-ipw-e20-N,7.9,7.949873560741509,nearest,"table_a[IPW-CRC,A,0.20].theta_hat"
+R4H1-ipw-e20-absdN,2.7,2.6947577713909565,nearest,|families.H1.contrasts[0].theta_hat|
+R4H1-ipw-e20-dN,-2.7,-2.6947577713909565,nearest,families.H1.contrasts[0].theta_hat
+R4H1-ipw-e20-ex,0/40,0/40,exact,"exceed_counts[IPW-CRC,A,0.20,R_cert].n_exceed/n_cfg"
+R4H1-ipw-e20-hi,-2.3,-2.332614203996541,UP (BOUND:UPPER),families.H1.contrasts[0].t_hi_aj
+R4H1-ipw-e20-levH,97.5,97.5,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",100(1-families.H1.contrasts[0].alpha_j)
+R4H1-ipw-e20-levT,95,95.0,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",100(1-2 families.H1.contrasts[0].alpha_j)
+R4H1-ipw-e20-lo,-3.1,-3.056901338785372,DOWN (BOUND:LOWER),families.H1.contrasts[0].t_lo_aj
+R4H1-ipw-e20-own,0/40,0/40,exact,"exceed_counts[IPW-CRC,A,0.20,R_pool].n_exceed/n_cfg"
+R4H1-ipw-e20-pH,<0.001,2.354874137938331e-58,"nearest; below 0.001 print ""<0.001""",Holm-adjusted from families.H1.contrasts[].p_t
+R4H1-ipw-e20-tosthi,-2.3,-2.378133130023266,UP (BOUND:UPPER),families.H1.contrasts[0].tost_hi
+R4H1-ipw-e20-tostlo,-3.1,-3.011382412758647,DOWN (BOUND:LOWER),families.H1.contrasts[0].tost_lo
+R4H1-ltt-e20-N,7.4,7.386854215481115,nearest,"table_a[V3-LTT-GREG,A,0.20].theta_hat"
+R4H1-ltt-e20-absdN,2.1,2.131738426130563,nearest,|families.H1.contrasts[2].theta_hat|
+R4H1-ltt-e20-dN,-2.1,-2.131738426130563,nearest,families.H1.contrasts[2].theta_hat
+R4H1-ltt-e20-ex,0/40,0/40,exact,"exceed_counts[V3-LTT-GREG,A,0.20,R_cert].n_exceed/n_cfg"
+R4H1-ltt-e20-hi,-1.8,-1.8403023976946096,UP (BOUND:UPPER),families.H1.contrasts[2].t_hi_aj
+R4H1-ltt-e20-levH,95,95.0,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",100(1-families.H1.contrasts[2].alpha_j)
+R4H1-ltt-e20-levT,90,90.0,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",100(1-2 families.H1.contrasts[2].alpha_j)
+R4H1-ltt-e20-lo,-2.5,-2.423174454566517,DOWN (BOUND:LOWER),families.H1.contrasts[2].t_lo_aj
+R4H1-ltt-e20-own,0/40,0/40,exact,"exceed_counts[V3-LTT-GREG,A,0.20,R_pool].n_exceed/n_cfg"
+R4H1-ltt-e20-pH,<0.001,1.7105886542440922e-44,"nearest; below 0.001 print ""<0.001""",Holm-adjusted from families.H1.contrasts[].p_t
+R4H1-ltt-e20-tosthi,-1.8,-1.8871923606056176,UP (BOUND:UPPER),families.H1.contrasts[2].tost_hi
+R4H1-ltt-e20-tostlo,-2.4,-2.376284491655509,DOWN (BOUND:LOWER),families.H1.contrasts[2].tost_lo
+R4H1-p14-e20-N,16.7,16.691297638205235,nearest,"table_a[P14,A,0.20].theta_hat"
+R4H1-p14-e20-ex,22/40,22/40,exact,"exceed_counts[P14,A,0.20,R_cert].n_exceed/n_cfg"
+R4H1-pg-e20-N,6.3,6.3391875899289625,nearest,"table_a[V3-CRC-percell,A,0.20].theta_hat"
+R4H1-pg-e20-ex,0/40,0/40,exact,"exceed_counts[V3-CRC-percell,A,0.20,R_cert].n_exceed/n_cfg"
+R4H1-unc-e20-N,48.6,48.5607810762992,nearest,"table_a[P1,A,0.20].theta_hat"
+R4H1-unc-e20-ex,32/40,32/40,exact,"exceed_counts[P1,A,0.20,R_cert].n_exceed/n_cfg"
+R4H1B-iid-e20-N,0.0,0.0,nearest,"table_a[P13,B,0.20].theta_hat"
+R4H1B-iid-e20-absdN,6.6,6.594888936213694,nearest,|families.H1.contrasts[4].theta_hat|
+R4H1B-iid-e20-dN,6.6,6.594888936213694,nearest,families.H1.contrasts[4].theta_hat
+R4H1B-iid-e20-ex,0/20,0/20,exact,"exceed_counts[P13,B,0.20,R_cert].n_exceed/n_cfg"
+R4H1B-iid-e20-hi,6.9,6.86906551882727,UP (BOUND:UPPER),families.H1.contrasts[4].t_hi_aj
+R4H1B-iid-e20-levH,99,99.0,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",100(1-families.H1.contrasts[4].alpha_j)
+R4H1B-iid-e20-levT,98,98.0,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",100(1-2 families.H1.contrasts[4].alpha_j)
+R4H1B-iid-e20-lo,6.3,6.320712353600118,DOWN (BOUND:LOWER),families.H1.contrasts[4].t_lo_aj
+R4H1B-iid-e20-own,0/20,0/20,exact,"exceed_counts[P13,B,0.20,R_pool].n_exceed/n_cfg"
+R4H1B-iid-e20-pH,<0.001,0.0,"nearest; below 0.001 print ""<0.001""",Holm-adjusted from families.H1.contrasts[].p_t
+R4H1B-iid-e20-tosthi,6.9,6.842434318720888,UP (BOUND:UPPER),families.H1.contrasts[4].tost_hi
+R4H1B-iid-e20-tostlo,6.3,6.347343553706501,DOWN (BOUND:LOWER),families.H1.contrasts[4].tost_lo
+R4H1B-ipw-e20-N,0.0,0.0,nearest,"table_a[IPW-CRC,B,0.20].theta_hat"
+R4H1B-ipw-e20-absdN,6.6,6.594888936213694,nearest,|families.H1.contrasts[3].theta_hat|
+R4H1B-ipw-e20-dN,6.6,6.594888936213694,nearest,families.H1.contrasts[3].theta_hat
+R4H1B-ipw-e20-ex,0/20,0/20,exact,"exceed_counts[IPW-CRC,B,0.20,R_cert].n_exceed/n_cfg"
+R4H1B-ipw-e20-hi,6.9,6.875733392176727,UP (BOUND:UPPER),families.H1.contrasts[3].t_hi_aj
+R4H1B-ipw-e20-levH,99.17,99.16666666666667,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",100(1-families.H1.contrasts[3].alpha_j)
+R4H1B-ipw-e20-levT,98.33,98.33333333333333,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",100(1-2 families.H1.contrasts[3].alpha_j)
+R4H1B-ipw-e20-lo,6.3,6.3140444802506615,DOWN (BOUND:LOWER),families.H1.contrasts[3].t_lo_aj
+R4H1B-ipw-e20-own,0/20,0/20,exact,"exceed_counts[IPW-CRC,B,0.20,R_pool].n_exceed/n_cfg"
+R4H1B-ipw-e20-pH,<0.001,0.0,"nearest; below 0.001 print ""<0.001""",Holm-adjusted from families.H1.contrasts[].p_t
+R4H1B-ipw-e20-tosthi,6.9,6.84965137415632,UP (BOUND:UPPER),families.H1.contrasts[3].tost_hi
+R4H1B-ipw-e20-tostlo,6.3,6.3401264982710686,DOWN (BOUND:LOWER),families.H1.contrasts[3].tost_lo
+R4H1B-ltt-e20-N,0.0,0.0,nearest,"table_a[V3-LTT-GREG,B,0.20].theta_hat"
+R4H1B-ltt-e20-absdN,6.6,6.594888936213694,nearest,|families.H1.contrasts[5].theta_hat|
+R4H1B-ltt-e20-dN,6.6,6.594888936213694,nearest,families.H1.contrasts[5].theta_hat
+R4H1B-ltt-e20-ex,0/20,0/20,exact,"exceed_counts[V3-LTT-GREG,B,0.20,R_cert].n_exceed/n_cfg"
+R4H1B-ltt-e20-hi,6.9,6.860723448543258,UP (BOUND:UPPER),families.H1.contrasts[5].t_hi_aj
+R4H1B-ltt-e20-levH,98.75,98.75,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",100(1-families.H1.contrasts[5].alpha_j)
+R4H1B-ltt-e20-levT,97.5,97.5,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",100(1-2 families.H1.contrasts[5].alpha_j)
+R4H1B-ltt-e20-lo,6.3,6.329054423884131,DOWN (BOUND:LOWER),families.H1.contrasts[5].t_lo_aj
+R4H1B-ltt-e20-own,0/20,0/20,exact,"exceed_counts[V3-LTT-GREG,B,0.20,R_pool].n_exceed/n_cfg"
+R4H1B-ltt-e20-pH,<0.001,0.0,"nearest; below 0.001 print ""<0.001""",Holm-adjusted from families.H1.contrasts[].p_t
+R4H1B-ltt-e20-tosthi,6.9,6.833372165490485,UP (BOUND:UPPER),families.H1.contrasts[5].tost_hi
+R4H1B-ltt-e20-tostlo,6.3,6.356405706936903,DOWN (BOUND:LOWER),families.H1.contrasts[5].tost_lo
+R4H2-hi-e20-dN,0.0,-0.045734616554281994,nearest,"outside_family[TS-T@v11like,P8,0.20,N_saved].theta_hat"
+R4H2-hi-e20-ddef,"0.00 [-0.01, 0.01]","[0.00029541660268183847, -0.004965070685255421, 0.005555903890619098]",nearest,"outside_family[TS-T@v11like,P8,0.20,deferral_share].theta_hat [t_lo_95, t_hi_95]"
+R4H2-hi-e20-dsk,-0.03,-0.02684012254333129,nearest,"outside_family[TS-T@v11like,P8,0.20,pinball50].theta_hat"
+R4H2-hi-e20-hi,0.3,0.27087154358587356,UP (BOUND:UPPER),"outside_family[TS-T@v11like,P8,0.20,N_saved].t_hi_95"
+R4H2-hi-e20-lo,-0.4,-0.3623407766944376,DOWN (BOUND:LOWER),"outside_family[TS-T@v11like,P8,0.20,N_saved].t_lo_95"
+R4H2-nc-e20-dN,0.5,0.47247697680506345,nearest,negative_control[0.20].theta_hat
+R4H2-nc-e20-ddef,"-0.01 [-0.01, 0.00]","[-0.005195326841914404, -0.00980088094657719, -0.000589772737251618]",nearest,"outside_family[TS-T@zero,P8,0.20,deferral_share].theta_hat [t_lo_95, t_hi_95]"
+R4H2-nc-e20-dsk,0.00,0.0029225017877031853,nearest,"outside_family[TS-T@zero,P8,0.20,pinball50].theta_hat"
+R4H2-nc-e20-hi,0.8,0.7409314551214532,UP (BOUND:UPPER),negative_control[0.20].t_hi_95
+R4H2-nc-e20-lo,0.2,0.2040224984886737,DOWN (BOUND:LOWER),negative_control[0.20].t_lo_95
+R4H2-nc-e20-read,leak,leak,exact text,negative_control[0.20].leak
+R4H2-s2-e20-dN,0.2,0.24223209986498312,nearest,"outside_family[TS-T@pureS2,P8,0.20,N_saved].theta_hat"
+R4H2-s2-e20-ddef,"0.00 [-0.01, 0.01]","[-0.001263003524029868, -0.006311064042793137, 0.0037850569947334004]",nearest,"outside_family[TS-T@pureS2,P8,0.20,deferral_share].theta_hat [t_lo_95, t_hi_95]"
+R4H2-s2-e20-dsk,0.00,-0.004328489872683177,nearest,"outside_family[TS-T@pureS2,P8,0.20,pinball50].theta_hat"
+R4H2-s2-e20-hi,0.6,0.5531611020409035,UP (BOUND:UPPER),"outside_family[TS-T@pureS2,P8,0.20,N_saved].t_hi_95"
+R4H2-s2-e20-lo,-0.1,-0.06869690231093722,DOWN (BOUND:LOWER),"outside_family[TS-T@pureS2,P8,0.20,N_saved].t_lo_95"
+R4H2-tp-e20-absdN,0.1,0.12819191908305078,nearest,|families.H2.contrasts[3].theta_hat|
+R4H2-tp-e20-dN,0.1,0.12819191908305078,nearest,families.H2.contrasts[3].theta_hat
+R4H2-tp-e20-ddef,"0.00 [-0.01, 0.01]","[0.00219351259327715, -0.0027527232489418245, 0.007139748435496125]",nearest,"outside_family[TP-T,P8,0.20,deferral_share].theta_hat [t_lo_95, t_hi_95]"
+R4H2-tp-e20-dsk,-0.02,-0.015776969130459177,nearest,"outside_family[TP-T,P8,0.20,pinball50].theta_hat"
+R4H2-tp-e20-hi,0.6,0.5090334400965759,UP (BOUND:UPPER),families.H2.contrasts[3].t_hi_aj
+R4H2-tp-e20-levH,98.75,98.75,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",100(1-families.H2.contrasts[3].alpha_j)
+R4H2-tp-e20-levT,97.5,97.5,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",100(1-2 families.H2.contrasts[3].alpha_j)
+R4H2-tp-e20-lo,-0.3,-0.2526496019304744,DOWN (BOUND:LOWER),families.H2.contrasts[3].t_lo_aj
+R4H2-tp-e20-ncfg,8,8,exact (integer),families.H2.contrasts[3].ncfg
+R4H2-tp-e20-nfail,0,0,exact (integer),families.H2.contrasts[3].nfail
+R4H2-tp-e20-pH,0.780,0.7800020299036121,"nearest; below 0.001 print ""<0.001""",Holm-adjusted from families.H2.contrasts[].p_t
+R4H2-tp-e20-read,no material change,no material change,exact text,families.H2.contrasts[3].case
+R4H2-tp-e20-tosthi,0.5,0.4699013336375869,UP (BOUND:UPPER),families.H2.contrasts[3].tost_hi
+R4H2-tp-e20-tostlo,-0.3,-0.21351749547148535,DOWN (BOUND:LOWER),families.H2.contrasts[3].tost_lo
+R4H2-tps-e20-absdN,0.1,0.1446970867183523,nearest,|families.H2.contrasts[2].theta_hat|
+R4H2-tps-e20-dN,0.1,0.1446970867183523,nearest,families.H2.contrasts[2].theta_hat
+R4H2-tps-e20-ddef,"0.00 [-0.01, 0.01]","[0.001219816861832357, -0.004138320147328213, 0.006577953870992926]",nearest,"outside_family[TPS-T,P8,0.20,deferral_share].theta_hat [t_lo_95, t_hi_95]"
+R4H2-tps-e20-dsk,-0.02,-0.023482879159955047,nearest,"outside_family[TPS-T,P8,0.20,pinball50].theta_hat"
+R4H2-tps-e20-hi,0.6,0.5654194692410045,UP (BOUND:UPPER),families.H2.contrasts[2].t_hi_aj
+R4H2-tps-e20-levH,98.75,98.75,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",100(1-families.H2.contrasts[2].alpha_j)
+R4H2-tps-e20-levT,97.5,97.5,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",100(1-2 families.H2.contrasts[2].alpha_j)
+R4H2-tps-e20-lo,-0.3,-0.2760252958042999,DOWN (BOUND:LOWER),families.H2.contrasts[2].t_lo_aj
+R4H2-tps-e20-ncfg,8,8,exact (integer),families.H2.contrasts[2].ncfg
+R4H2-tps-e20-nfail,0,0,exact (integer),families.H2.contrasts[2].nfail
+R4H2-tps-e20-pH,0.780,0.7800020299036121,"nearest; below 0.001 print ""<0.001""",Holm-adjusted from families.H2.contrasts[].p_t
+R4H2-tps-e20-read,no material change,no material change,exact text,families.H2.contrasts[2].case
+R4H2-tps-e20-tosthi,0.6,0.5221895372242924,UP (BOUND:UPPER),families.H2.contrasts[2].tost_hi
+R4H2-tps-e20-tostlo,-0.3,-0.23279536378758775,DOWN (BOUND:LOWER),families.H2.contrasts[2].tost_lo
+R4H2-ts-e10-absdN,0.2,0.1524924748173886,nearest,|families.H2.contrasts[1].theta_hat|
+R4H2-ts-e10-dN,-0.2,-0.1524924748173886,nearest,families.H2.contrasts[1].theta_hat
+R4H2-ts-e10-ddef,"0.00 [0.00, 0.01]","[0.0026840108391989713, 0.0005181863722933831, 0.0048498353061045595]",nearest,"outside_family[TS-T,P8,0.10,deferral_share].theta_hat [t_lo_95, t_hi_95]"
+R4H2-ts-e10-dsk,-0.01,-0.011979335593995891,nearest,"outside_family[TS-T,P8,0.10,pinball50].theta_hat"
+R4H2-ts-e10-hi,0.1,0.013728714189751245,UP (BOUND:UPPER),families.H2.contrasts[1].t_hi_aj
+R4H2-ts-e10-levH,98.75,98.75,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",100(1-families.H2.contrasts[1].alpha_j)
+R4H2-ts-e10-levT,97.5,97.5,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",100(1-2 families.H2.contrasts[1].alpha_j)
+R4H2-ts-e10-lo,-0.4,-0.3187136638245284,DOWN (BOUND:LOWER),families.H2.contrasts[1].t_lo_aj
+R4H2-ts-e10-ncfg,8,8,exact (integer),families.H2.contrasts[1].ncfg
+R4H2-ts-e10-nfail,0,0,exact (integer),families.H2.contrasts[1].nfail
+R4H2-ts-e10-pH,0.088,0.08769291957372914,"nearest; below 0.001 print ""<0.001""",Holm-adjusted from families.H2.contrasts[].p_t
+R4H2-ts-e10-read,no material change,no material change,exact text,families.H2.contrasts[1].case
+R4H2-ts-e10-tosthi,0.0,-0.0033507923899321612,UP (BOUND:UPPER),families.H2.contrasts[1].tost_hi
+R4H2-ts-e10-tostlo,-0.4,-0.301634157244845,DOWN (BOUND:LOWER),families.H2.contrasts[1].tost_lo
+R4H2-ts-e20-absdN,0.2,0.22612017753593114,nearest,|families.H2.contrasts[0].theta_hat|
+R4H2-ts-e20-dN,0.2,0.22612017753593114,nearest,families.H2.contrasts[0].theta_hat
+R4H2-ts-e20-ddef,"0.00 [-0.01, 0.01]","[-0.0013833142455379314, -0.006432907287056794, 0.0036662787959809316]",nearest,"outside_family[TS-T,P8,0.20,deferral_share].theta_hat [t_lo_95, t_hi_95]"
+R4H2-ts-e20-dsk,-0.01,-0.011979335593995891,nearest,"outside_family[TS-T,P8,0.20,pinball50].theta_hat"
+R4H2-ts-e20-hi,0.7,0.6181168036058222,UP (BOUND:UPPER),families.H2.contrasts[0].t_hi_aj
+R4H2-ts-e20-levH,98.75,98.75,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",100(1-families.H2.contrasts[0].alpha_j)
+R4H2-ts-e20-levT,97.5,97.5,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",100(1-2 families.H2.contrasts[0].alpha_j)
+R4H2-ts-e20-lo,-0.2,-0.1658764485339599,DOWN (BOUND:LOWER),families.H2.contrasts[0].t_lo_aj
+R4H2-ts-e20-ncfg,8,8,exact (integer),families.H2.contrasts[0].ncfg
+R4H2-ts-e20-nfail,0,0,exact (integer),families.H2.contrasts[0].nfail
+R4H2-ts-e20-pH,0.448,0.44830325622718026,"nearest; below 0.001 print ""<0.001""",Holm-adjusted from families.H2.contrasts[].p_t
+R4H2-ts-e20-read,no material change,no material change,exact text,families.H2.contrasts[0].case
+R4H2-ts-e20-tosthi,0.6,0.5778384913511384,UP (BOUND:UPPER),families.H2.contrasts[0].tost_hi
+R4H2-ts-e20-tostlo,-0.2,-0.1255981362792761,DOWN (BOUND:LOWER),families.H2.contrasts[0].tost_lo
+R4H5-e10-absdN,3.2,3.240479865972381,nearest,|families.H5.contrasts[1].theta_hat|
+R4H5-e10-dN,3.2,3.240479865972381,nearest,families.H5.contrasts[1].theta_hat
+R4H5-e10-hi,3.6,3.574142238939652,UP (BOUND:UPPER),families.H5.contrasts[1].t_hi_aj
+R4H5-e10-levH,97.5,97.5,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",100(1-families.H5.contrasts[1].alpha_j)
+R4H5-e10-levT,95,95.0,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",100(1-2 families.H5.contrasts[1].alpha_j)
+R4H5-e10-lo,2.9,2.90681749300511,DOWN (BOUND:LOWER),families.H5.contrasts[1].t_lo_aj
+R4H5-e10-ncfg,4,4,exact (integer),families.H5.contrasts[1].ncfg
+R4H5-e10-nfail,0,0,exact (integer),families.H5.contrasts[1].nfail
+R4H5-e10-pH,<0.001,2.787953514368074e-94,"nearest; below 0.001 print ""<0.001""",Holm-adjusted from families.H5.contrasts[].p_t
+R4H5-e10-tosthi,3.6,3.532203200833096,UP (BOUND:UPPER),families.H5.contrasts[1].tost_hi
+R4H5-e10-tostlo,2.9,2.948756531111666,DOWN (BOUND:LOWER),families.H5.contrasts[1].tost_lo
+R4H5-e20-absdN,4.0,4.031074748186887,nearest,|families.H5.contrasts[0].theta_hat|
+R4H5-e20-allN,4.4,4.436545284614473,nearest,"outside_family[D6-D2,H5,0.20,N_saved].theta_hat"
+R4H5-e20-dN,4.0,4.031074748186887,nearest,families.H5.contrasts[0].theta_hat
+R4H5-e20-hi,4.8,4.75944906915159,UP (BOUND:UPPER),families.H5.contrasts[0].t_hi_aj
+R4H5-e20-levH,95,95.0,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",100(1-families.H5.contrasts[0].alpha_j)
+R4H5-e20-levT,90,90.0,"nearest (exact levels print without trailing zeros: 95, 97.5, 98.75)",100(1-2 families.H5.contrasts[0].alpha_j)
+R4H5-e20-lo,3.3,3.3027004272221836,DOWN (BOUND:LOWER),families.H5.contrasts[0].t_lo_aj
+R4H5-e20-ncfg,4,4,exact (integer),families.H5.contrasts[0].ncfg
+R4H5-e20-nfail,0,0,exact (integer),families.H5.contrasts[0].nfail
+R4H5-e20-pH,<0.001,1.0471558870583014e-26,"nearest; below 0.001 print ""<0.001""",Holm-adjusted from families.H5.contrasts[].p_t
+R4H5-e20-tosthi,4.7,4.6422588745189755,UP (BOUND:UPPER),families.H5.contrasts[0].tost_hi
+R4H5-e20-tostlo,3.4,3.4198906218547984,DOWN (BOUND:LOWER),families.H5.contrasts[0].tost_lo
+R4RC-cellC,n/a,,exact,"UNFILLABLE: reconciliation ledger (gen_recon4_ledger), not infer"
+R4RC-cellP,n/a,,exact,"UNFILLABLE: reconciliation ledger (gen_recon4_ledger), not infer"
+R4RC-cellX,n/a,,exact,"UNFILLABLE: reconciliation ledger (gen_recon4_ledger), not infer"
+R4RC-colC,n/a,,exact,"UNFILLABLE: reconciliation ledger (gen_recon4_ledger), not infer"
+R4RC-colP,n/a,,exact,"UNFILLABLE: reconciliation ledger (gen_recon4_ledger), not infer"
+R4RC-colX,n/a,,exact,"UNFILLABLE: reconciliation ledger (gen_recon4_ledger), not infer"
+R4RC-lamC,n/a,,exact text,"UNFILLABLE: reconciliation ledger (gen_recon4_ledger), not infer"
+R4RC-lamP,n/a,,exact text,"UNFILLABLE: reconciliation ledger (gen_recon4_ledger), not infer"
+R4RC-lamX,n/a,,exact text,"UNFILLABLE: reconciliation ledger (gen_recon4_ledger), not infer"
+R4RC-ordmax,n/a,,nearest (ordmax UP),"UNFILLABLE: reconciliation ledger (gen_recon4_ledger), not infer"
+R4RC-ordmean,n/a,,nearest (ordmax UP),"UNFILLABLE: reconciliation ledger (gen_recon4_ledger), not infer"
+R4RC-q50C,n/a,,UP (a maximum),"UNFILLABLE: reconciliation ledger (gen_recon4_ledger), not infer"
+R4RC-q50X,n/a,,UP (a maximum),"UNFILLABLE: reconciliation ledger (gen_recon4_ledger), not infer"
+R4RC-recX,n/a,,nearest (ordmax UP),"UNFILLABLE: reconciliation ledger (gen_recon4_ledger), not infer"
+R4RC-round,n/a,,UP (a maximum),"UNFILLABLE: reconciliation ledger (gen_recon4_ledger), not infer"
+R4RD-16-e10-verd,n/a,,exact text,"UNFILLABLE: real-data / henrys 2018 step-5 output, not infer"
+R4RD-16-e20-verd,n/a,,exact text,"UNFILLABLE: real-data / henrys 2018 step-5 output, not infer"
+R4RD-16-phat,n/a,,nearest,"UNFILLABLE: real-data / henrys 2018 step-5 output, not infer"
+R4RD-16-read,n/a,,exact text,"UNFILLABLE: real-data / henrys 2018 step-5 output, not infer"
+R4RD-18-Nn,n/a,,nearest,"UNFILLABLE: real-data / henrys 2018 step-5 output, not infer"
+R4RD-18-Nu,n/a,,nearest,"UNFILLABLE: real-data / henrys 2018 step-5 output, not infer"
+R4RD-18-ax5,n/a,,exact,"UNFILLABLE: real-data / henrys 2018 step-5 output, not infer"
+R4RD-18-e20-est,n/a,,nearest,"UNFILLABLE: real-data / henrys 2018 step-5 output, not infer"
+R4RD-18-e20-flb,n/a,,DOWN (BOUND:LOWER),"UNFILLABLE: real-data / henrys 2018 step-5 output, not infer"
+R4RD-18-e20-lb,n/a,,DOWN (BOUND:LOWER),"UNFILLABLE: real-data / henrys 2018 step-5 output, not infer"
+R4RD-18-e20-ub,n/a,,UP (BOUND:UPPER),"UNFILLABLE: real-data / henrys 2018 step-5 output, not infer"
+R4RD-18-e20-verd,n/a,,exact text,"UNFILLABLE: real-data / henrys 2018 step-5 output, not infer"
+R4RD-18-m2lb,n/a,,DOWN (BOUND:LOWER),"UNFILLABLE: real-data / henrys 2018 step-5 output, not infer"
+R4RD-18-m2ub,n/a,,UP (BOUND:UPPER),"UNFILLABLE: real-data / henrys 2018 step-5 output, not infer"
+R4RD-18-miss,n/a,,exact (integer),"UNFILLABLE: real-data / henrys 2018 step-5 output, not infer"
+R4RD-18-npa,n/a,,exact (integer),"UNFILLABLE: real-data / henrys 2018 step-5 output, not infer"
+R4RD-18-npb,n/a,,exact (integer),"UNFILLABLE: real-data / henrys 2018 step-5 output, not infer"
+R4RD-18-npres,n/a,,exact (integer),"UNFILLABLE: real-data / henrys 2018 step-5 output, not infer"
+R4RD-18-read,n/a,,exact text,"UNFILLABLE: real-data / henrys 2018 step-5 output, not infer"
+R4RD-18-ux10,n/a,,exact,"UNFILLABLE: real-data / henrys 2018 step-5 output, not infer"
+R4RD-18-ux25,n/a,,exact,"UNFILLABLE: real-data / henrys 2018 step-5 output, not infer"
+R4RD-18-ux50,n/a,,exact,"UNFILLABLE: real-data / henrys 2018 step-5 output, not infer"
+R4RD-s-core,n/a,,exact (integer),"UNFILLABLE: real-data / henrys 2018 step-5 output, not infer"
+R4RD-s-e20-verd,n/a,,exact text,"UNFILLABLE: real-data / henrys 2018 step-5 output, not infer"
+R4RD-s-miss,n/a,,exact (integer),"UNFILLABLE: real-data / henrys 2018 step-5 output, not infer"
+R4RD-s-read,n/a,,exact text,"UNFILLABLE: real-data / henrys 2018 step-5 output, not infer"
+R4CX-p9-A-e20-N,12.1,12.050103567943404,nearest,"table_a[P9,A,0.20].theta_hat"
+R4CX-p9-A-e20-lo,10.7,10.725765545312235,DOWN (BOUND:LOWER),"table_a[P9,A,0.20].t_lo_95"
+R4CX-p9-A-e20-hi,13.4,13.374441590574573,UP (BOUND:UPPER),"table_a[P9,A,0.20].t_hi_95"
+R4CX-p9-A-e20-ex,16/40,16/40,exact,"exceed_counts[P9,A,0.20,R_cert].n_exceed/n_cfg"
+R4CX-p9-A-e10-N,12.1,12.050103567943404,nearest,"table_a[P9,A,0.10].theta_hat"
+R4CX-p9-A-e10-lo,10.7,10.725765545312235,DOWN (BOUND:LOWER),"table_a[P9,A,0.10].t_lo_95"
+R4CX-p9-A-e10-hi,13.4,13.374441590574573,UP (BOUND:UPPER),"table_a[P9,A,0.10].t_hi_95"
+R4CX-p9-A-e10-ex,18/40,18/40,exact,"exceed_counts[P9,A,0.10,R_cert].n_exceed/n_cfg"
+R4CX-p9-B-e20-N,8.0,7.98,nearest,"table_a[P9,B,0.20].theta_hat"
+R4CX-p9-B-e20-lo,6.9,6.90517800421853,DOWN (BOUND:LOWER),"table_a[P9,B,0.20].t_lo_95"
+R4CX-p9-B-e20-hi,9.1,9.05482199578147,UP (BOUND:UPPER),"table_a[P9,B,0.20].t_hi_95"
+R4CX-p9-B-e20-ex,0/20,0/20,exact,"exceed_counts[P9,B,0.20,R_cert].n_exceed/n_cfg"
+R4CX-p9-B-e10-N,8.0,7.98,nearest,"table_a[P9,B,0.10].theta_hat"
+R4CX-p9-B-e10-lo,6.9,6.90517800421853,DOWN (BOUND:LOWER),"table_a[P9,B,0.10].t_lo_95"
+R4CX-p9-B-e10-hi,9.1,9.05482199578147,UP (BOUND:UPPER),"table_a[P9,B,0.10].t_hi_95"
+R4CX-p9-B-e10-ex,3/20,3/20,exact,"exceed_counts[P9,B,0.10,R_cert].n_exceed/n_cfg"
+R4CX-p9f-A-e20-N,29.5,29.51865143825328,nearest,"table_a[P9-full,A,0.20].theta_hat"
+R4CX-p9f-A-e20-lo,28.5,28.526809862362622,DOWN (BOUND:LOWER),"table_a[P9-full,A,0.20].t_lo_95"
+R4CX-p9f-A-e20-hi,30.6,30.510493014143936,UP (BOUND:UPPER),"table_a[P9-full,A,0.20].t_hi_95"
+R4CX-p9f-A-e20-ex,38/40,38/40,exact,"exceed_counts[P9-full,A,0.20,R_cert].n_exceed/n_cfg"
+R4CX-p9f-A-e10-N,29.5,29.51865143825328,nearest,"table_a[P9-full,A,0.10].theta_hat"
+R4CX-p9f-A-e10-lo,28.5,28.526809862362622,DOWN (BOUND:LOWER),"table_a[P9-full,A,0.10].t_lo_95"
+R4CX-p9f-A-e10-hi,30.6,30.510493014143936,UP (BOUND:UPPER),"table_a[P9-full,A,0.10].t_hi_95"
+R4CX-p9f-A-e10-ex,38/40,38/40,exact,"exceed_counts[P9-full,A,0.10,R_cert].n_exceed/n_cfg"
+R4CX-p9f-B-e20-N,33.8,33.82323978804386,nearest,"table_a[P9-full,B,0.20].theta_hat"
+R4CX-p9f-B-e20-lo,32.5,32.595526652858986,DOWN (BOUND:LOWER),"table_a[P9-full,B,0.20].t_lo_95"
+R4CX-p9f-B-e20-hi,35.1,35.05095292322873,UP (BOUND:UPPER),"table_a[P9-full,B,0.20].t_hi_95"
+R4CX-p9f-B-e20-ex,20/20,20/20,exact,"exceed_counts[P9-full,B,0.20,R_cert].n_exceed/n_cfg"
+R4CX-p9f-B-e10-N,33.8,33.82323978804386,nearest,"table_a[P9-full,B,0.10].theta_hat"
+R4CX-p9f-B-e10-lo,32.5,32.595526652858986,DOWN (BOUND:LOWER),"table_a[P9-full,B,0.10].t_lo_95"
+R4CX-p9f-B-e10-hi,35.1,35.05095292322873,UP (BOUND:UPPER),"table_a[P9-full,B,0.10].t_hi_95"
+R4CX-p9f-B-e10-ex,20/20,20/20,exact,"exceed_counts[P9-full,B,0.10,R_cert].n_exceed/n_cfg"
+R4CX-p10-A-e20-N,17.5,17.473798739484984,nearest,"table_a[P10,A,0.20].theta_hat"
+R4CX-p10-A-e20-lo,16.4,16.422949186260006,DOWN (BOUND:LOWER),"table_a[P10,A,0.20].t_lo_95"
+R4CX-p10-A-e20-hi,18.6,18.524648292709962,UP (BOUND:UPPER),"table_a[P10,A,0.20].t_hi_95"
+R4CX-p10-A-e20-ex,40/40,40/40,exact,"exceed_counts[P10,A,0.20,R_cert].n_exceed/n_cfg"
+R4CX-p10-A-e10-N,17.5,17.473798739484984,nearest,"table_a[P10,A,0.10].theta_hat"
+R4CX-p10-A-e10-lo,16.4,16.422949186260006,DOWN (BOUND:LOWER),"table_a[P10,A,0.10].t_lo_95"
+R4CX-p10-A-e10-hi,18.6,18.524648292709962,UP (BOUND:UPPER),"table_a[P10,A,0.10].t_hi_95"
+R4CX-p10-A-e10-ex,40/40,40/40,exact,"exceed_counts[P10,A,0.10,R_cert].n_exceed/n_cfg"
+R4CX-p10-B-e20-N,19.4,19.37183809320451,nearest,"table_a[P10,B,0.20].theta_hat"
+R4CX-p10-B-e20-lo,18.2,18.2114058357937,DOWN (BOUND:LOWER),"table_a[P10,B,0.20].t_lo_95"
+R4CX-p10-B-e20-hi,20.6,20.53227035061532,UP (BOUND:UPPER),"table_a[P10,B,0.20].t_hi_95"
+R4CX-p10-B-e20-ex,20/20,20/20,exact,"exceed_counts[P10,B,0.20,R_cert].n_exceed/n_cfg"
+R4CX-p10-B-e10-N,19.4,19.37183809320451,nearest,"table_a[P10,B,0.10].theta_hat"
+R4CX-p10-B-e10-lo,18.2,18.2114058357937,DOWN (BOUND:LOWER),"table_a[P10,B,0.10].t_lo_95"
+R4CX-p10-B-e10-hi,20.6,20.53227035061532,UP (BOUND:UPPER),"table_a[P10,B,0.10].t_hi_95"
+R4CX-p10-B-e10-ex,20/20,20/20,exact,"exceed_counts[P10,B,0.10,R_cert].n_exceed/n_cfg"
+R4CX-p11-A-e20-N,115.6,115.60489442694598,nearest,"table_a[P11,A,0.20].theta_hat"
+R4CX-p11-A-e20-lo,111.8,111.86320292711855,DOWN (BOUND:LOWER),"table_a[P11,A,0.20].t_lo_95"
+R4CX-p11-A-e20-hi,119.4,119.3465859267734,UP (BOUND:UPPER),"table_a[P11,A,0.20].t_hi_95"
+R4CX-p11-A-e20-ex,40/40,40/40,exact,"exceed_counts[P11,A,0.20,R_cert].n_exceed/n_cfg"
+R4CX-p11-A-e10-N,115.6,115.60489442694598,nearest,"table_a[P11,A,0.10].theta_hat"
+R4CX-p11-A-e10-lo,111.8,111.86320292711855,DOWN (BOUND:LOWER),"table_a[P11,A,0.10].t_lo_95"
+R4CX-p11-A-e10-hi,119.4,119.3465859267734,UP (BOUND:UPPER),"table_a[P11,A,0.10].t_hi_95"
+R4CX-p11-A-e10-ex,40/40,40/40,exact,"exceed_counts[P11,A,0.10,R_cert].n_exceed/n_cfg"
+R4CX-p11-B-e20-N,109.1,109.07735521849209,nearest,"table_a[P11,B,0.20].theta_hat"
+R4CX-p11-B-e20-lo,106.6,106.66481268326054,DOWN (BOUND:LOWER),"table_a[P11,B,0.20].t_lo_95"
+R4CX-p11-B-e20-hi,111.5,111.48989775372364,UP (BOUND:UPPER),"table_a[P11,B,0.20].t_hi_95"
+R4CX-p11-B-e20-ex,20/20,20/20,exact,"exceed_counts[P11,B,0.20,R_cert].n_exceed/n_cfg"
+R4CX-p11-B-e10-N,109.1,109.07735521849209,nearest,"table_a[P11,B,0.10].theta_hat"
+R4CX-p11-B-e10-lo,106.6,106.66481268326054,DOWN (BOUND:LOWER),"table_a[P11,B,0.10].t_lo_95"
+R4CX-p11-B-e10-hi,111.5,111.48989775372364,UP (BOUND:UPPER),"table_a[P11,B,0.10].t_hi_95"
+R4CX-p11-B-e10-ex,20/20,20/20,exact,"exceed_counts[P11,B,0.10,R_cert].n_exceed/n_cfg"

@@ -1,0 +1,1892 @@
+{
+ "paper": {
+  "npact_e20_N": [
+   5.255,
+   "R4H1-cert-e20-N (controlled study, eps=0.20, all calibration cells)"
+  ],
+  "npact_pg_e20_N": [
+   6.339,
+   "R4H1-pg-e20-N (per-group rule)"
+  ],
+  "ipw_e20_N": [
+   7.95,
+   "R4H1-ipw-e20-N (no R_cert guarantee)"
+  ],
+  "iid_e20_N": [
+   8.594,
+   "R4H1-iid-e20-N (no R_cert guarantee)"
+  ],
+  "ltt_e20_N": [
+   7.387,
+   "R4H1-ltt-e20-N (no R_cert guarantee)"
+  ],
+  "unc_e20_N": [
+   48.56,
+   "R4H1-unc-e20-N (uncertified; exceeded eps in 32/40 configurations)"
+  ],
+  "D1_useful_all": [
+   13.58,
+   "Y3b-D1-e20-b1-sva (smallest useful D1 bin, 31-39 cal cells, mean over ALL worlds)"
+  ],
+  "D2_useful_all": [
+   14.73,
+   "Y3b-D2-e20-b1-sva (smallest useful D2 bin, mean over ALL worlds)"
+  ],
+  "D1_useful_nonempty": [
+   22.82,
+   "Y3b-D1-e20-b1-svn (same bin, NON-EMPTY worlds only; P(non-empty)=0.595)"
+  ],
+  "D2_useful_nonempty": [
+   22.37,
+   "Y3b-D2-e20-b1-svn (same bin, NON-EMPTY worlds only; P(non-empty)=0.658)"
+  ],
+  "D6_gain_uplus": [
+   4.031,
+   "R4H5-e20-dN (D6 minus complete randomization, u+ cells)"
+  ],
+  "D6_gain_all": [
+   4.437,
+   "R4H5-e20-allN (counting the D6 lower-rate cells)"
+  ],
+  "syn_surplus": [
+   22.55,
+   "SYN-sur-e20-N (synthetic surplus fields, eps=0.20)"
+  ],
+  "syn_surplus_ref": [
+   34.69,
+   "SYN-sur-orc (known-truth reference, not attainable in practice)"
+  ],
+  "syn_het": [
+   15.85,
+   "SYN-het-e20-N"
+  ],
+  "syn_het_ref": [
+   26.54,
+   "SYN-het-orc"
+  ],
+  "real_trial": [
+   0.0,
+   "henrys 2018: nothing certified (R4RD-18-e20-verd)"
+  ]
+ },
+ "realized_R": {
+  "npact_geoA_e20": [
+   0.035,
+   "X3P-e20-gA-crc-E6a-pt"
+  ],
+  "ipw_geoA_e20": [
+   0.062,
+   "X3P-e20-gA-ipw-E6a-pt"
+  ],
+  "iid_geoA_e20": [
+   0.066,
+   "X3P-e20-gA-p13-E6a-pt"
+  ],
+  "ltt_geoA_e20": [
+   0.058,
+   "X3P-e20-gA-ltt-E6a-pt"
+  ],
+  "harm_geoA_e20": [
+   0.351,
+   "X3P-e20-gA-p14-E6a-pt"
+  ],
+  "npact_D1_useful": [
+   0.082,
+   "Y3b-D1-e20-b1-rpt"
+  ],
+  "npact_D2_useful": [
+   0.094,
+   "Y3b-D2-e20-b1-rpt"
+  ],
+  "npact_syn_mean_Rcert": [
+   0.155,
+   "SYN-all-e20-Rmean"
+  ]
+ },
+ "params": {
+  "pN_US": [
+   1.57,
+   1.34,
+   1.68,
+   "USD/kg N",
+   "DTN retail survey 9-13 Nov 2026: urea $657/st = $0.71/lb N; low = anhydrous $997/st, high = UAN28 $427/st; https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/11/18/5-8-major-fertilizer-prices-edge"
+  ],
+  "pN_AU": [
+   1.74,
+   1.74,
+   3.15,
+   "AUD/kg N",
+   "Grain Central (Aug 2026, urea ~A$800/t ex port depot; Mar-Apr 2026 peak A$1,400-1,450/t): https://www.graincentral.com/?p=251671 ; 2025 A$855-875/t (Argus, snippet) https://www.argusmedia.com/news-and-insights/latest-market-news/2701214-urea-prices-surge-in-australia-prompt-supply-limited"
+  ],
+  "pW_US": [
+   227.8,
+   170.1,
+   227.8,
+   "USD/t",
+   "USDA WASDE 10 Nov 2026, 2026/27 all-wheat season-average farm price $6.20/bu: https://esmis.nal.usda.gov/sites/default/release-files/796142/wasde1126.txt ; low = Montana winter wheat 2025 $4.63/bu (NASS state overview, snippet) https://www.nass.usda.gov/Quick_Stats/Ag_Overview/stateOverview.php?state=Montana"
+  ],
+  "pW_AU": [
+   433.5,
+   377.0,
+   433.5,
+   "AUD/t",
+   "ABARES weekly Australian agricultural prices, APW port price 18 Nov 2026 (snippet; port price overstates farm gate): https://www.agriculture.gov.au/abares/data/weekly-commodity-price-update/australian-agricultural-prices"
+  ],
+  "Y_MT": [
+   3.16,
+   2.89,
+   3.36,
+   "t/ha",
+   "USDA NASS Small Grains 2026 Summary, Montana winter wheat 47.0 (2025), 43.0 (2026), 50.0 (2024) bu/ac: https://esmis.nal.usda.gov/sites/default/release-files/796086/smgr0926.txt"
+  ],
+  "Y_AU": [
+   2.9,
+   2.7,
+   2.9,
+   "t/ha",
+   "ABARES via Grain Central: 2025-26 35.99 Mt / 12.41 Mha; 2026-27 forecast 29.88 Mt / 11.05 Mha: https://www.graincentral.com/news/abares-forecasts-hefty-drops-for-wheat-barley-canola/ ; https://www.graincentral.com/?p=252271"
+  ],
+  "FX_AUDUSD": [
+   0.6661,
+   null,
+   null,
+   "USD per AUD",
+   "RBA, 27 Nov 2026: https://www.rba.gov.au/statistics/frequency/exchange-rates.html"
+  ],
+  "area_AU_wheat": [
+   12410000.0,
+   11050000.0,
+   12410000.0,
+   "ha",
+   "ABARES (as Y_AU)"
+  ],
+  "area_US_winter_harv": [
+   8450000.0,
+   null,
+   null,
+   "ha",
+   "NASS Small Grains 2026: winter wheat harvested 20.89 M ac (as Y_MT)"
+  ],
+  "area_US_all_harv": [
+   12910000.0,
+   null,
+   null,
+   "ha",
+   "NASS Small Grains 2026: all wheat harvested 31.9 M ac"
+  ],
+  "Nrate_US_ww": [
+   75.0,
+   null,
+   null,
+   "kg N/ha",
+   "NASS Chemical Use Highlights, Wheat 2024: 67 lb N/ac on ~82% of winter wheat acres (snippet; verify in Quick Stats): https://data.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Chemical_Use/2024_Sorghum_Wheat/ChemHighlights-Wheat-2024.pdf"
+  ],
+  "Nrate_AU": [
+   45.0,
+   45.0,
+   60.0,
+   "kg N/ha",
+   "GRDC Groundcover (snippet; dryland cereals ~45, WA 48->60 kg N/ha): https://groundcover.grdc.com.au/agronomy/soil-and-nutrition/agronomy-still-top-priority-for-nitrogen-fertiliser-decisions"
+  ],
+  "OFE_fixed_USD": [
+   750.0,
+   500.0,
+   1000.0,
+   "USD/trial",
+   "DIFM participation honorarium $500 (2020) and 'compensation for any profit loss' https://www.agrinews-pubs.com/2020/03/17/helping-farmers-conduct-their-own-on-farm-trials/asoec60/ ; '$1,000 just for participating' (snippet) https://extension.illinois.edu/podcasts/talking-crop/how-conduct-your-own-farm-precision-research-difm ; DIFM brochure http://publish.illinois.edu/data-intensive-farm-managment/files/2022/01/DIFM-2021-Recruitment-Brochure.pdf . Used as a LOWER-BOUND proxy for farmer time + data handling."
+  ],
+  "OFE_strip_MO": [
+   30.0,
+   25.0,
+   35.0,
+   "USD/ha",
+   "Univ. Missouri Extension 'Cost of N strips' (search snippet only, PDF 403): ~2 bu/ac lost near optimum, $300-420 per 30-ac corn trial: https://extension.missouri.edu/media/wysiwyg/Extensiondata/Pro/StripTrialProgram/Docs/cost-of-n-strips.pdf"
+  ],
+  "EF1_dry": [
+   0.005,
+   0.0,
+   0.011,
+   "kg N2O-N/kg N",
+   "IPCC 2019 Refinement V4 Ch11 Table 11.1: https://www.ipcc-nggip.iges.or.jp/public/2019rf/pdf/4_Volume4/19R_V4_Ch11_Soils_N2O_CO2.pdf"
+  ],
+  "EF1_wet_syn": [
+   0.016,
+   0.013,
+   0.019,
+   "kg N2O-N/kg N",
+   "IPCC 2019 Table 11.1 (synthetic N, wet climate)"
+  ],
+  "EF1_agg": [
+   0.01,
+   0.002,
+   0.018,
+   "kg N2O-N/kg N",
+   "IPCC 2019 Table 11.1 (aggregated)"
+  ],
+  "EF4_dry": [
+   0.005,
+   0.0,
+   0.011,
+   "kg N2O-N/kg NH3-N+NOx-N",
+   "IPCC 2019 Table 11.3"
+  ],
+  "EF4_wet": [
+   0.014,
+   0.011,
+   0.017,
+   "",
+   "IPCC 2019 Table 11.3"
+  ],
+  "EF4_agg": [
+   0.01,
+   0.002,
+   0.018,
+   "",
+   "IPCC 2019 Table 11.3"
+  ],
+  "EF5": [
+   0.011,
+   0.0,
+   0.02,
+   "kg N2O-N/kg N leached",
+   "IPCC 2019 Table 11.3"
+  ],
+  "FracGASF_urea": [
+   0.15,
+   0.03,
+   0.43,
+   "",
+   "IPCC 2019 Table 11.3 (urea)"
+  ],
+  "FracGASF_agg": [
+   0.11,
+   0.02,
+   0.33,
+   "",
+   "IPCC 2019 Table 11.3 (aggregated synthetic)"
+  ],
+  "FracLEACH_wet": [
+   0.24,
+   0.01,
+   0.73,
+   "",
+   "IPCC 2019 Table 11.3 (wet; zero in dry climates without irrigation)"
+  ],
+  "urea_CO2_perN": [
+   1.5942028985507246,
+   null,
+   null,
+   "kg CO2/kg N",
+   "IPCC 2006 GL V4 Ch11 Eq 11.13, 0.20 t C/t urea (no 2019 refinement): https://www.ipcc-nggip.iges.or.jp/public/2006gl/pdf/4_Volume4/V4_11_Ch11_N2O&CO2.pdf"
+  ],
+  "GWP_N2O": [
+   265.0,
+   265.0,
+   273.0,
+   "",
+   "AR5 265 (used by Verra since 2021, NGER/NGA 2026): https://verra.org/programs/verified-carbon-standard/vcs-program-details/vcs-frequently-asked-questions/ ; https://www.dcceew.gov.au/sites/default/files/documents/national-greenhouse-accounts-factors-2026.pdf ; AR6 273 sensitivity"
+  ],
+  "AU_NGA_nonirr": [
+   1.95,
+   null,
+   null,
+   "kg CO2e/kg N (direct+indirect N2O)",
+   "NGA Factors 2026 Table 28, non-irrigated crops 7.37 kg N2O/t N (as GWP_N2O source)"
+  ],
+  "upstream_NA": [
+   2.19,
+   1.63,
+   2.8,
+   "kg CO2e/kg N, excl. CO2 captured in urea",
+   "Fertilizers Europe / Hoxha & Christensen 2019, Table 11 (urea, North America 2.19; Oceania 1.63): https://www.fertilizerseurope.com/wp-content/uploads/2020/01/The-carbon-footprint-of-fertilizer-production_Regional-reference-values.pdf"
+  ],
+  "upstream_OC": [
+   1.63,
+   null,
+   null,
+   "kg CO2e/kg N, excl. captured CO2",
+   "same, Oceania"
+  ],
+  "ACCU_AUD": [
+   36.6,
+   36.6,
+   82.68,
+   "AUD/tCO2e",
+   "CER Quarterly Carbon Market Report Dec Q 2025 (generic spot) https://cer.gov.au/markets/reports-and-data/quarterly-carbon-market-reports/quarterly-carbon-market-report-december-quarter-2025/australian-environmental-markets ; high = 2025-26 cost-containment price (snippet)"
+  ],
+  "VCM_ag_USD": [
+   20.0,
+   6.0,
+   35.0,
+   "USD/tCO2e",
+   "Ecosystem Marketplace SOVCM 2025: 2024 average just over $6/t; agriculture credits $10-35/t (FAIRR Nov 2024, snippet, unverified) https://www.fairr.org/news-events/insights/addressing-emissions-in-agriculture-can-carbon-credits-play-a-role"
+  ],
+  "SCC_USD": [
+   190.0,
+   120.0,
+   340.0,
+   "USD/tCO2 (2020$)",
+   "US EPA 2023 SC-GHG report Table ES.1 (withdrawn by EO 14154, Jan 2025; historical benchmark): https://www.epa.gov/system/files/documents/2023-12/epa_scghg_2023_report_final.pdf"
+  ]
+ },
+ "T1": [
+  {
+   "level": "N-PACT, controlled study (eps=0.20)",
+   "kgN_ha": 5.255,
+   "USD_ha": 8.250350000000001,
+   "USD_ha_lo": 7.0417000000000005,
+   "USD_ha_hi": 8.8284,
+   "AUD_ha": 9.143699999999999,
+   "AUD_ha_hi": 16.55325,
+   "USD_field": 576.699465,
+   "USD_1000ha": 8250.35,
+   "AUD_1000ha": 9143.699999999999,
+   "pct_of_std_MT": 5.4008221993833505
+  },
+  {
+   "level": "N-PACT per-group rule",
+   "kgN_ha": 6.339,
+   "USD_ha": 9.952230000000002,
+   "USD_ha_lo": 8.49426,
+   "USD_ha_hi": 10.64952,
+   "AUD_ha": 11.029860000000001,
+   "AUD_ha_hi": 19.967850000000002,
+   "USD_field": 695.660877,
+   "USD_1000ha": 9952.230000000001,
+   "AUD_1000ha": 11029.86,
+   "pct_of_std_MT": 6.514902363823229
+  },
+  {
+   "level": "Smallest useful D1 trial, all worlds",
+   "kgN_ha": 13.58,
+   "USD_ha": 21.320600000000002,
+   "USD_ha_lo": 18.197200000000002,
+   "USD_ha_hi": 22.8144,
+   "AUD_ha": 23.6292,
+   "AUD_ha_hi": 42.777,
+   "USD_field": 1490.30994,
+   "USD_1000ha": 21320.600000000002,
+   "AUD_1000ha": 23629.2,
+   "pct_of_std_MT": 13.956834532374101
+  },
+  {
+   "level": "Smallest useful D2 trial, all worlds",
+   "kgN_ha": 14.73,
+   "USD_ha": 23.1261,
+   "USD_ha_lo": 19.738200000000003,
+   "USD_ha_hi": 24.7464,
+   "AUD_ha": 25.630200000000002,
+   "AUD_ha_hi": 46.3995,
+   "USD_field": 1616.5143899999998,
+   "USD_1000ha": 23126.100000000002,
+   "AUD_1000ha": 25630.2,
+   "pct_of_std_MT": 15.138746145940392
+  },
+  {
+   "level": "Smallest useful D1 trial, non-empty worlds",
+   "kgN_ha": 22.82,
+   "USD_ha": 35.827400000000004,
+   "USD_ha_lo": 30.5788,
+   "USD_ha_hi": 38.3376,
+   "AUD_ha": 39.7068,
+   "AUD_ha_hi": 71.883,
+   "USD_field": 2504.33526,
+   "USD_1000ha": 35827.4,
+   "AUD_1000ha": 39706.8,
+   "pct_of_std_MT": 23.453237410071942
+  },
+  {
+   "level": "D6 design gain over D2 (u+ cells)",
+   "kgN_ha": 4.031,
+   "USD_ha": 6.32867,
+   "USD_ha_lo": 5.40154,
+   "USD_ha_hi": 6.772079999999999,
+   "AUD_ha": 7.01394,
+   "AUD_ha_hi": 12.69765,
+   "USD_field": 442.37403299999994,
+   "USD_1000ha": 6328.67,
+   "AUD_1000ha": 7013.94,
+   "pct_of_std_MT": 4.142857142857142
+  },
+  {
+   "level": "Synthetic surplus fields",
+   "kgN_ha": 22.55,
+   "USD_ha": 35.4035,
+   "USD_ha_lo": 30.217000000000002,
+   "USD_ha_hi": 37.884,
+   "AUD_ha": 39.237,
+   "AUD_ha_hi": 71.0325,
+   "USD_field": 2474.7046499999997,
+   "USD_1000ha": 35403.5,
+   "AUD_1000ha": 39237.0,
+   "pct_of_std_MT": 23.175745118191163
+  },
+  {
+   "level": "Synthetic surplus, known-truth reference (unattainable)",
+   "kgN_ha": 34.69,
+   "USD_ha": 54.4633,
+   "USD_ha_lo": 46.4846,
+   "USD_ha_hi": 58.279199999999996,
+   "AUD_ha": 60.3606,
+   "AUD_ha_hi": 109.27349999999998,
+   "USD_field": 3806.9846699999994,
+   "USD_1000ha": 54463.299999999996,
+   "AUD_1000ha": 60360.6,
+   "pct_of_std_MT": 35.65262076053443
+  },
+  {
+   "level": "Real confirmatory trial",
+   "kgN_ha": 0.0,
+   "USD_ha": 0.0,
+   "USD_ha_lo": 0.0,
+   "USD_ha_hi": 0.0,
+   "AUD_ha": 0.0,
+   "AUD_ha_hi": 0.0,
+   "USD_field": 0.0,
+   "USD_1000ha": 0.0,
+   "AUD_1000ha": 0.0,
+   "pct_of_std_MT": 0.0
+  },
+  {
+   "level": "Comparator i.i.d. CRC (no R_cert guarantee)",
+   "kgN_ha": 8.594,
+   "USD_ha": 13.49258,
+   "USD_ha_lo": 11.51596,
+   "USD_ha_hi": 14.437919999999998,
+   "AUD_ha": 14.95356,
+   "AUD_ha_hi": 27.071099999999998,
+   "USD_field": 943.1313419999999,
+   "USD_1000ha": 13492.58,
+   "AUD_1000ha": 14953.56,
+   "pct_of_std_MT": 8.832476875642342
+  }
+ ],
+ "revenue": {
+  "US_central": 719.8480000000001,
+  "US_low": 491.589,
+  "AU_central": 1257.1499999999999
+ },
+ "T2": [
+  {
+   "eps": 0.05,
+   "shortfall_size": 0.05,
+   "bound_USD_ha": 1.7996200000000004,
+   "bound_AUD_ha": 3.142875
+  },
+  {
+   "eps": 0.05,
+   "shortfall_size": 0.1,
+   "bound_USD_ha": 3.599240000000001,
+   "bound_AUD_ha": 6.28575
+  },
+  {
+   "eps": 0.05,
+   "shortfall_size": 0.2,
+   "bound_USD_ha": 7.198480000000002,
+   "bound_AUD_ha": 12.5715
+  },
+  {
+   "eps": 0.1,
+   "shortfall_size": 0.05,
+   "bound_USD_ha": 3.599240000000001,
+   "bound_AUD_ha": 6.28575
+  },
+  {
+   "eps": 0.1,
+   "shortfall_size": 0.1,
+   "bound_USD_ha": 7.198480000000002,
+   "bound_AUD_ha": 12.5715
+  },
+  {
+   "eps": 0.1,
+   "shortfall_size": 0.2,
+   "bound_USD_ha": 14.396960000000004,
+   "bound_AUD_ha": 25.143
+  },
+  {
+   "eps": 0.2,
+   "shortfall_size": 0.05,
+   "bound_USD_ha": 7.198480000000002,
+   "bound_AUD_ha": 12.5715
+  },
+  {
+   "eps": 0.2,
+   "shortfall_size": 0.1,
+   "bound_USD_ha": 14.396960000000004,
+   "bound_AUD_ha": 25.143
+  },
+  {
+   "eps": 0.2,
+   "shortfall_size": 0.2,
+   "bound_USD_ha": 28.793920000000007,
+   "bound_AUD_ha": 50.286
+  }
+ ],
+ "T3": [
+  {
+   "level": "N-PACT, controlled study (eps=0.20)",
+   "s": 0.05,
+   "breakeven_eps_US": 0.22922478078705505,
+   "breakeven_eps_US_stress": 0.18399859943977592,
+   "breakeven_eps_AU": 0.14546712802768166,
+   "net_at_eps020_USD_ha": 1.0518699999999992
+  },
+  {
+   "level": "N-PACT, controlled study (eps=0.20)",
+   "s": 0.1,
+   "breakeven_eps_US": 0.11461239039352752,
+   "breakeven_eps_US_stress": 0.09199929971988796,
+   "breakeven_eps_AU": 0.07273356401384083,
+   "net_at_eps020_USD_ha": -6.146610000000003
+  },
+  {
+   "level": "N-PACT per-group rule",
+   "s": 0.05,
+   "breakeven_eps_US": 0.276509207499361,
+   "breakeven_eps_US_stress": 0.22195378151260506,
+   "breakeven_eps_AU": 0.1754740484429066,
+   "net_at_eps020_USD_ha": 2.75375
+  },
+  {
+   "level": "N-PACT per-group rule",
+   "s": 0.1,
+   "breakeven_eps_US": 0.1382546037496805,
+   "breakeven_eps_US_stress": 0.11097689075630253,
+   "breakeven_eps_AU": 0.0877370242214533,
+   "net_at_eps020_USD_ha": -4.444730000000002
+  },
+  {
+   "level": "Smallest useful D1 trial, all worlds",
+   "s": 0.05,
+   "breakeven_eps_US": 0.5923639434991832,
+   "breakeven_eps_US_stress": 0.4754901960784314,
+   "breakeven_eps_AU": 0.3759169550173011,
+   "net_at_eps020_USD_ha": 14.12212
+  },
+  {
+   "level": "Smallest useful D1 trial, all worlds",
+   "s": 0.1,
+   "breakeven_eps_US": 0.2961819717495916,
+   "breakeven_eps_US_stress": 0.2377450980392157,
+   "breakeven_eps_AU": 0.18795847750865055,
+   "net_at_eps020_USD_ha": 6.923639999999999
+  },
+  {
+   "level": "Smallest useful D2 trial, all worlds",
+   "s": 0.05,
+   "breakeven_eps_US": 0.6425273113212789,
+   "breakeven_eps_US_stress": 0.5157563025210085,
+   "breakeven_eps_AU": 0.40775086505190317,
+   "net_at_eps020_USD_ha": 15.92762
+  },
+  {
+   "level": "Smallest useful D2 trial, all worlds",
+   "s": 0.1,
+   "breakeven_eps_US": 0.32126365566063947,
+   "breakeven_eps_US_stress": 0.25787815126050423,
+   "breakeven_eps_AU": 0.20387543252595158,
+   "net_at_eps020_USD_ha": 8.729139999999997
+  },
+  {
+   "level": "Smallest useful D1 trial, non-empty worlds",
+   "s": 0.05,
+   "breakeven_eps_US": 0.9954156988697614,
+   "breakeven_eps_US_stress": 0.7990196078431372,
+   "breakeven_eps_AU": 0.6316955017301039,
+   "net_at_eps020_USD_ha": 28.62892
+  },
+  {
+   "level": "Smallest useful D1 trial, non-empty worlds",
+   "s": 0.1,
+   "breakeven_eps_US": 0.4977078494348807,
+   "breakeven_eps_US_stress": 0.3995098039215686,
+   "breakeven_eps_AU": 0.31584775086505196,
+   "net_at_eps020_USD_ha": 21.43044
+  },
+  {
+   "level": "Synthetic surplus fields",
+   "s": 0.05,
+   "breakeven_eps_US": 0.9836382125115302,
+   "breakeven_eps_US_stress": 0.7895658263305322,
+   "breakeven_eps_AU": 0.6242214532871974,
+   "net_at_eps020_USD_ha": 28.205019999999998
+  },
+  {
+   "level": "Synthetic surplus fields",
+   "s": 0.1,
+   "breakeven_eps_US": 0.4918191062557651,
+   "breakeven_eps_US_stress": 0.3947829131652661,
+   "breakeven_eps_AU": 0.3121107266435987,
+   "net_at_eps020_USD_ha": 21.006539999999998
+  },
+  {
+   "level": "Comparator i.i.d. CRC (no R_cert guarantee)",
+   "s": 0.05,
+   "breakeven_eps_US": 0.374873028750514,
+   "breakeven_eps_US_stress": 0.30091036414565825,
+   "breakeven_eps_AU": 0.23789619377162632,
+   "net_at_eps020_USD_ha": 6.2940999999999985
+  },
+  {
+   "level": "Comparator i.i.d. CRC (no R_cert guarantee)",
+   "s": 0.1,
+   "breakeven_eps_US": 0.187436514375257,
+   "breakeven_eps_US_stress": 0.15045518207282912,
+   "breakeven_eps_AU": 0.11894809688581316,
+   "net_at_eps020_USD_ha": -0.9043800000000033
+  }
+ ],
+ "T4": [
+  {
+   "method": "IPW-CRC",
+   "extra_kgN": 2.6950000000000003,
+   "premium_USD_ha": 4.23115,
+   "bad_world": "exact instance IPW-CRC 0.94",
+   "s": 0.05,
+   "covered_USD_ha": 26.544395000000005,
+   "breakeven_bad_world_prob": 0.15939899929909873
+  },
+  {
+   "method": "IPW-CRC",
+   "extra_kgN": 2.6950000000000003,
+   "premium_USD_ha": 4.23115,
+   "bad_world": "exact instance IPW-CRC 0.94",
+   "s": 0.1,
+   "covered_USD_ha": 53.08879000000001,
+   "breakeven_bad_world_prob": 0.07969949964954937
+  },
+  {
+   "method": "IPW-CRC",
+   "extra_kgN": 2.6950000000000003,
+   "premium_USD_ha": 4.23115,
+   "bad_world": "exact instance LTT finite-sample 0.34",
+   "s": 0.05,
+   "covered_USD_ha": 5.038936000000001,
+   "breakeven_bad_world_prob": 0.8396911570220378
+  },
+  {
+   "method": "IPW-CRC",
+   "extra_kgN": 2.6950000000000003,
+   "premium_USD_ha": 4.23115,
+   "bad_world": "exact instance LTT finite-sample 0.34",
+   "s": 0.1,
+   "covered_USD_ha": 10.077872000000003,
+   "breakeven_bad_world_prob": 0.4198455785110189
+  },
+  {
+   "method": "i.i.d. CRC",
+   "extra_kgN": 3.3389999999999995,
+   "premium_USD_ha": 5.242229999999999,
+   "bad_world": "exact instance IPW-CRC 0.94",
+   "s": 0.05,
+   "covered_USD_ha": 26.544395000000005,
+   "breakeven_bad_world_prob": 0.19748914978096122
+  },
+  {
+   "method": "i.i.d. CRC",
+   "extra_kgN": 3.3389999999999995,
+   "premium_USD_ha": 5.242229999999999,
+   "bad_world": "exact instance IPW-CRC 0.94",
+   "s": 0.1,
+   "covered_USD_ha": 53.08879000000001,
+   "breakeven_bad_world_prob": 0.09874457489048061
+  },
+  {
+   "method": "i.i.d. CRC",
+   "extra_kgN": 3.3389999999999995,
+   "premium_USD_ha": 5.242229999999999,
+   "bad_world": "exact instance LTT finite-sample 0.34",
+   "s": 0.05,
+   "covered_USD_ha": 5.038936000000001,
+   "breakeven_bad_world_prob": 1.0403446283104207
+  },
+  {
+   "method": "i.i.d. CRC",
+   "extra_kgN": 3.3389999999999995,
+   "premium_USD_ha": 5.242229999999999,
+   "bad_world": "exact instance LTT finite-sample 0.34",
+   "s": 0.1,
+   "covered_USD_ha": 10.077872000000003,
+   "breakeven_bad_world_prob": 0.5201723141552104
+  },
+  {
+   "method": "LTT-GREG",
+   "extra_kgN": 2.1319999999999997,
+   "premium_USD_ha": 3.3472399999999998,
+   "bad_world": "exact instance IPW-CRC 0.94",
+   "s": 0.05,
+   "covered_USD_ha": 26.544395000000005,
+   "breakeven_bad_world_prob": 0.12609969072566918
+  },
+  {
+   "method": "LTT-GREG",
+   "extra_kgN": 2.1319999999999997,
+   "premium_USD_ha": 3.3472399999999998,
+   "bad_world": "exact instance IPW-CRC 0.94",
+   "s": 0.1,
+   "covered_USD_ha": 53.08879000000001,
+   "breakeven_bad_world_prob": 0.06304984536283459
+  },
+  {
+   "method": "LTT-GREG",
+   "extra_kgN": 2.1319999999999997,
+   "premium_USD_ha": 3.3472399999999998,
+   "bad_world": "exact instance LTT finite-sample 0.34",
+   "s": 0.05,
+   "covered_USD_ha": 5.038936000000001,
+   "breakeven_bad_world_prob": 0.6642751565012929
+  },
+  {
+   "method": "LTT-GREG",
+   "extra_kgN": 2.1319999999999997,
+   "premium_USD_ha": 3.3472399999999998,
+   "bad_world": "exact instance LTT finite-sample 0.34",
+   "s": 0.1,
+   "covered_USD_ha": 10.077872000000003,
+   "breakeven_bad_world_prob": 0.33213757825064644
+  }
+ ],
+ "T4_typical_world_extra_downside_USD_ha_s5": {
+  "IPW-CRC": 0.9717948,
+  "i.i.d. CRC": 1.1157644000000002,
+  "LTT-GREG": 0.8278252
+ },
+ "T5": [
+  {
+   "cells": 112,
+   "rates": 5,
+   "L": 0.0,
+   "area_ha": 16.8,
+   "mean_N_reduction": 38.45,
+   "agronomic_net_USD": -1014.1572000000002,
+   "fixed_USD": 750.0,
+   "total_USD": -264.1572000000002
+  },
+  {
+   "cells": 112,
+   "rates": 5,
+   "L": 0.05,
+   "area_ha": 16.8,
+   "mean_N_reduction": 38.45,
+   "agronomic_net_USD": -409.4848800000001,
+   "fixed_USD": 750.0,
+   "total_USD": 340.5151199999999
+  },
+  {
+   "cells": 112,
+   "rates": 5,
+   "L": 0.1,
+   "area_ha": 16.8,
+   "mean_N_reduction": 38.45,
+   "agronomic_net_USD": 195.18743999999998,
+   "fixed_USD": 750.0,
+   "total_USD": 945.1874399999999
+  },
+  {
+   "cells": 112,
+   "rates": 5,
+   "L": 0.15,
+   "area_ha": 16.8,
+   "mean_N_reduction": 38.45,
+   "agronomic_net_USD": 799.85976,
+   "fixed_USD": 750.0,
+   "total_USD": 1549.85976
+  },
+  {
+   "cells": 200,
+   "rates": 5,
+   "L": 0.0,
+   "area_ha": 30.0,
+   "mean_N_reduction": 38.45,
+   "agronomic_net_USD": -1810.9950000000003,
+   "fixed_USD": 750.0,
+   "total_USD": -1060.9950000000003
+  },
+  {
+   "cells": 200,
+   "rates": 5,
+   "L": 0.05,
+   "area_ha": 30.0,
+   "mean_N_reduction": 38.45,
+   "agronomic_net_USD": -731.2230000000002,
+   "fixed_USD": 750.0,
+   "total_USD": 18.776999999999816
+  },
+  {
+   "cells": 200,
+   "rates": 5,
+   "L": 0.1,
+   "area_ha": 30.0,
+   "mean_N_reduction": 38.45,
+   "agronomic_net_USD": 348.5489999999999,
+   "fixed_USD": 750.0,
+   "total_USD": 1098.549
+  },
+  {
+   "cells": 200,
+   "rates": 5,
+   "L": 0.15,
+   "area_ha": 30.0,
+   "mean_N_reduction": 38.45,
+   "agronomic_net_USD": 1428.3210000000001,
+   "fixed_USD": 750.0,
+   "total_USD": 2178.321
+  },
+  {
+   "cells": 300,
+   "rates": 5,
+   "L": 0.0,
+   "area_ha": 45.0,
+   "mean_N_reduction": 38.45,
+   "agronomic_net_USD": -2716.4925000000003,
+   "fixed_USD": 750.0,
+   "total_USD": -1966.4925000000003
+  },
+  {
+   "cells": 300,
+   "rates": 5,
+   "L": 0.05,
+   "area_ha": 45.0,
+   "mean_N_reduction": 38.45,
+   "agronomic_net_USD": -1096.8345000000002,
+   "fixed_USD": 750.0,
+   "total_USD": -346.83450000000016
+  },
+  {
+   "cells": 300,
+   "rates": 5,
+   "L": 0.1,
+   "area_ha": 45.0,
+   "mean_N_reduction": 38.45,
+   "agronomic_net_USD": 522.8234999999999,
+   "fixed_USD": 750.0,
+   "total_USD": 1272.8235
+  },
+  {
+   "cells": 300,
+   "rates": 5,
+   "L": 0.15,
+   "area_ha": 45.0,
+   "mean_N_reduction": 38.45,
+   "agronomic_net_USD": 2142.4815,
+   "fixed_USD": 750.0,
+   "total_USD": 2892.4815
+  },
+  {
+   "cells": 500,
+   "rates": 5,
+   "L": 0.0,
+   "area_ha": 75.0,
+   "mean_N_reduction": 38.45,
+   "agronomic_net_USD": -4527.487500000001,
+   "fixed_USD": 750.0,
+   "total_USD": -3777.487500000001
+  },
+  {
+   "cells": 500,
+   "rates": 5,
+   "L": 0.05,
+   "area_ha": 75.0,
+   "mean_N_reduction": 38.45,
+   "agronomic_net_USD": -1828.0575000000003,
+   "fixed_USD": 750.0,
+   "total_USD": -1078.0575000000003
+  },
+  {
+   "cells": 500,
+   "rates": 5,
+   "L": 0.1,
+   "area_ha": 75.0,
+   "mean_N_reduction": 38.45,
+   "agronomic_net_USD": 871.3724999999998,
+   "fixed_USD": 750.0,
+   "total_USD": 1621.3725
+  },
+  {
+   "cells": 500,
+   "rates": 5,
+   "L": 0.15,
+   "area_ha": 75.0,
+   "mean_N_reduction": 38.45,
+   "agronomic_net_USD": 3570.8025000000002,
+   "fixed_USD": 750.0,
+   "total_USD": 4320.8025
+  },
+  {
+   "cells": 1000,
+   "rates": 5,
+   "L": 0.0,
+   "area_ha": 150.0,
+   "mean_N_reduction": 38.45,
+   "agronomic_net_USD": -9054.975000000002,
+   "fixed_USD": 750.0,
+   "total_USD": -8304.975000000002
+  },
+  {
+   "cells": 1000,
+   "rates": 5,
+   "L": 0.05,
+   "area_ha": 150.0,
+   "mean_N_reduction": 38.45,
+   "agronomic_net_USD": -3656.1150000000007,
+   "fixed_USD": 750.0,
+   "total_USD": -2906.1150000000007
+  },
+  {
+   "cells": 1000,
+   "rates": 5,
+   "L": 0.1,
+   "area_ha": 150.0,
+   "mean_N_reduction": 38.45,
+   "agronomic_net_USD": 1742.7449999999997,
+   "fixed_USD": 750.0,
+   "total_USD": 2492.745
+  },
+  {
+   "cells": 1000,
+   "rates": 5,
+   "L": 0.15,
+   "area_ha": 150.0,
+   "mean_N_reduction": 38.45,
+   "agronomic_net_USD": 7141.6050000000005,
+   "fixed_USD": 750.0,
+   "total_USD": 7891.6050000000005
+  }
+ ],
+ "T6": [
+  {
+   "eps": "0.20",
+   "rates": 5,
+   "strata": 1,
+   "rho": "1/4",
+   "cells": 100,
+   "ha": 15.0,
+   "P_feas": 0.4576,
+   "P_full_r0.05": 0.3602,
+   "sunk_low_USD": 406.8,
+   "sunk_high_USD": 636.9264888
+  },
+  {
+   "eps": "0.20",
+   "rates": 5,
+   "strata": 3,
+   "rho": "1/2",
+   "cells": 100,
+   "ha": 15.0,
+   "P_feas": 0.0009,
+   "P_full_r0.05": 0.0005,
+   "sunk_low_USD": 749.325,
+   "sunk_high_USD": 1173.21765295
+  },
+  {
+   "eps": "0.20",
+   "rates": 5,
+   "strata": 4,
+   "rho": "1/2",
+   "cells": 200,
+   "ha": 30.0,
+   "P_feas": 0.0883,
+   "P_full_r0.05": 0.0359,
+   "sunk_low_USD": 683.775,
+   "sunk_high_USD": 1229.4721233
+  },
+  {
+   "eps": "0.20",
+   "rates": 5,
+   "strata": 4,
+   "rho": "1/4",
+   "cells": 300,
+   "ha": 45.0,
+   "P_feas": 0.0059,
+   "P_full_r0.05": 0.0024,
+   "sunk_low_USD": 745.5749999999999,
+   "sunk_high_USD": 1513.83884135
+  },
+  {
+   "eps": "0.10",
+   "rates": 5,
+   "strata": 2,
+   "rho": "1/2",
+   "cells": 200,
+   "ha": 30.0,
+   "P_feas": 0.0411,
+   "P_full_r0.05": 0.0155,
+   "sunk_low_USD": 719.175,
+   "sunk_high_USD": 1293.1236360999999
+  },
+  {
+   "eps": "0.10",
+   "rates": 5,
+   "strata": 4,
+   "rho": "1/2",
+   "cells": 400,
+   "ha": 60.0,
+   "P_feas": 0.0041,
+   "P_full_r0.05": 0.0006,
+   "sunk_low_USD": 746.925,
+   "sunk_high_USD": 1690.1398982
+  },
+  {
+   "eps": "0.10",
+   "rates": 6,
+   "strata": 4,
+   "rho": "1/4",
+   "cells": 1000,
+   "ha": 150.0,
+   "P_feas": 0.0202,
+   "P_full_r0.05": 0.0028,
+   "sunk_low_USD": 734.85,
+   "sunk_high_USD": 2687.341551000002
+  },
+  {
+   "eps": "0.20",
+   "rates": 3,
+   "strata": 1,
+   "rho": "1/2",
+   "cells": 100,
+   "ha": 15.0,
+   "P_feas": 1.0,
+   "P_full_r0.05": 0.8943,
+   "sunk_low_USD": 0.0,
+   "sunk_high_USD": 0.0
+  }
+ ],
+ "T7": [
+  {
+   "trial_cost": 750.0,
+   "level": "5.3 kg (controlled study mean)",
+   "USD_ha": 8.250350000000001,
+   "breakeven_ha_seasons": 90.90523432339234
+  },
+  {
+   "trial_cost": 750.0,
+   "level": "13.6 kg (D1 useful, all-world mean)",
+   "USD_ha": 21.320600000000002,
+   "breakeven_ha_seasons": 35.17724641895631
+  },
+  {
+   "trial_cost": 750.0,
+   "level": "22.6 kg (synthetic surplus, optimistic)",
+   "USD_ha": 35.4035,
+   "breakeven_ha_seasons": 21.184346180462384
+  },
+  {
+   "trial_cost": 1500.0,
+   "level": "5.3 kg (controlled study mean)",
+   "USD_ha": 8.250350000000001,
+   "breakeven_ha_seasons": 181.81046864678467
+  },
+  {
+   "trial_cost": 1500.0,
+   "level": "13.6 kg (D1 useful, all-world mean)",
+   "USD_ha": 21.320600000000002,
+   "breakeven_ha_seasons": 70.35449283791262
+  },
+  {
+   "trial_cost": 1500.0,
+   "level": "22.6 kg (synthetic surplus, optimistic)",
+   "USD_ha": 35.4035,
+   "breakeven_ha_seasons": 42.36869236092477
+  },
+  {
+   "trial_cost": 3000.0,
+   "level": "5.3 kg (controlled study mean)",
+   "USD_ha": 8.250350000000001,
+   "breakeven_ha_seasons": 363.62093729356934
+  },
+  {
+   "trial_cost": 3000.0,
+   "level": "13.6 kg (D1 useful, all-world mean)",
+   "USD_ha": 21.320600000000002,
+   "breakeven_ha_seasons": 140.70898567582523
+  },
+  {
+   "trial_cost": 3000.0,
+   "level": "22.6 kg (synthetic surplus, optimistic)",
+   "USD_ha": 35.4035,
+   "breakeven_ha_seasons": 84.73738472184954
+  }
+ ],
+ "T8": {
+  "IPCC dry (Montana dryland)": {
+   "N2O_CO2e": 2.3944642857142857,
+   "ureaCO2": 1.5942028985507246,
+   "onfarm": 3.9886671842650103,
+   "upstream": 2.19,
+   "total": 6.17866718426501,
+   "N2O_CO2e_AR6": 2.46675
+  },
+  "IPCC aggregated default": {
+   "N2O_CO2e": 5.721728571428571,
+   "ureaCO2": 1.5942028985507246,
+   "onfarm": 7.315931469979295,
+   "upstream": 2.19,
+   "total": 9.505931469979295,
+   "N2O_CO2e_AR6": 5.89446
+  },
+  "IPCC wet, synthetic N": {
+   "N2O_CO2e": 8.636728571428572,
+   "ureaCO2": 1.5942028985507246,
+   "onfarm": 10.230931469979296,
+   "upstream": 2.19,
+   "total": 12.420931469979296,
+   "N2O_CO2e_AR6": 8.89746
+  },
+  "Australia NGA 2026 non-irrigated": {
+   "N2O_CO2e": 1.95,
+   "ureaCO2": 1.5942028985507246,
+   "onfarm": 3.544202898550725,
+   "upstream": 1.63,
+   "total": 5.174202898550725,
+   "N2O_CO2e_AR6": null
+  },
+  "IPCC wet, lower ends (conservative crediting)": {
+   "N2O_CO2e": 5.550992857142858,
+   "ureaCO2": 1.5942028985507246,
+   "onfarm": 7.145195755693583,
+   "upstream": 2.19,
+   "total": 9.335195755693583,
+   "N2O_CO2e_AR6": 5.718570000000001
+  },
+  "IPCC dry, lower ends (conservative crediting)": {
+   "N2O_CO2e": 0.0,
+   "ureaCO2": 1.5942028985507246,
+   "onfarm": 1.5942028985507246,
+   "upstream": 2.19,
+   "total": 3.7842028985507246,
+   "N2O_CO2e_AR6": 0.0
+  }
+ },
+ "T9": [
+  {
+   "level": "N-PACT, controlled study (eps=0.20)",
+   "kgN": 5.255,
+   "factors": "IPCC dry (Montana dryland)",
+   "t_N2O_ha": 0.01258290982142857,
+   "t_onfarm_ha": 0.02096044605331263,
+   "t_total_ha": 0.03246889605331263,
+   "t_total_1000ha": 32.468896053312626,
+   "N2O_credit_AUD_ha_at_ACCU": 0.4605344994642857,
+   "N2O_credit_USD_ha_at_VCM20": 0.2516581964285714,
+   "SCC_USD_ha_total": 6.1690902501294,
+   "leach_kgN_ha": 0.0
+  },
+  {
+   "level": "N-PACT, controlled study (eps=0.20)",
+   "kgN": 5.255,
+   "factors": "Australia NGA 2026 non-irrigated",
+   "t_N2O_ha": 0.01024725,
+   "t_onfarm_ha": 0.018624786231884058,
+   "t_total_ha": 0.027190436231884055,
+   "t_total_1000ha": 27.190436231884057,
+   "N2O_credit_AUD_ha_at_ACCU": 0.37504935,
+   "N2O_credit_USD_ha_at_VCM20": 0.204945,
+   "SCC_USD_ha_total": 5.166182884057971,
+   "leach_kgN_ha": 0.0
+  },
+  {
+   "level": "N-PACT, controlled study (eps=0.20)",
+   "kgN": 5.255,
+   "factors": "IPCC wet, synthetic N",
+   "t_N2O_ha": 0.04538600864285714,
+   "t_onfarm_ha": 0.0537635448747412,
+   "t_total_ha": 0.0652719948747412,
+   "t_total_1000ha": 65.2719948747412,
+   "N2O_credit_AUD_ha_at_ACCU": 1.6611279163285715,
+   "N2O_credit_USD_ha_at_VCM20": 0.9077201728571428,
+   "SCC_USD_ha_total": 12.401679026200828,
+   "leach_kgN_ha": 1.2611999999999999
+  },
+  {
+   "level": "N-PACT, controlled study (eps=0.20)",
+   "kgN": 5.255,
+   "factors": "IPCC dry, lower ends (conservative crediting)",
+   "t_N2O_ha": 0.0,
+   "t_onfarm_ha": 0.008377536231884058,
+   "t_total_ha": 0.01988598623188406,
+   "t_total_1000ha": 19.885986231884058,
+   "N2O_credit_AUD_ha_at_ACCU": 0.0,
+   "N2O_credit_USD_ha_at_VCM20": 0.0,
+   "SCC_USD_ha_total": 3.7783373840579713,
+   "leach_kgN_ha": 0.0
+  },
+  {
+   "level": "Smallest useful D1 trial, all worlds",
+   "kgN": 13.58,
+   "factors": "IPCC dry (Montana dryland)",
+   "t_N2O_ha": 0.032516825,
+   "t_onfarm_ha": 0.05416610036231884,
+   "t_total_ha": 0.08390630036231884,
+   "t_total_1000ha": 83.90630036231885,
+   "N2O_credit_AUD_ha_at_ACCU": 1.190115795,
+   "N2O_credit_USD_ha_at_VCM20": 0.6503365,
+   "SCC_USD_ha_total": 15.94219706884058,
+   "leach_kgN_ha": 0.0
+  },
+  {
+   "level": "Smallest useful D1 trial, all worlds",
+   "kgN": 13.58,
+   "factors": "Australia NGA 2026 non-irrigated",
+   "t_N2O_ha": 0.026480999999999998,
+   "t_onfarm_ha": 0.04813027536231884,
+   "t_total_ha": 0.07026567536231884,
+   "t_total_1000ha": 70.26567536231885,
+   "N2O_credit_AUD_ha_at_ACCU": 0.9692046,
+   "N2O_credit_USD_ha_at_VCM20": 0.52962,
+   "SCC_USD_ha_total": 13.35047831884058,
+   "leach_kgN_ha": 0.0
+  },
+  {
+   "level": "Smallest useful D1 trial, all worlds",
+   "kgN": 13.58,
+   "factors": "IPCC wet, synthetic N",
+   "t_N2O_ha": 0.11728677400000001,
+   "t_onfarm_ha": 0.13893604936231885,
+   "t_total_ha": 0.16867624936231881,
+   "t_total_1000ha": 168.67624936231883,
+   "N2O_credit_AUD_ha_at_ACCU": 4.292695928400001,
+   "N2O_credit_USD_ha_at_VCM20": 2.34573548,
+   "SCC_USD_ha_total": 32.048487378840576,
+   "leach_kgN_ha": 3.2592
+  },
+  {
+   "level": "Smallest useful D1 trial, all worlds",
+   "kgN": 13.58,
+   "factors": "IPCC dry, lower ends (conservative crediting)",
+   "t_N2O_ha": 0.0,
+   "t_onfarm_ha": 0.02164927536231884,
+   "t_total_ha": 0.05138947536231884,
+   "t_total_1000ha": 51.38947536231884,
+   "N2O_credit_AUD_ha_at_ACCU": 0.0,
+   "N2O_credit_USD_ha_at_VCM20": 0.0,
+   "SCC_USD_ha_total": 9.76400031884058,
+   "leach_kgN_ha": 0.0
+  },
+  {
+   "level": "Smallest useful D2 trial, all worlds",
+   "kgN": 14.73,
+   "factors": "IPCC dry (Montana dryland)",
+   "t_N2O_ha": 0.03527045892857143,
+   "t_onfarm_ha": 0.0587530676242236,
+   "t_total_ha": 0.09101176762422361,
+   "t_total_1000ha": 91.01176762422361,
+   "N2O_credit_AUD_ha_at_ACCU": 1.2908987967857144,
+   "N2O_credit_USD_ha_at_VCM20": 0.7054091785714287,
+   "SCC_USD_ha_total": 17.292235848602488,
+   "leach_kgN_ha": 0.0
+  },
+  {
+   "level": "Smallest useful D2 trial, all worlds",
+   "kgN": 14.73,
+   "factors": "Australia NGA 2026 non-irrigated",
+   "t_N2O_ha": 0.028723500000000003,
+   "t_onfarm_ha": 0.052206108695652176,
+   "t_total_ha": 0.07621600869565218,
+   "t_total_1000ha": 76.21600869565218,
+   "N2O_credit_AUD_ha_at_ACCU": 1.0512801,
+   "N2O_credit_USD_ha_at_VCM20": 0.57447,
+   "SCC_USD_ha_total": 14.481041652173914,
+   "leach_kgN_ha": 0.0
+  },
+  {
+   "level": "Smallest useful D2 trial, all worlds",
+   "kgN": 14.73,
+   "factors": "IPCC wet, synthetic N",
+   "t_N2O_ha": 0.12721901185714285,
+   "t_onfarm_ha": 0.15070162055279504,
+   "t_total_ha": 0.182960320552795,
+   "t_total_1000ha": 182.96032055279503,
+   "N2O_credit_AUD_ha_at_ACCU": 4.656215833971428,
+   "N2O_credit_USD_ha_at_VCM20": 2.5443802371428568,
+   "SCC_USD_ha_total": 34.762460905031055,
+   "leach_kgN_ha": 3.5352
+  },
+  {
+   "level": "Smallest useful D2 trial, all worlds",
+   "kgN": 14.73,
+   "factors": "IPCC dry, lower ends (conservative crediting)",
+   "t_N2O_ha": 0.0,
+   "t_onfarm_ha": 0.023482608695652173,
+   "t_total_ha": 0.05574130869565217,
+   "t_total_1000ha": 55.74130869565217,
+   "N2O_credit_AUD_ha_at_ACCU": 0.0,
+   "N2O_credit_USD_ha_at_VCM20": 0.0,
+   "SCC_USD_ha_total": 10.590848652173912,
+   "leach_kgN_ha": 0.0
+  },
+  {
+   "level": "D6 design gain over D2 (u+ cells)",
+   "kgN": 4.031,
+   "factors": "IPCC dry (Montana dryland)",
+   "t_N2O_ha": 0.009652085535714285,
+   "t_onfarm_ha": 0.016078317419772253,
+   "t_total_ha": 0.024906207419772255,
+   "t_total_1000ha": 24.906207419772254,
+   "N2O_credit_AUD_ha_at_ACCU": 0.35326633060714285,
+   "N2O_credit_USD_ha_at_VCM20": 0.1930417107142857,
+   "SCC_USD_ha_total": 4.7321794097567285,
+   "leach_kgN_ha": 0.0
+  },
+  {
+   "level": "D6 design gain over D2 (u+ cells)",
+   "kgN": 4.031,
+   "factors": "Australia NGA 2026 non-irrigated",
+   "t_N2O_ha": 0.00786045,
+   "t_onfarm_ha": 0.01428668188405797,
+   "t_total_ha": 0.02085721188405797,
+   "t_total_1000ha": 20.85721188405797,
+   "N2O_credit_AUD_ha_at_ACCU": 0.28769247,
+   "N2O_credit_USD_ha_at_VCM20": 0.157209,
+   "SCC_USD_ha_total": 3.9628702579710144,
+   "leach_kgN_ha": 0.0
+  },
+  {
+   "level": "D6 design gain over D2 (u+ cells)",
+   "kgN": 4.031,
+   "factors": "IPCC wet, synthetic N",
+   "t_N2O_ha": 0.03481465287142857,
+   "t_onfarm_ha": 0.04124088475548654,
+   "t_total_ha": 0.05006877475548654,
+   "t_total_1000ha": 50.06877475548654,
+   "N2O_credit_AUD_ha_at_ACCU": 1.2742162950942857,
+   "N2O_credit_USD_ha_at_VCM20": 0.6962930574285714,
+   "SCC_USD_ha_total": 9.513067203542443,
+   "leach_kgN_ha": 0.9674399999999999
+  },
+  {
+   "level": "D6 design gain over D2 (u+ cells)",
+   "kgN": 4.031,
+   "factors": "IPCC dry, lower ends (conservative crediting)",
+   "t_N2O_ha": 0.0,
+   "t_onfarm_ha": 0.00642623188405797,
+   "t_total_ha": 0.01525412188405797,
+   "t_total_1000ha": 15.25412188405797,
+   "N2O_credit_AUD_ha_at_ACCU": 0.0,
+   "N2O_credit_USD_ha_at_VCM20": 0.0,
+   "SCC_USD_ha_total": 2.898283157971014,
+   "leach_kgN_ha": 0.0
+  },
+  {
+   "level": "Synthetic surplus fields",
+   "kgN": 22.55,
+   "factors": "IPCC dry (Montana dryland)",
+   "t_N2O_ha": 0.053995169642857145,
+   "t_onfarm_ha": 0.08994444500517598,
+   "t_total_ha": 0.139328945005176,
+   "t_total_1000ha": 139.328945005176,
+   "N2O_credit_AUD_ha_at_ACCU": 1.9762232089285716,
+   "N2O_credit_USD_ha_at_VCM20": 1.0799033928571429,
+   "SCC_USD_ha_total": 26.472499550983443,
+   "leach_kgN_ha": 0.0
+  },
+  {
+   "level": "Synthetic surplus fields",
+   "kgN": 22.55,
+   "factors": "Australia NGA 2026 non-irrigated",
+   "t_N2O_ha": 0.043972500000000005,
+   "t_onfarm_ha": 0.07992177536231884,
+   "t_total_ha": 0.11667827536231884,
+   "t_total_1000ha": 116.67827536231884,
+   "N2O_credit_AUD_ha_at_ACCU": 1.6093935000000001,
+   "N2O_credit_USD_ha_at_VCM20": 0.8794500000000001,
+   "SCC_USD_ha_total": 22.16887231884058,
+   "leach_kgN_ha": 0.0
+  },
+  {
+   "level": "Synthetic surplus fields",
+   "kgN": 22.55,
+   "factors": "IPCC wet, synthetic N",
+   "t_N2O_ha": 0.1947582292857143,
+   "t_onfarm_ha": 0.23070750464803313,
+   "t_total_ha": 0.28009200464803313,
+   "t_total_1000ha": 280.09200464803314,
+   "N2O_credit_AUD_ha_at_ACCU": 7.128151191857143,
+   "N2O_credit_USD_ha_at_VCM20": 3.895164585714286,
+   "SCC_USD_ha_total": 53.21748088312629,
+   "leach_kgN_ha": 5.412
+  },
+  {
+   "level": "Synthetic surplus fields",
+   "kgN": 22.55,
+   "factors": "IPCC dry, lower ends (conservative crediting)",
+   "t_N2O_ha": 0.0,
+   "t_onfarm_ha": 0.035949275362318844,
+   "t_total_ha": 0.08533377536231884,
+   "t_total_1000ha": 85.33377536231885,
+   "N2O_credit_AUD_ha_at_ACCU": 0.0,
+   "N2O_credit_USD_ha_at_VCM20": 0.0,
+   "SCC_USD_ha_total": 16.21341731884058,
+   "leach_kgN_ha": 0.0
+  }
+ ],
+ "T10": [
+  {
+   "region": "Australia wheat",
+   "factors": "Australia NGA 2026 non-irrigated",
+   "X": 0.01,
+   "kgN": 5.255,
+   "ha": 124100.0,
+   "ktN": 0.6521455,
+   "money_M": 1.1347331699999998,
+   "currency": "A$",
+   "ktCO2e_onfarm": 2.3113359713768116,
+   "ktCO2e_total": 3.3743331363768116
+  },
+  {
+   "region": "Australia wheat",
+   "factors": "Australia NGA 2026 non-irrigated",
+   "X": 0.01,
+   "kgN": 13.58,
+   "ha": 124100.0,
+   "ktN": 1.685278,
+   "money_M": 2.9323837200000002,
+   "currency": "A$",
+   "ktCO2e_onfarm": 5.972967172463768,
+   "ktCO2e_total": 8.719970312463769
+  },
+  {
+   "region": "Australia wheat",
+   "factors": "Australia NGA 2026 non-irrigated",
+   "X": 0.01,
+   "kgN": 22.55,
+   "ha": 124100.0,
+   "ktN": 2.798455,
+   "money_M": 4.8693117,
+   "currency": "A$",
+   "ktCO2e_onfarm": 9.918292322463769,
+   "ktCO2e_total": 14.479773972463768
+  },
+  {
+   "region": "Australia wheat",
+   "factors": "Australia NGA 2026 non-irrigated",
+   "X": 0.05,
+   "kgN": 5.255,
+   "ha": 620500.0,
+   "ktN": 3.2607275,
+   "money_M": 5.67366585,
+   "currency": "A$",
+   "ktCO2e_onfarm": 11.556679856884058,
+   "ktCO2e_total": 16.871665681884057
+  },
+  {
+   "region": "Australia wheat",
+   "factors": "Australia NGA 2026 non-irrigated",
+   "X": 0.05,
+   "kgN": 13.58,
+   "ha": 620500.0,
+   "ktN": 8.42639,
+   "money_M": 14.6619186,
+   "currency": "A$",
+   "ktCO2e_onfarm": 29.864835862318845,
+   "ktCO2e_total": 43.59985156231884
+  },
+  {
+   "region": "Australia wheat",
+   "factors": "Australia NGA 2026 non-irrigated",
+   "X": 0.05,
+   "kgN": 22.55,
+   "ha": 620500.0,
+   "ktN": 13.992275,
+   "money_M": 24.3465585,
+   "currency": "A$",
+   "ktCO2e_onfarm": 49.591461612318845,
+   "ktCO2e_total": 72.39886986231885
+  },
+  {
+   "region": "Australia wheat",
+   "factors": "Australia NGA 2026 non-irrigated",
+   "X": 0.1,
+   "kgN": 5.255,
+   "ha": 1241000.0,
+   "ktN": 6.521455,
+   "money_M": 11.3473317,
+   "currency": "A$",
+   "ktCO2e_onfarm": 23.113359713768116,
+   "ktCO2e_total": 33.743331363768114
+  },
+  {
+   "region": "Australia wheat",
+   "factors": "Australia NGA 2026 non-irrigated",
+   "X": 0.1,
+   "kgN": 13.58,
+   "ha": 1241000.0,
+   "ktN": 16.85278,
+   "money_M": 29.3238372,
+   "currency": "A$",
+   "ktCO2e_onfarm": 59.72967172463769,
+   "ktCO2e_total": 87.19970312463768
+  },
+  {
+   "region": "Australia wheat",
+   "factors": "Australia NGA 2026 non-irrigated",
+   "X": 0.1,
+   "kgN": 22.55,
+   "ha": 1241000.0,
+   "ktN": 27.98455,
+   "money_M": 48.693117,
+   "currency": "A$",
+   "ktCO2e_onfarm": 99.18292322463769,
+   "ktCO2e_total": 144.7977397246377
+  },
+  {
+   "region": "Australia wheat",
+   "factors": "Australia NGA 2026 non-irrigated",
+   "X": 0.25,
+   "kgN": 5.255,
+   "ha": 3102500.0,
+   "ktN": 16.3036375,
+   "money_M": 28.36832925,
+   "currency": "A$",
+   "ktCO2e_onfarm": 57.78339928442029,
+   "ktCO2e_total": 84.3583284094203
+  },
+  {
+   "region": "Australia wheat",
+   "factors": "Australia NGA 2026 non-irrigated",
+   "X": 0.25,
+   "kgN": 13.58,
+   "ha": 3102500.0,
+   "ktN": 42.13195,
+   "money_M": 73.309593,
+   "currency": "A$",
+   "ktCO2e_onfarm": 149.3241793115942,
+   "ktCO2e_total": 217.99925781159422
+  },
+  {
+   "region": "Australia wheat",
+   "factors": "Australia NGA 2026 non-irrigated",
+   "X": 0.25,
+   "kgN": 22.55,
+   "ha": 3102500.0,
+   "ktN": 69.961375,
+   "money_M": 121.7327925,
+   "currency": "A$",
+   "ktCO2e_onfarm": 247.9573080615942,
+   "ktCO2e_total": 361.9943493115942
+  },
+  {
+   "region": "US winter wheat (harvested)",
+   "factors": "IPCC dry (Montana dryland)",
+   "X": 0.01,
+   "kgN": 5.255,
+   "ha": 84500.0,
+   "ktN": 0.4440475,
+   "money_M": 0.6971545750000001,
+   "currency": "US$",
+   "ktCO2e_onfarm": 1.7711576915049172,
+   "ktCO2e_total": 2.743621716504917
+  },
+  {
+   "region": "US winter wheat (harvested)",
+   "factors": "IPCC dry (Montana dryland)",
+   "X": 0.01,
+   "kgN": 13.58,
+   "ha": 84500.0,
+   "ktN": 1.14751,
+   "money_M": 1.8015907000000002,
+   "currency": "US$",
+   "ktCO2e_onfarm": 4.577035480615942,
+   "ktCO2e_total": 7.090082380615942
+  },
+  {
+   "region": "US winter wheat (harvested)",
+   "factors": "IPCC dry (Montana dryland)",
+   "X": 0.01,
+   "kgN": 22.55,
+   "ha": 84500.0,
+   "ktN": 1.905475,
+   "money_M": 2.99159575,
+   "currency": "US$",
+   "ktCO2e_onfarm": 7.600305602937371,
+   "ktCO2e_total": 11.77329585293737
+  },
+  {
+   "region": "US winter wheat (harvested)",
+   "factors": "IPCC dry (Montana dryland)",
+   "X": 0.05,
+   "kgN": 5.255,
+   "ha": 422500.0,
+   "ktN": 2.2202375,
+   "money_M": 3.485772875,
+   "currency": "US$",
+   "ktCO2e_onfarm": 8.855788457524586,
+   "ktCO2e_total": 13.718108582524586
+  },
+  {
+   "region": "US winter wheat (harvested)",
+   "factors": "IPCC dry (Montana dryland)",
+   "X": 0.05,
+   "kgN": 13.58,
+   "ha": 422500.0,
+   "ktN": 5.73755,
+   "money_M": 9.0079535,
+   "currency": "US$",
+   "ktCO2e_onfarm": 22.885177403079712,
+   "ktCO2e_total": 35.45041190307971
+  },
+  {
+   "region": "US winter wheat (harvested)",
+   "factors": "IPCC dry (Montana dryland)",
+   "X": 0.05,
+   "kgN": 22.55,
+   "ha": 422500.0,
+   "ktN": 9.527375,
+   "money_M": 14.95797875,
+   "currency": "US$",
+   "ktCO2e_onfarm": 38.001528014686855,
+   "ktCO2e_total": 58.86647926468685
+  },
+  {
+   "region": "US winter wheat (harvested)",
+   "factors": "IPCC dry (Montana dryland)",
+   "X": 0.1,
+   "kgN": 5.255,
+   "ha": 845000.0,
+   "ktN": 4.440475,
+   "money_M": 6.97154575,
+   "currency": "US$",
+   "ktCO2e_onfarm": 17.71157691504917,
+   "ktCO2e_total": 27.43621716504917
+  },
+  {
+   "region": "US winter wheat (harvested)",
+   "factors": "IPCC dry (Montana dryland)",
+   "X": 0.1,
+   "kgN": 13.58,
+   "ha": 845000.0,
+   "ktN": 11.4751,
+   "money_M": 18.015907,
+   "currency": "US$",
+   "ktCO2e_onfarm": 45.770354806159425,
+   "ktCO2e_total": 70.90082380615942
+  },
+  {
+   "region": "US winter wheat (harvested)",
+   "factors": "IPCC dry (Montana dryland)",
+   "X": 0.1,
+   "kgN": 22.55,
+   "ha": 845000.0,
+   "ktN": 19.05475,
+   "money_M": 29.9159575,
+   "currency": "US$",
+   "ktCO2e_onfarm": 76.00305602937371,
+   "ktCO2e_total": 117.7329585293737
+  },
+  {
+   "region": "US winter wheat (harvested)",
+   "factors": "IPCC dry (Montana dryland)",
+   "X": 0.25,
+   "kgN": 5.255,
+   "ha": 2112500.0,
+   "ktN": 11.1011875,
+   "money_M": 17.428864375,
+   "currency": "US$",
+   "ktCO2e_onfarm": 44.278942287622925,
+   "ktCO2e_total": 68.59054291262292
+  },
+  {
+   "region": "US winter wheat (harvested)",
+   "factors": "IPCC dry (Montana dryland)",
+   "X": 0.25,
+   "kgN": 13.58,
+   "ha": 2112500.0,
+   "ktN": 28.68775,
+   "money_M": 45.0397675,
+   "currency": "US$",
+   "ktCO2e_onfarm": 114.42588701539854,
+   "ktCO2e_total": 177.25205951539857
+  },
+  {
+   "region": "US winter wheat (harvested)",
+   "factors": "IPCC dry (Montana dryland)",
+   "X": 0.25,
+   "kgN": 22.55,
+   "ha": 2112500.0,
+   "ktN": 47.636875,
+   "money_M": 74.78989375,
+   "currency": "US$",
+   "ktCO2e_onfarm": 190.00764007343426,
+   "ktCO2e_total": 294.33239632343424
+  },
+  {
+   "region": "US winter wheat (harvested)",
+   "factors": "IPCC aggregated default",
+   "X": 0.01,
+   "kgN": 5.255,
+   "ha": 84500.0,
+   "ktN": 0.4440475,
+   "money_M": 0.6971545750000001,
+   "currency": "US$",
+   "ktCO2e_onfarm": 3.248621079415631,
+   "ktCO2e_total": 4.221085104415631
+  },
+  {
+   "region": "US winter wheat (harvested)",
+   "factors": "IPCC aggregated default",
+   "X": 0.01,
+   "kgN": 13.58,
+   "ha": 84500.0,
+   "ktN": 1.14751,
+   "money_M": 1.8015907000000002,
+   "currency": "US$",
+   "ktCO2e_onfarm": 8.395104521115941,
+   "ktCO2e_total": 10.90815142111594
+  },
+  {
+   "region": "US winter wheat (harvested)",
+   "factors": "IPCC aggregated default",
+   "X": 0.01,
+   "kgN": 22.55,
+   "ha": 84500.0,
+   "ktN": 1.905475,
+   "money_M": 2.99159575,
+   "currency": "US$",
+   "ktCO2e_onfarm": 13.940324517758798,
+   "ktCO2e_total": 18.113314767758798
+  },
+  {
+   "region": "US winter wheat (harvested)",
+   "factors": "IPCC aggregated default",
+   "X": 0.05,
+   "kgN": 5.255,
+   "ha": 422500.0,
+   "ktN": 2.2202375,
+   "money_M": 3.485772875,
+   "currency": "US$",
+   "ktCO2e_onfarm": 16.243105397078157,
+   "ktCO2e_total": 21.105425522078157
+  },
+  {
+   "region": "US winter wheat (harvested)",
+   "factors": "IPCC aggregated default",
+   "X": 0.05,
+   "kgN": 13.58,
+   "ha": 422500.0,
+   "ktN": 5.73755,
+   "money_M": 9.0079535,
+   "currency": "US$",
+   "ktCO2e_onfarm": 41.975522605579705,
+   "ktCO2e_total": 54.5407571055797
+  },
+  {
+   "region": "US winter wheat (harvested)",
+   "factors": "IPCC aggregated default",
+   "X": 0.05,
+   "kgN": 22.55,
+   "ha": 422500.0,
+   "ktN": 9.527375,
+   "money_M": 14.95797875,
+   "currency": "US$",
+   "ktCO2e_onfarm": 69.701622588794,
+   "ktCO2e_total": 90.56657383879397
+  },
+  {
+   "region": "US winter wheat (harvested)",
+   "factors": "IPCC aggregated default",
+   "X": 0.1,
+   "kgN": 5.255,
+   "ha": 845000.0,
+   "ktN": 4.440475,
+   "money_M": 6.97154575,
+   "currency": "US$",
+   "ktCO2e_onfarm": 32.486210794156314,
+   "ktCO2e_total": 42.210851044156314
+  },
+  {
+   "region": "US winter wheat (harvested)",
+   "factors": "IPCC aggregated default",
+   "X": 0.1,
+   "kgN": 13.58,
+   "ha": 845000.0,
+   "ktN": 11.4751,
+   "money_M": 18.015907,
+   "currency": "US$",
+   "ktCO2e_onfarm": 83.95104521115941,
+   "ktCO2e_total": 109.0815142111594
+  },
+  {
+   "region": "US winter wheat (harvested)",
+   "factors": "IPCC aggregated default",
+   "X": 0.1,
+   "kgN": 22.55,
+   "ha": 845000.0,
+   "ktN": 19.05475,
+   "money_M": 29.9159575,
+   "currency": "US$",
+   "ktCO2e_onfarm": 139.403245177588,
+   "ktCO2e_total": 181.13314767758794
+  },
+  {
+   "region": "US winter wheat (harvested)",
+   "factors": "IPCC aggregated default",
+   "X": 0.25,
+   "kgN": 5.255,
+   "ha": 2112500.0,
+   "ktN": 11.1011875,
+   "money_M": 17.428864375,
+   "currency": "US$",
+   "ktCO2e_onfarm": 81.21552698539078,
+   "ktCO2e_total": 105.52712761039076
+  },
+  {
+   "region": "US winter wheat (harvested)",
+   "factors": "IPCC aggregated default",
+   "X": 0.25,
+   "kgN": 13.58,
+   "ha": 2112500.0,
+   "ktN": 28.68775,
+   "money_M": 45.0397675,
+   "currency": "US$",
+   "ktCO2e_onfarm": 209.87761302789852,
+   "ktCO2e_total": 272.7037855278985
+  },
+  {
+   "region": "US winter wheat (harvested)",
+   "factors": "IPCC aggregated default",
+   "X": 0.25,
+   "kgN": 22.55,
+   "ha": 2112500.0,
+   "ktN": 47.636875,
+   "money_M": 74.78989375,
+   "currency": "US$",
+   "ktCO2e_onfarm": 348.50811294397,
+   "ktCO2e_total": 452.8328691939699
+  }
+ ],
+ "context": {
+  "AU_wheat_N_kt_at_45kg": 558.45,
+  "US_ww_N_kt": 776.745
+ },
+ "T11": [
+  {
+   "scenario": "Surplus",
+   "cut_share": 0.5904,
+   "lossgt_share": 0.243,
+   "kgN": 22.55,
+   "N_value_USD_ha": 35.4035,
+   "loss_lower_bound_USD_ha": 5.163728849280001,
+   "net_upper_bound_USD_ha": 30.23977115072,
+   "breakeven_mean_loss_of_bad_cuts": 0.34280944094243493
+  },
+  {
+   "scenario": "Heterogeneous",
+   "cut_share": 0.4667,
+   "lossgt_share": 0.4343,
+   "kgN": 15.85,
+   "N_value_USD_ha": 24.8845,
+   "loss_lower_bound_USD_ha": 7.295220732644002,
+   "net_upper_bound_USD_ha": 17.589279267355998,
+   "breakeven_mean_loss_of_bad_cuts": 0.17055344116353507
+  },
+  {
+   "scenario": "N-limited (negative control)",
+   "cut_share": 0.1047,
+   "lossgt_share": 0.9713,
+   "kgN": 1.848,
+   "N_value_USD_ha": 2.9013600000000004,
+   "loss_lower_bound_USD_ha": 3.6602510771640007,
+   "net_upper_bound_USD_ha": -0.7588910771640003,
+   "breakeven_mean_loss_of_bad_cuts": 0.039633346713581236
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "checks": {
+  "a_end_lines": {
+   "END H2 rc 0": true,
+   "END H5 rc 0": true,
+   "END H1 cheap rc 0": true,
+   "END H1 costly rc 0": true,
+   "LAUNCH_NS: ALL BLOCKS DONE": true
+  },
+  "b_meta_counts": {
+   "H2_cheap": {
+    "meta_tasks": 48000,
+    "expected": 48000,
+    "pass": true
+   },
+   "pureS2_fix": {
+    "meta_tasks": 8000,
+    "expected": 8000,
+    "pass": true
+   },
+   "H1_cheap": {
+    "meta_tasks": 30000,
+    "expected": 30000,
+    "pass": true
+   },
+   "H1_costly": {
+    "meta_tasks": 6000,
+    "expected": 6000,
+    "pass": true
+   },
+   "H5": {
+    "worlds": 2000,
+    "expected": 2000,
+    "pass": true
+   }
+  },
+  "c_errors_log": {
+   "H2_cheap": null,
+   "pureS2_fix": null,
+   "H1_cheap": null,
+   "H1_costly": null,
+   "H5": null,
+   "pass": true
+  },
+  "d_integrity": {
+   "H2_cheap": [
+    {
+     "file": "rows_18536_1794501831.jsonl.gz",
+     "status": "OK",
+     "lines": 1104000
+    }
+   ],
+   "pureS2_fix": [
+    {
+     "file": "rows_18536_1794501831.jsonl.gz",
+     "status": "OK",
+     "lines": 184000
+    }
+   ],
+   "H1_cheap": [
+    {
+     "file": "rows_2516_1794537781.jsonl.gz",
+     "status": "OK",
+     "lines": 1302000
+    }
+   ],
+   "H1_costly": [
+    {
+     "file": "rows_4388_1794552727.jsonl.gz",
+     "status": "OK",
+     "lines": 188400
+    }
+   ],
+   "H5": [
+    {
+     "file": "rows_8736_1794526320.jsonl.gz",
+     "status": "OK",
+     "lines": 2000
+    }
+   ],
+   "pass": true
+  },
+  "e_keys": {
+   "H2_cheap": {
+    "data_tasks_without_meta": 0,
+    "duplicate_data_keys": 0,
+    "pass": true
+   },
+   "pureS2_fix": {
+    "data_tasks_without_meta": 0,
+    "duplicate_data_keys": 0,
+    "pass": true
+   },
+   "H1_cheap": {
+    "data_tasks_without_meta": 0,
+    "duplicate_data_keys": 0,
+    "pass": true
+   },
+   "H1_costly": {
+    "data_tasks_without_meta": 0,
+    "duplicate_data_keys": 0,
+    "pass": true
+   },
+   "H5": {
+    "duplicate_worlds": 0,
+    "pass": true
+   }
+  }
+ },
+ "all_pass": true,
+ "code_sha256": "cc15b731dbd8a0bb27ffcbe1c20f0bcebc132e56519751d8674b6d5a29b0a48e"
+}

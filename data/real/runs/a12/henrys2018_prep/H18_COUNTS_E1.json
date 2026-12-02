@@ -1,0 +1,54 @@
+{
+ "ensemble_1": {
+  "fold_a_evaluated_with_lambda_selected_on_b": {
+   "n_fold": 34,
+   "n_recommended_lower": 13,
+   "n_prescribed": 0
+  },
+  "fold_b_evaluated_with_lambda_selected_on_a": {
+   "n_fold": 40,
+   "n_recommended_lower": 14,
+   "n_prescribed": 0
+  },
+  "deployed_full_CAL": {
+   "n_cal": 74,
+   "n_prescribed_cal": 0,
+   "prescribed_share_cal": 0.0
+  },
+  "lambda_hat_selected_on_fold_a": "inf",
+  "lambda_hat_selected_on_fold_b": "inf",
+  "lambda_hat_deployed": "inf",
+  "label": "INCONCLUSIVE"
+ },
+ "ensemble_2": {
+  "fold_a_evaluated_with_lambda_selected_on_b": {
+   "n_fold": 34,
+   "n_recommended_lower": 13,
+   "n_prescribed": 0
+  },
+  "fold_b_evaluated_with_lambda_selected_on_a": {
+   "n_fold": 40,
+   "n_recommended_lower": 14,
+   "n_prescribed": 0
+  },
+  "deployed_full_CAL": {
+   "n_cal": 74,
+   "n_prescribed_cal": 0,
+   "prescribed_share_cal": 0.0
+  },
+  "lambda_hat_selected_on_fold_a": "inf",
+  "lambda_hat_selected_on_fold_b": "inf",
+  "lambda_hat_deployed": "inf",
+  "label": "INCONCLUSIVE"
+ },
+ "ensembles_agree": true,
+ "consistency_with_verdict_json": "EXACT (asserted, both ensembles)",
+ "tag": "E1",
+ "h18_out_sha256": "b152cbd67d16c9289a3083f486fb896b82b0f09a37d04b9cf095666c9f4e908d",
+ "verdict_sha256": "37fb255b9f4407f45d6568ec111dfda4833bf7c6f17484585c20ca3015fc2ca9",
+ "code_sha256": {
+  "v3_a12_h18_counts.py": "686315b2d18af017a2ddd94b5676479d9c7bea2e4c00faece9c1a1204c68ad14",
+  "v3_a12_h18.py": "e3aa2a8861d7deea00d9d6e4eb060490296b97506fa50eb481cf72a1adcf3696",
+  "v3_a12_h18_cells.py": "d47166a31b41f65900b0ce00530855364119ab26524db30592eb7909e13bd62e"
+ }
+}

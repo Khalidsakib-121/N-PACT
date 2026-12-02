@@ -1,0 +1,78 @@
+{
+ "eps": 0.2,
+ "implementation": "npact/evaluation/v3/v3_core.py crc_fixedcount / crc_fixedcount_percell (sha256 8d22507c958a599a0308f2683537b5b531c311381c64781dacb76e8ae301531a)",
+ "A_two_groups_no_failure": {
+  "groups_(atom,k,u)": [
+   [
+    1,
+    5,
+    10
+   ],
+   [
+    0,
+    1,
+    1
+   ]
+  ],
+  "observed_failure_margins": [],
+  "zero_failure_floor": "13/66",
+  "zero_failure_floor_4dp": 0.197,
+  "lambda_hat_rule3": 1.0,
+  "lambda_hat_closed_form": 1.0,
+  "cells_cut_rule3": 17,
+  "lambda_by_group_rule4": {
+   "0": "inf",
+   "1": 1.0
+  }
+ },
+ "B_one_observed_failure": {
+  "groups_(atom,k,u)": [
+   [
+    1,
+    5,
+    10
+   ],
+   [
+    0,
+    1,
+    1
+   ]
+  ],
+  "observed_failure_margins": [
+   3.0
+  ],
+  "zero_failure_floor": "13/66",
+  "zero_failure_floor_4dp": 0.197,
+  "lambda_hat_rule3": 4.0,
+  "lambda_hat_closed_form": 4.0,
+  "cells_cut_rule3": 14,
+  "lambda_by_group_rule4": {
+   "0": "inf",
+   "1": 4.0
+  }
+ },
+ "C_henrys2018_counts": {
+  "groups_(atom,k,u)": [
+   [
+    1,
+    5,
+    21
+   ],
+   [
+    0,
+    0,
+    1
+   ]
+  ],
+  "observed_failure_margins": [],
+  "zero_failure_floor": "9/44",
+  "zero_failure_floor_4dp": 0.2045,
+  "lambda_hat_rule3": "inf",
+  "lambda_hat_closed_form": "inf",
+  "cells_cut_rule3": 0,
+  "lambda_by_group_rule4": {
+   "0": "inf",
+   "1": 1.0
+  }
+ }
+}

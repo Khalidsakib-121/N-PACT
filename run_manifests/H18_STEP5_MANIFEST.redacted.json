@@ -1,0 +1,148 @@
+{
+ "yield_file": "FarmerI_YL18_YLD_2018_henrys.zip",
+ "yield_sha256_reasserted": "db4e0a1afd1d6d2edf38a0cf3149dbe74106ca32f8c3fb1c80062a592a2c204f",
+ "reasserted_utc": "2026-11-12T11:25:39Z",
+ "go": "DEV-R4-42 RE-GO",
+ "steps": [
+  {
+   "step": "(1)",
+   "cmd": "v3/v3_a12_h18_extract2.py run --go",
+   "rc": 0,
+   "wall_s": 29.9,
+   "stdout_tail": [
+    "written <archive>\\06_evaluation\\v3\\runs\\a12\\henrys2018_prep\\H18_OUT_112.csv b152cbd67d16c9289a3083f486fb896b82b0f09a37d04b9cf095666c9f4e908d | missing 0"
+   ],
+   "outputs": {
+    "H18_OUT_112.csv": "b152cbd67d16c9289a3083f486fb896b82b0f09a37d04b9cf095666c9f4e908d",
+    "H18_OUT_MANIFEST.json": "c7fcd9a193c52ae3623722815e447921243f7be041a8a6a801e5753484444698"
+   }
+  },
+  {
+   "step": "(2)",
+   "cmd": "v3/v3_a12_h18_cells.py derive5m --outcomes <archive>\\06_evaluation\\v3\\runs\\a12\\henrys2018_prep\\H18_OUT_112.csv --out <archive>\\06_evaluation\\v3\\runs\\a12\\henrys2018_prep\\H18_OUT_112_5M.csv",
+   "rc": 0,
+   "wall_s": 13.9,
+   "stdout_tail": [
+    "derived <archive>\\06_evaluation\\v3\\runs\\a12\\henrys2018_prep\\H18_OUT_112_5M.csv 977b899a5212441d07ec59cf37e659edba0c01cc186a5e19055de4dfb67b8d98"
+   ],
+   "outputs": {
+    "H18_OUT_112_5M.csv": "977b899a5212441d07ec59cf37e659edba0c01cc186a5e19055de4dfb67b8d98"
+   }
+  },
+  {
+   "step": "(3)",
+   "cmd": "v3/v3_a12_h18.py run --outcomes <archive>\\06_evaluation\\v3\\runs\\a12\\henrys2018_prep\\H18_OUT_112.csv --out <archive>\\06_evaluation\\v3\\runs\\a12\\henrys2018_prep\\H18_VERDICT.json",
+   "rc": 0,
+   "wall_s": 342.0,
+   "stdout_tail": [
+    "written <archive>\\06_evaluation\\v3\\runs\\a12\\henrys2018_prep\\H18_VERDICT.json 37fb255b9f4407f45d6568ec111dfda4833bf7c6f17484585c20ca3015fc2ca9"
+   ],
+   "outputs": {
+    "H18_VERDICT.json": "37fb255b9f4407f45d6568ec111dfda4833bf7c6f17484585c20ca3015fc2ca9"
+   }
+  },
+  {
+   "step": "(4)",
+   "cmd": "v3/v3_a12_h18.py run --outcomes <archive>\\06_evaluation\\v3\\runs\\a12\\henrys2018_prep\\H18_OUT_112_5M.csv --out <archive>\\06_evaluation\\v3\\runs\\a12\\henrys2018_prep\\H18_VERDICT_5M.json",
+   "rc": 0,
+   "wall_s": 298.8,
+   "stdout_tail": [
+    "written <archive>\\06_evaluation\\v3\\runs\\a12\\henrys2018_prep\\H18_VERDICT_5M.json 8b1e6b2643a59dbacb89a214d791c19eabf96c6491c37949b605aec48e576946"
+   ],
+   "outputs": {
+    "H18_VERDICT_5M.json": "8b1e6b2643a59dbacb89a214d791c19eabf96c6491c37949b605aec48e576946"
+   }
+  },
+  {
+   "step": "(5)",
+   "cmd": "v3/v3_a12_h18_cells.py run --go --outcomes <archive>\\06_evaluation\\v3\\runs\\a12\\henrys2018_prep\\H18_OUT_112.csv --verdict <archive>\\06_evaluation\\v3\\runs\\a12\\henrys2018_prep\\H18_VERDICT.json --tag E1",
+   "rc": 1,
+   "wall_s": 186.1,
+   "stdout_tail": [],
+   "outputs": {
+    "H18_CELLS_E1.csv": "2b187a491990f5245e51c2e89065d86986e4aa7e17a03bedfbbe0456cafe61b4",
+    "H18_CELLS_E1_META.json": "7c27bef03075056e0baf4ebd01094fe974b4e40ca488241f2abbf4088da5163e",
+    "H18_CELLS_E1_PROVENANCE.json": "b807097158c56ce32fc8d54e8b64e254bc3588eabe17340650342b664b880135"
+   },
+   "stderr_tail": [
+    "Traceback (most recent call last):",
+    "  File \"<archive>\\06_evaluation\\v3\\v3_a12_h18_cells.py\", line 152, in <module>",
+    "    main()",
+    "  File \"<archive>\\06_evaluation\\v3\\v3_a12_h18_cells.py\", line 148, in main",
+    "    fc, fm, meta = export(a.outcomes, a.verdict, a.tag, P_DIR, sens=(a.tag == \"E1_5M\")); print(\"written\", fc, meta[\"cells_sha256\"], fm)",
+    "                                                                                                              ~~~~^^^^^^^^^^^^^^^^",
+    "KeyError: 'cells_sha256'"
+   ]
+  },
+  {
+   "step": "(5) rerun",
+   "cmd": "v3/v3_a12_h18_cells2.py --go --outcomes <archive>\\06_evaluation\\v3\\runs\\a12\\henrys2018_prep\\H18_OUT_112.csv --verdict <archive>\\06_evaluation\\v3\\runs\\a12\\henrys2018_prep\\H18_VERDICT.json --tag E1",
+   "rc": 0,
+   "wall_s": 238.9,
+   "stdout_tail": [
+    "written <archive>\\06_evaluation\\v3\\runs\\a12\\henrys2018_prep\\H18_CELLS_E1.csv 2b187a491990f5245e51c2e89065d86986e4aa7e17a03bedfbbe0456cafe61b4 <archive>\\06_evaluation\\v3\\runs\\a12\\henrys2018_prep\\H18_CELLS_E1_META.json 7c27bef03075056e0baf4ebd01094fe974b4e40ca488241f2abbf4088da5163e"
+   ],
+   "outputs": {
+    "H18_CELLS_E1.csv": "2b187a491990f5245e51c2e89065d86986e4aa7e17a03bedfbbe0456cafe61b4",
+    "H18_CELLS_E1_META.json": "7c27bef03075056e0baf4ebd01094fe974b4e40ca488241f2abbf4088da5163e",
+    "H18_CELLS_E1_PROVENANCE.json": "b807097158c56ce32fc8d54e8b64e254bc3588eabe17340650342b664b880135"
+   },
+   "byte_identical_to_step5": {
+    "H18_CELLS_E1.csv": true,
+    "H18_CELLS_E1_META.json": true,
+    "H18_CELLS_E1_PROVENANCE.json": true
+   }
+  },
+  {
+   "step": "(6)",
+   "cmd": "v3/v3_a12_h18_cells2.py --go --outcomes <archive>\\06_evaluation\\v3\\runs\\a12\\henrys2018_prep\\H18_OUT_112_5M.csv --verdict <archive>\\06_evaluation\\v3\\runs\\a12\\henrys2018_prep\\H18_VERDICT_5M.json --tag E1_5M",
+   "rc": 0,
+   "wall_s": 179.5,
+   "stdout_tail": [
+    "written <archive>\\06_evaluation\\v3\\runs\\a12\\henrys2018_prep\\H18_CELLS_E1_5M.csv cf52d723809bd662fe301ef49edd66847594fe6686e50a9e3a289a45758f4e8f <archive>\\06_evaluation\\v3\\runs\\a12\\henrys2018_prep\\H18_CELLS_E1_5M_META.json 7b4df794c0f4f3ccc055f591bf6a7d3cdfd43f30f75fa5f84457227d32f13826"
+   ],
+   "outputs": {
+    "H18_CELLS_E1_5M.csv": "cf52d723809bd662fe301ef49edd66847594fe6686e50a9e3a289a45758f4e8f",
+    "H18_CELLS_E1_5M_META.json": "7b4df794c0f4f3ccc055f591bf6a7d3cdfd43f30f75fa5f84457227d32f13826",
+    "H18_CELLS_E1_5M_PROVENANCE.json": "faafaf4c61ac0f80c60c0917314b27b7fa6087adf543c47239822b183b89a8d6"
+   }
+  },
+  {
+   "step": "(6a)",
+   "cmd": "v3/v3_a12_h18_counts.py run --go --outcomes <archive>\\06_evaluation\\v3\\runs\\a12\\henrys2018_prep\\H18_OUT_112.csv --verdict <archive>\\06_evaluation\\v3\\runs\\a12\\henrys2018_prep\\H18_VERDICT.json --tag E1",
+   "rc": 0,
+   "wall_s": 277.8,
+   "stdout_tail": [
+    "written <archive>\\06_evaluation\\v3\\runs\\a12\\henrys2018_prep\\H18_COUNTS_E1.json bb7452a6f46a0bb0174947261e071a639488b8e69fa252487db49034a97051e4"
+   ],
+   "outputs": {
+    "H18_COUNTS_E1.json": "bb7452a6f46a0bb0174947261e071a639488b8e69fa252487db49034a97051e4"
+   }
+  },
+  {
+   "step": "(6b)",
+   "cmd": "v3/v3_a12_h18_counts.py run --go --outcomes <archive>\\06_evaluation\\v3\\runs\\a12\\henrys2018_prep\\H18_OUT_112_5M.csv --verdict <archive>\\06_evaluation\\v3\\runs\\a12\\henrys2018_prep\\H18_VERDICT_5M.json --tag E1_5M",
+   "rc": 0,
+   "wall_s": 132.9,
+   "stdout_tail": [
+    "written <archive>\\06_evaluation\\v3\\runs\\a12\\henrys2018_prep\\H18_COUNTS_E1_5M.json 46b62ca0619c0f58fc3fa2697319f8d0e592cd7c9c51cbc7ea85f7a4206aa186"
+   ],
+   "outputs": {
+    "H18_COUNTS_E1_5M.json": "46b62ca0619c0f58fc3fa2697319f8d0e592cd7c9c51cbc7ea85f7a4206aa186"
+   }
+  },
+  {
+   "step": "(7)",
+   "cmd": "v3/v3_a12_h18_sens.py run --go --outcomes <archive>\\06_evaluation\\v3\\runs\\a12\\henrys2018_prep\\H18_OUT_112.csv",
+   "rc": 0,
+   "wall_s": 361.7,
+   "stdout_tail": [
+    "written <archive>\\06_evaluation\\v3\\runs\\a12\\henrys2018_prep\\H18_SENS_UNSNAPPED.json fc16bddbff5814ef8a4c98efa3d1ca9e821e41c4e38738c3e0c9fc45a553c489"
+   ],
+   "outputs": {
+    "H18_SENS_UNSNAPPED.json": "fc16bddbff5814ef8a4c98efa3d1ca9e821e41c4e38738c3e0c9fc45a553c489"
+   }
+  }
+ ],
+ "rego_DEV_R4_44_utc": "2026-11-12T11:47:22Z"
+}

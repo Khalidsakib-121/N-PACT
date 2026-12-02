@@ -1,0 +1,22 @@
+{
+ "eps": 0.2,
+ "ensemble": 1,
+ "orders": "0..63 ('V4-perm')",
+ "lambda_hat_deployed": "inf",
+ "delta": 3.3069225000000007,
+ "candidate_set": "restricted pi>=0.1",
+ "fold_mapping": "lambda_hat_selected_on_fold_a = JSON lambda_fold_a (selected on a, evaluates b); asserted via exact verdict reproduction",
+ "swapped_pairing_changes_verdict": null,
+ "consistency_with_verdict_json": "EXACT (asserted)",
+ "outcomes_file": "H18_OUT_112.csv",
+ "verdict_file": "H18_VERDICT.json",
+ "verdict_sha256": "37fb255b9f4407f45d6568ec111dfda4833bf7c6f17484585c20ca3015fc2ca9",
+ "cells_file": "H18_CELLS_E1.csv",
+ "cells_sha256": "2b187a491990f5245e51c2e89065d86986e4aa7e17a03bedfbbe0456cafe61b4",
+ "meta_sha256": "7c27bef03075056e0baf4ebd01094fe974b4e40ca488241f2abbf4088da5163e",
+ "code_sha256": {
+  "v3_a12_h18_cells.py": "d47166a31b41f65900b0ce00530855364119ab26524db30592eb7909e13bd62e",
+  "v3_a12_h18.py": "e3aa2a8861d7deea00d9d6e4eb060490296b97506fa50eb481cf72a1adcf3696",
+  "v3_a12_h18_extract.py": "4c4364d1de22111edbc3ec72887830d73ce86c958f2e37b99cb5607c4dd0e827"
+ }
+}

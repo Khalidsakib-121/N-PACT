@@ -1,0 +1,218 @@
+{
+ "N": 112,
+ "n_train": 38,
+ "n_cal": 74,
+ "folds": [
+  34,
+  40
+ ],
+ "delta": 3.3069225000000007,
+ "missing_total": 0,
+ "per_eps": {
+  "0.1": {
+   "label": "certification infeasible by design",
+   "candidate_set": "certification infeasible by design",
+   "analysed": false
+  },
+  "0.2": {
+   "candidate_set": "restricted pi>=0.1",
+   "ensembles": {
+    "1": {
+     "hi_missing_as_failure": 0.9083333333333332,
+     "lo_missing_as_success": 0.0,
+     "lo_literal_failure_imputed": 0.0,
+     "point_failure_imputed": 0.025,
+     "point_success_imputed": 0.025,
+     "label": "INCONCLUSIVE",
+     "U_per_fold": [
+      10,
+      12
+     ],
+     "cells_per_fold": [
+      2,
+      1
+     ],
+     "label_reported": "INCONCLUSIVE (nothing prescribed)",
+     "crossfit_any_prescribed": false,
+     "lambda_hat_deployed": "inf",
+     "lambda_fold_a": "inf",
+     "lambda_fold_b": "inf",
+     "recommended_share_cal": 0.36486486486486486,
+     "prescribed_share_all": 0.0,
+     "prescribed_share_cal": 0.0,
+     "n_saved_kg_ha_all_lbN": 0.0,
+     "n_saved_kg_ha_all_urea": 0.0,
+     "n_saved_kg_ha_cal_lbN": 0.0,
+     "n_saved_kg_ha_cal_urea": 0.0,
+     "n_saved_cert_kg_ha_lbN": 0.0,
+     "n_saved_cert_kg_ha_urea": 0.0,
+     "groups_deploy": [
+      {
+       "rate": 17.8,
+       "idx": 1,
+       "D": 1,
+       "k": 0,
+       "u": 1,
+       "S_observed_failures": 0,
+       "S_over_k": null,
+       "k_with_s_ge_lambda": 0,
+       "S_with_s_ge_lambda": 0,
+       "cut_total": 0,
+       "cut_eligible": 0,
+       "cut_observed_at_rec": 0,
+       "missing_observed_members": 0
+      },
+      {
+       "rate": 42.9,
+       "idx": 2,
+       "D": 26,
+       "k": 5,
+       "u": 21,
+       "S_observed_failures": 1,
+       "S_over_k": 0.2,
+       "k_with_s_ge_lambda": 0,
+       "S_with_s_ge_lambda": 0,
+       "cut_total": 0,
+       "cut_eligible": 0,
+       "cut_observed_at_rec": 0,
+       "missing_observed_members": 0
+      }
+     ],
+     "observed_failure_rate_all_observed_members": 0.2,
+     "observed_failure_rate_cut_observed_members": null,
+     "n_cut": 0,
+     "n_cut_eligible": 0,
+     "n_cut_observed_at_rec": 0
+    },
+    "2": {
+     "hi_missing_as_failure": 0.9083333333333332,
+     "lo_missing_as_success": 0.0,
+     "lo_literal_failure_imputed": 0.0,
+     "point_failure_imputed": 0.025,
+     "point_success_imputed": 0.025,
+     "label": "INCONCLUSIVE",
+     "U_per_fold": [
+      10,
+      12
+     ],
+     "cells_per_fold": [
+      2,
+      1
+     ],
+     "label_reported": "INCONCLUSIVE (nothing prescribed)",
+     "crossfit_any_prescribed": false,
+     "lambda_hat_deployed": "inf",
+     "lambda_fold_a": "inf",
+     "lambda_fold_b": "inf",
+     "recommended_share_cal": 0.36486486486486486,
+     "prescribed_share_all": 0.0,
+     "prescribed_share_cal": 0.0,
+     "n_saved_kg_ha_all_lbN": 0.0,
+     "n_saved_kg_ha_all_urea": 0.0,
+     "n_saved_kg_ha_cal_lbN": 0.0,
+     "n_saved_kg_ha_cal_urea": 0.0,
+     "n_saved_cert_kg_ha_lbN": 0.0,
+     "n_saved_cert_kg_ha_urea": 0.0,
+     "groups_deploy": [
+      {
+       "rate": 17.8,
+       "idx": 1,
+       "D": 1,
+       "k": 0,
+       "u": 1,
+       "S_observed_failures": 0,
+       "S_over_k": null,
+       "k_with_s_ge_lambda": 0,
+       "S_with_s_ge_lambda": 0,
+       "cut_total": 0,
+       "cut_eligible": 0,
+       "cut_observed_at_rec": 0,
+       "missing_observed_members": 0
+      },
+      {
+       "rate": 42.9,
+       "idx": 2,
+       "D": 26,
+       "k": 5,
+       "u": 21,
+       "S_observed_failures": 1,
+       "S_over_k": 0.2,
+       "k_with_s_ge_lambda": 0,
+       "S_with_s_ge_lambda": 0,
+       "cut_total": 0,
+       "cut_eligible": 0,
+       "cut_observed_at_rec": 0,
+       "missing_observed_members": 0
+      }
+     ],
+     "observed_failure_rate_all_observed_members": 0.2,
+     "observed_failure_rate_cut_observed_members": null,
+     "n_cut": 0,
+     "n_cut_eligible": 0,
+     "n_cut_observed_at_rec": 0
+    }
+   },
+   "primary_label": "INCONCLUSIVE"
+  }
+ },
+ "e1_cells_max_abs_diff_tau": 7.105427357601002e-15,
+ "e1_cells_dhat_column_sample": [
+  42.9,
+  42.9,
+  42.9
+ ],
+ "checks": {
+  "delta": true,
+  "sizes": true,
+  "eps0.1_infeasible": true,
+  "e1_hi_missing_as_failure": true,
+  "e1_lo_missing_as_success": true,
+  "e1_lo_literal_failure_imputed": true,
+  "e1_point_failure_imputed": true,
+  "e1_point_success_imputed": true,
+  "e1_recommended_share_cal": true,
+  "e1_prescribed_share_all": true,
+  "e1_prescribed_share_cal": true,
+  "e1_n_saved_kg_ha_all_lbN": true,
+  "e1_n_saved_kg_ha_cal_lbN": true,
+  "e1_n_saved_cert_kg_ha_lbN": true,
+  "e1_label": true,
+  "e1_U_per_fold": true,
+  "e1_cells_per_fold": true,
+  "e1_lambda_hat_deployed": true,
+  "e1_lambda_fold_a": true,
+  "e1_lambda_fold_b": true,
+  "e1_cells_dhat": true,
+  "e1_cells_g": true,
+  "e1_cells_tau": true,
+  "e2_hi_missing_as_failure": true,
+  "e2_lo_missing_as_success": true,
+  "e2_lo_literal_failure_imputed": true,
+  "e2_point_failure_imputed": true,
+  "e2_point_success_imputed": true,
+  "e2_recommended_share_cal": true,
+  "e2_prescribed_share_all": true,
+  "e2_prescribed_share_cal": true,
+  "e2_n_saved_kg_ha_all_lbN": true,
+  "e2_n_saved_kg_ha_cal_lbN": true,
+  "e2_n_saved_cert_kg_ha_lbN": true,
+  "e2_label": true,
+  "e2_U_per_fold": true,
+  "e2_cells_per_fold": true,
+  "e2_lambda_hat_deployed": true,
+  "e2_lambda_fold_a": true,
+  "e2_lambda_fold_b": true,
+  "primary_label": true
+ },
+ "PASS": true,
+ "created_utc": "2026-11-29T12:42:27Z",
+ "wall_s": 47.5,
+ "spec_sha256": "595340c252a4a840e4687202baf14964e55971f8aa2dfae11ba127334a875ac7",
+ "production_verdict_sha256": "37fb255b9f4407f45d6568ec111dfda4833bf7c6f17484585c20ca3015fc2ca9",
+ "outcomes_sha256": "b152cbd67d16c9289a3083f486fb896b82b0f09a37d04b9cf095666c9f4e908d",
+ "code_sha256": {
+  "xs_common.py": "ec3ade8b2850e639e63f7e12d0a9d1cf39a94dcc73f28f8ce20be4220595db0f",
+  "xs_rule.py": "08cad21a7c87da60c0a6c2aea80c28a15477d2012d5de51a9bea6a7aa7856b0e",
+  "xs_selfcheck.py": "4a50f66d3293b84ce7d32a5ab165ade61ce28f604ae240d9c631faecd0ee5ec0"
+ }
+}

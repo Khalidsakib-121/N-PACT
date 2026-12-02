@@ -1,0 +1,27 @@
+{
+ "treatment_input": "assigned_n_kg_ha",
+ "outcome": "observed_yield_t_ha",
+ "pre_treatment_covariates": [
+  "terrain_elevation_m",
+  "terrain_slope_deg",
+  "terrain_northness",
+  "terrain_eastness",
+  "preapplication_sentinel2_ndvi_median",
+  "preapplication_landsat_ndvi_median",
+  "previous_fallow_peak_ndvi",
+  "previous_crop_yield_t_ha"
+ ],
+ "grouping_only": [
+  "field_year",
+  "design_cell_id",
+  "stratum"
+ ],
+ "excluded_from_learning": [
+  "assignment_probability",
+  "standard_n_kg_ha",
+  "cell_x",
+  "cell_y",
+  "cell_width_m",
+  "cell_height_m"
+ ]
+}

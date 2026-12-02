@@ -1,0 +1,44 @@
+{
+ "created_utc": "2026-11-12T07:03:46Z",
+ "content": "DATA ONLY; no outcome value; no TRAIN/CAL split",
+ "column_order_learner": [
+  "rate_std",
+  "elev_m",
+  "slope_deg",
+  "northness",
+  "eastness",
+  "ndvi_pre_median",
+  "ls_ndvi_pre_median",
+  "prevseason_peak_ndvi",
+  "prev_yield_median"
+ ],
+ "files": {
+  "H18_DESIGN.json": {
+   "sha256": "07baf7542ade82224bacac84ee89e4b5c0dfc2498979141df771666322cd7b57",
+   "rows": null
+  },
+  "H18_REGION_113.csv": {
+   "sha256": "3a4d5111eff63d000524ba4abcd9a1a2e632c2e5ff845c7bee2c69753209450d",
+   "rows": 113
+  },
+  "H18_COV_R4SET9.csv": {
+   "sha256": "4b2bba3d92c77731005e7a64dc7bd00731f95ccdeffa17e60f029ee6240a7fcc",
+   "rows": 113
+  },
+  "TRAIN_POOL_DEV_R4SET9.csv": {
+   "sha256": "3c701f27d1686f44e02bf9232205013afccc04dff37fd8a6db7e1f821cb40379",
+   "rows": 369
+  }
+ },
+ "pool_by_field": {
+  "sec1east_2017": 121,
+  "sec1west_2016": 115,
+  "sec1west_2019": 68,
+  "sec35middle_2018": 65
+ },
+ "nan_token": "NaN",
+ "code_sha256": {
+  "v3_a12_v4real_export.py": "0df7b792c5ae314120e7450fafbcde8e1221611af35a8454cfa5461b5abb76f4",
+  "v3_realdata.py": "11602eb1ceca6d107e8d2e04483282f16443754dc72d06a723655785cc35dea6"
+ }
+}

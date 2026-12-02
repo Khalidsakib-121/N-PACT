@@ -1,0 +1,64 @@
+{
+ "created_utc": "2026-11-13T06:28:46+00:00",
+ "note": "DEV-R4-54c: V3-namespace confirmatory run, discarded with no endpoint read; hashes only",
+ "n_files": 14,
+ "digest_sha256": "07a31ae8fd3c55728e50abc12e764ac9b3ab33ab226e0399557ded0498791f40",
+ "files": {
+  "06_evaluation/v3/runs/a12/v4/gate_sets/SETS_GATE_V4SIM.jsonl": {
+   "bytes": 457915,
+   "sha256": "81f52fe7851fc461ccc77836875d0a56966c1d26b9efa60db1f5919e99a299b7"
+  },
+  "06_evaluation/v3/runs/a12/v4/gate_sets/SETS_GATE_V4SIM_META.json": {
+   "bytes": 153467,
+   "sha256": "950c3933063bfe42946d8071a247371db6fd498e8c4413d28134e8507c94138d"
+  },
+  "06_evaluation/v3/runs/a12/v4/gate_sets/SETS_RESTATE.json": {
+   "bytes": 314,
+   "sha256": "a0c8edebe1936d6a351bca92469a6cea8c7248fa093db8641b27d2215c5b5cb3"
+  },
+  "06_evaluation/v3/runs/a12/v4/H2_cheap/ERRORS.log": {
+   "bytes": 3839000,
+   "sha256": "2b9bf7af6b8288de38f14a944f57c8257a558b0bf2081d922970a2e522c28d3b"
+  },
+  "06_evaluation/v3/runs/a12/v4/H2_cheap/rows_24468_1794485832.jsonl.gz": {
+   "bytes": 15926211,
+   "sha256": "0393c9949f784bfd4836193c8dc18dc04001fe56454c6be1b0716272f8e6f19e"
+  },
+  "06_evaluation/v3/runs/a12/v4/H2_cheap/rows_26096_1794470826.jsonl.gz": {
+   "bytes": 17634893,
+   "sha256": "c94269e620a3a69339ee8a850adaf376fff210506673fb3e7dbaa38741a8ad65"
+  },
+  "06_evaluation/v3/runs/a12/v4/H5_SMOKE.json": {
+   "bytes": 1539,
+   "sha256": "a5536067e1afc9fa37eaed359a5f6171fd3aff556adb91b95ac9018a57b161c6"
+  },
+  "06_evaluation/v3/runs/a12/v4/LAUNCH.log": {
+   "bytes": 32798,
+   "sha256": "8e247414a24489a0538a8d7f07c79f26cf00c45d56e7c32a1d62fd9fd3af1d4f"
+  },
+  "06_evaluation/v3/runs/a12/v4/pureS2_fix/rows_1076_1794479603.jsonl.gz": {
+   "bytes": 5137294,
+   "sha256": "91183a67bdf42b2dab166798669a0a191112ea74161dbc9090099206e28429e5"
+  },
+  "06_evaluation/v3/runs/a12/v4/pureS2_fix_stdout.txt": {
+   "bytes": 2269,
+   "sha256": "840ec34f746ee6b5fb52d74665422aabd1378a8267d0e75b2e2eaf5f7eb6b30b"
+  },
+  "06_evaluation/v3/runs/a12/v4/SUPERVISOR.log": {
+   "bytes": 183,
+   "sha256": "862f58d5354fec04bc8fd2c6592f2834cdadbdea1c8d9f6b798072bafa2faed1"
+  },
+  "06_evaluation/v3/runs/a12/v4/TIMING_H1_cheap_P16.json": {
+   "bytes": 1084,
+   "sha256": "6e85bbd4910ff7080aba1e8fd39d7bc6019c74eb67a36d978537a18e2618fcd0"
+  },
+  "06_evaluation/v3/runs/a12/v4/TIMING_H2_cheap_P16.json": {
+   "bytes": 1149,
+   "sha256": "69957e7ad17c82833383b6c2ee45dd8ec49a66b5bacfd1a28185c7e553eb90c0"
+  },
+  "06_evaluation/v3/runs/a12/v4/WAITER.log": {
+   "bytes": 77,
+   "sha256": "36351ee5d34fcb0727ce79252e8222825490ac120ad7e3be322c23057e4d04f9"
+  }
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "_source": {
+  "V12_CALIBRATION_c.json": "4a7fae5ee4152dc5089354a0b2d5020bb835c8ce0b9d2e682ea72d6091a5555b",
+  "V12_CALIBRATION_c_B.json": "ce9d6625bd450d3db5d5b07715c19a59f6f04e25503561b60eabadf05ce65e29"
+ },
+ "_note": "parameters only (runner format), converted by the Developer; n_S = n_P = 1, n_T = 4 for every geometry; v1.1-like and pure-S2 are per-geometry sensitivity values; B geometries use the A-field median (transfer rule, H1 TPS only)",
+ "sec1east_2017": {
+  "rho_T": 0.87,
+  "phi_T": 0.0,
+  "rho_P": 0.815,
+  "rho_S": 0.882,
+  "rho_S_pure_S2": 0.596,
+  "rho_S_v11_like": 0.953,
+  "rho_S_zero": 0.0,
+  "rho_S_source": "Landsat",
+  "n_T": 4,
+  "n_P": 1,
+  "n_S": 1
+ },
+ "sec1west_2016": {
+  "rho_T": 0.925,
+  "phi_T": 0.6,
+  "rho_P": 0.697,
+  "rho_S": 0.047,
+  "rho_S_pure_S2": 0.0,
+  "rho_S_v11_like": 0.735,
+  "rho_S_zero": 0.0,
+  "rho_S_source": "Landsat",
+  "n_T": 4,
+  "n_P": 1,
+  "n_S": 1
+ },
+ "sec1west_2019": {
+  "rho_T": 0.611,
+  "phi_T": 0.6,
+  "rho_P": 0.512,
+  "rho_S": 0.613,
+  "rho_S_pure_S2": 0.0,
+  "rho_S_v11_like": 0.38,
+  "rho_S_zero": 0.0,
+  "rho_S_source": "Landsat",
+  "n_T": 4,
+  "n_P": 1,
+  "n_S": 1
+ },
+ "sec35middle_2018": {
+  "rho_T": 0.721,
+  "phi_T": 0.6,
+  "rho_P": 0.405,
+  "rho_S": 0.653,
+  "rho_S_pure_S2": 0.653,
+  "rho_S_v11_like": 0.664,
+  "rho_S_zero": 0.0,
+  "rho_S_source": "S2",
+  "n_T": 4,
+  "n_P": 1,
+  "n_S": 1
+ },
+ "_default": {
+  "rho_T": 0.7955,
+  "phi_T": 0.6,
+  "rho_P": 0.6045,
+  "rho_S": 0.633,
+  "n_T": 4,
+  "n_P": 1,
+  "n_S": 1,
+  "_rule": "B: median of A-field calibration (per parameter, across the 4 A-field geometries of V12_CALIBRATION_c)",
+  "_applies_to": [
+   "B:6D7C",
+   "B:B0CF"
+  ]
+ }
+}

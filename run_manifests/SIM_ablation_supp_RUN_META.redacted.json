@@ -1,0 +1,44 @@
+{
+ "started_utc": "2026-11-11T19:46:21Z",
+ "v3gen_sha256": "3abf95129167f4745ab4a41978a51346871b82271981354e022e74a0d858ac9b",
+ "grid_sha256": "dbfec333e9c7d9640714b6ceef1c8835ff510879bd90241a30ede4b8a39d9237",
+ "b_n": 0.0,
+ "n_tasks": 0,
+ "workers": 16,
+ "sim_comparator_cfg": {
+  "p9_trees": 300,
+  "p9_tune": false
+ },
+ "skip": [
+  "P1",
+  "P2",
+  "P3",
+  "P4",
+  "P5",
+  "P6",
+  "P8",
+  "P9",
+  "P9-full",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14"
+ ],
+ "smoke": false,
+ "stage": null,
+ "grid_file": "<archive>\\shared\\fixtures\\v3_generator\\CONFIG_GRID_SUPP_v2.json",
+ "ufeat": [
+  "elev_m",
+  "slope_deg",
+  "northness",
+  "eastness"
+ ],
+ "supp": false,
+ "code_sha256": {
+  "v3_core.py": "8d22507c958a599a0308f2683537b5b531c311381c64781dacb76e8ae301531a",
+  "v3_analysis.py": "71cb093e3b6a31ae2091acadb2b349eda3112da9f161ae9601733913c4ae489d",
+  "v3_comparators.py": "641760dfc513675cfc82efba304eb453536e5e3453a3ba9a4cb9ae0017fc4706",
+  "v3_sim_driver.py": "3e381916de4a67d6fddde8e929a856ebc92dd5b1440d2a5d30731583a3f34c2f"
+ }
+}

@@ -1,0 +1,61 @@
+config,geometry,design,knob,coverage,reason_code,in_Table_IV_and_VII,candidate_check_off_rule3_upper95_e0.1,candidate_check_off_method_upper95_e0.1,frozen_method_upper95_e0.1,candidate_check_off_rule3_upper95_e0.2,candidate_check_off_method_upper95_e0.2,frozen_method_upper95_e0.2
+A-field:sec1east_2017|D1|K0_base,A-field:sec1east_2017,D1,K0_base,covered by Theorem 1,T1_BASE,True,0.01882713648324709,0.01882713648324709,,0.1033300921231713,0.1033300921231713,0.1033087776668572
+A-field:sec1east_2017|D1|K10_binary_candidates,A-field:sec1east_2017,D1,K10_binary_candidates,covered by Theorem 1,T1_BASE,True,0.07042412355658997,0.07042412355658997,,0.15913949793629606,0.15913949793629606,0.15911872489865514
+A-field:sec1east_2017|D2|K0_base,A-field:sec1east_2017,D2,K0_base,covered by Theorem 1,T1_BASE,True,0.01490683426818802,0.01490683426818802,,0.10054701773148789,0.10054701773148789,0.10052674239323574
+A-field:sec1east_2017|D2|K10_binary_candidates,A-field:sec1east_2017,D2,K10_binary_candidates,covered by Theorem 1,T1_BASE,True,0.0687010600695716,0.0687010600695716,,0.15471803234481096,0.15471803234481096,0.15469796096835994
+A-field:sec1east_2017|D3|K0_base,A-field:sec1east_2017,D3,K0_base,covered by Theorem 1,T1_BASE,True,0.0,0.0,,0.0,0.0,0.0
+A-field:sec1east_2017|D3|K10_binary_candidates,A-field:sec1east_2017,D3,K10_binary_candidates,covered by Theorem 1,T1_BASE,True,0.0,0.0,,0.0,0.0,0.0
+A-field:sec1east_2017|D4|K0_base,A-field:sec1east_2017,D4,K0_base,covered by Theorem 1,T1_BASE,True,0.0,0.0,,0.0,0.0,0.0
+A-field:sec1east_2017|D4|K10_binary_candidates,A-field:sec1east_2017,D4,K10_binary_candidates,covered by Theorem 1,T1_BASE,True,0.0,0.0,,0.0,0.0,0.0
+A-field:sec1east_2017|D5|K0_base,A-field:sec1east_2017,D5,K0_base,covered by neither,N_D5,True,0.0,0.0,,0.0,0.0027348823781152883,0.0027332514531719053
+A-field:sec1east_2017|D5|K10_binary_candidates,A-field:sec1east_2017,D5,K10_binary_candidates,covered by neither,N_D5,True,0.0,0.0,,0.0,0.004332599130629944,0.004330154731439343
+A-field:sec1west_2016|D1|K0_base,A-field:sec1west_2016,D1,K0_base,covered by Theorem 1,T1_BASE,True,0.021368678546624158,0.021368678546624158,,0.09547156806745188,0.09547156806745188,0.09545063473930554
+A-field:sec1west_2016|D1|K10_binary_candidates,A-field:sec1west_2016,D1,K10_binary_candidates,covered by Theorem 1,T1_BASE,True,0.05796924920193831,0.05796924920193831,,0.15347490629005722,0.15347490629005722,0.15345308203863106
+A-field:sec1west_2016|D2|K0_base,A-field:sec1west_2016,D2,K0_base,covered by Theorem 1,T1_BASE,True,0.02086741132392239,0.02086741132392239,,0.10085012399635933,0.10085012399635933,0.10082947453311035
+A-field:sec1west_2016|D2|K10_binary_candidates,A-field:sec1west_2016,D2,K10_binary_candidates,covered by Theorem 1,T1_BASE,True,0.07198585455248344,0.07198585455248344,,0.1665643508100273,0.1665643508100273,0.16654151636221243
+A-field:sec1west_2016|D3|K0_base,A-field:sec1west_2016,D3,K0_base,covered by Theorem 1,T1_BASE,True,0.0,0.0,,0.0,0.0,0.0
+A-field:sec1west_2016|D3|K10_binary_candidates,A-field:sec1west_2016,D3,K10_binary_candidates,covered by Theorem 1,T1_BASE,True,0.0,0.0,,0.0,0.0,0.0
+A-field:sec1west_2016|D4|K0_base,A-field:sec1west_2016,D4,K0_base,covered by Theorem 1,T1_BASE,True,0.0,0.0,,0.0,0.0,0.0
+A-field:sec1west_2016|D4|K10_binary_candidates,A-field:sec1west_2016,D4,K10_binary_candidates,covered by Theorem 1,T1_BASE,True,0.0,0.0,,0.0,0.0,0.0
+A-field:sec1west_2016|D5|K0_base,A-field:sec1west_2016,D5,K0_base,covered by neither,N_D5,True,0.0,0.0,,0.0,0.0025988295266636072,0.00259719970541584
+A-field:sec1west_2016|D5|K10_binary_candidates,A-field:sec1west_2016,D5,K10_binary_candidates,covered by neither,N_D5,True,0.0,0.0,,0.0,0.0023435516853058764,0.0023420949648788048
+A-field:sec1west_2019|D1|K0_base,A-field:sec1west_2019,D1,K0_base,covered by Theorem 1,T1_BASE,True,0.0,0.0,,0.018452670933646925,0.018452670933646925,0.018439581147425624
+A-field:sec1west_2019|D1|K10_binary_candidates,A-field:sec1west_2019,D1,K10_binary_candidates,covered by Theorem 1,T1_BASE,True,0.0,0.0,,0.03440251384596991,0.03440251384596991,0.03438502273973141
+A-field:sec1west_2019|D2|K0_base,A-field:sec1west_2019,D2,K0_base,covered by Theorem 1,T1_BASE,True,0.0,0.0,,0.024051508737760602,0.024051508737760602,0.0240359599350735
+A-field:sec1west_2019|D2|K10_binary_candidates,A-field:sec1west_2019,D2,K10_binary_candidates,covered by Theorem 1,T1_BASE,True,0.0,0.0,,0.03212271067589726,0.03212271067589726,0.03210709136331185
+A-field:sec1west_2019|D3|K0_base,A-field:sec1west_2019,D3,K0_base,covered by Theorem 1,T1_BASE,True,0.0,0.0,,0.0,0.0,0.0
+A-field:sec1west_2019|D3|K10_binary_candidates,A-field:sec1west_2019,D3,K10_binary_candidates,covered by Theorem 1,T1_BASE,True,0.0,0.0,,0.0,0.0,0.0
+A-field:sec1west_2019|D4|K0_base,A-field:sec1west_2019,D4,K0_base,covered by Theorem 1,T1_BASE,True,0.0,0.0,,0.0,0.0,0.0
+A-field:sec1west_2019|D4|K10_binary_candidates,A-field:sec1west_2019,D4,K10_binary_candidates,covered by Theorem 1,T1_BASE,True,0.0,0.0,,0.0,0.0,0.0
+A-field:sec1west_2019|D5|K0_base,A-field:sec1west_2019,D5,K0_base,covered by neither,N_D5,True,0.0,0.0,,0.0,0.0,0.0
+A-field:sec1west_2019|D5|K10_binary_candidates,A-field:sec1west_2019,D5,K10_binary_candidates,covered by neither,N_D5,True,0.0,0.0,,0.0,0.0,0.0
+A-field:sec35middle_2018|D1|K0_base,A-field:sec35middle_2018,D1,K0_base,covered by Theorem 1,T1_BASE,True,0.007143762550915204,0.007143762550915204,,0.08745955415608775,0.08745955415608775,0.08743259495035496
+A-field:sec35middle_2018|D1|K10_binary_candidates,A-field:sec35middle_2018,D1,K10_binary_candidates,covered by Theorem 1,T1_BASE,True,0.006470320429764273,0.006470320429764273,,0.08771927918502767,0.08771927918502767,0.0876975149049174
+A-field:sec35middle_2018|D2|K0_base,A-field:sec35middle_2018,D2,K0_base,covered by Theorem 1,T1_BASE,True,0.0,0.0,,0.09150050878195812,0.09150050878195812,0.09147415349560947
+A-field:sec35middle_2018|D2|K10_binary_candidates,A-field:sec35middle_2018,D2,K10_binary_candidates,covered by Theorem 1,T1_BASE,True,0.0,0.0,,0.10888005289607486,0.10888005289607486,0.10885508169389546
+A-field:sec35middle_2018|D3|K0_base,A-field:sec35middle_2018,D3,K0_base,covered by Theorem 1,T1_BASE,True,0.0,0.0,,0.0,0.0,0.0
+A-field:sec35middle_2018|D3|K10_binary_candidates,A-field:sec35middle_2018,D3,K10_binary_candidates,covered by Theorem 1,T1_BASE,True,0.0,0.0,,0.0,0.0,0.0
+A-field:sec35middle_2018|D4|K0_base,A-field:sec35middle_2018,D4,K0_base,covered by Theorem 1,T1_BASE,True,0.0,0.0,,0.0,0.0,0.0
+A-field:sec35middle_2018|D4|K10_binary_candidates,A-field:sec35middle_2018,D4,K10_binary_candidates,covered by Theorem 1,T1_BASE,True,0.0,0.0,,0.0,0.0,0.0
+A-field:sec35middle_2018|D5|K0_base,A-field:sec35middle_2018,D5,K0_base,covered by neither,N_D5,True,0.0,0.0,,0.0,0.0,0.0
+A-field:sec35middle_2018|D5|K10_binary_candidates,A-field:sec35middle_2018,D5,K10_binary_candidates,covered by neither,N_D5,True,0.0,0.0,,0.0,0.0,0.0
+B:6D7C|D1|K0_base,B:6D7C,D1,K0_base,covered by Theorem 1,T1_BASE,False,0.020814001190225164,0.020814001190225164,,0.10537450649044738,0.10537450649044738,0.10534898070190743
+B:6D7C|D1|K10_binary_candidates,B:6D7C,D1,K10_binary_candidates,covered by Theorem 1,T1_BASE,False,0.021741850298702705,0.021741850298702705,,0.11185484101008474,0.11185484101008474,0.1118333163607122
+B:6D7C|D2|K0_base,B:6D7C,D2,K0_base,covered by Theorem 1,T1_BASE,False,0.010554814243013667,0.010554814243013667,,0.09065386542363583,0.09065386542363583,0.09062979959410603
+B:6D7C|D2|K10_binary_candidates,B:6D7C,D2,K10_binary_candidates,covered by Theorem 1,T1_BASE,False,0.013306025842655934,0.013306025842655934,,0.11226130856295059,0.11226130856295059,0.11223989371181768
+B:6D7C|D3|K0_base,B:6D7C,D3,K0_base,covered by Theorem 1,T1_BASE,False,0.0,0.0,,0.0,0.0,0.0
+B:6D7C|D3|K10_binary_candidates,B:6D7C,D3,K10_binary_candidates,covered by Theorem 1,T1_BASE,False,0.0,0.0,,0.0,0.0,0.0
+B:6D7C|D4|K0_base,B:6D7C,D4,K0_base,covered by Theorem 1,T1_BASE,False,0.0,0.0,,0.0,0.0,0.0
+B:6D7C|D4|K10_binary_candidates,B:6D7C,D4,K10_binary_candidates,covered by Theorem 1,T1_BASE,False,0.0,0.0,,0.0,0.0,0.0
+B:6D7C|D5|K0_base,B:6D7C,D5,K0_base,covered by neither,N_D5,False,0.0,0.0,,0.0,0.0,0.0
+B:6D7C|D5|K10_binary_candidates,B:6D7C,D5,K10_binary_candidates,covered by neither,N_D5,False,0.0,0.0,,0.0,0.0,0.0
+B:B0CF|D1|K0_base,B:B0CF,D1,K0_base,covered by Theorem 1,T1_BASE,False,0.02074441349160344,0.02074441349160344,,0.09699880299983306,0.09699880299983306,0.09697346805755057
+B:B0CF|D1|K10_binary_candidates,B:B0CF,D1,K10_binary_candidates,covered by Theorem 1,T1_BASE,False,0.023095750131729802,0.023095750131729802,,0.10907375510181185,0.10907375510181185,0.10905190868954284
+B:B0CF|D2|K0_base,B:B0CF,D2,K0_base,covered by Theorem 1,T1_BASE,False,0.010385397833222395,0.010385397833222395,,0.09590436594035553,0.09590436594035553,0.0958800415844302
+B:B0CF|D2|K10_binary_candidates,B:B0CF,D2,K10_binary_candidates,covered by Theorem 1,T1_BASE,False,0.01336098397461316,0.01336098397461316,,0.12170642014628376,0.12170642014628376,0.12168266354371281
+B:B0CF|D3|K0_base,B:B0CF,D3,K0_base,covered by Theorem 1,T1_BASE,False,0.0,0.0,,0.0,0.0,0.0
+B:B0CF|D3|K10_binary_candidates,B:B0CF,D3,K10_binary_candidates,covered by Theorem 1,T1_BASE,False,0.0,0.0,,0.0,0.0,0.0
+B:B0CF|D4|K0_base,B:B0CF,D4,K0_base,covered by Theorem 1,T1_BASE,False,0.0,0.0,,0.0,0.0,0.0
+B:B0CF|D4|K10_binary_candidates,B:B0CF,D4,K10_binary_candidates,covered by Theorem 1,T1_BASE,False,0.0,0.0,,0.0,0.0,0.0
+B:B0CF|D5|K0_base,B:B0CF,D5,K0_base,covered by neither,N_D5,False,0.0,0.0,,0.0,0.0,0.0
+B:B0CF|D5|K10_binary_candidates,B:B0CF,D5,K10_binary_candidates,covered by neither,N_D5,False,0.0,0.0,,0.0,0.0,0.0

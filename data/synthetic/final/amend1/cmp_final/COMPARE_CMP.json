@@ -1,0 +1,68 @@
+{
+ "rows_official": 648,
+ "rows_cleanroom": 648,
+ "rows_matched": 648,
+ "columns": {
+  "nonempty": {
+   "max_abs_diff": 0.0,
+   "rows_differing": 0
+  },
+  "share_cut_cal": {
+   "max_abs_diff": 0.0,
+   "rows_differing": 0
+  },
+  "n_saved_cal": {
+   "max_abs_diff": 0.0,
+   "rows_differing": 0
+  },
+  "R_realized": {
+   "max_abs_diff": 0.0,
+   "rows_differing": 0
+  },
+  "u_plus": {
+   "max_abs_diff": 0.0,
+   "rows_differing": 0
+  },
+  "mean_true_loss": {
+   "max_abs_diff": 0.0,
+   "rows_differing": 0
+  },
+  "share_true_loss_gt_delta": {
+   "max_abs_diff": 0.0,
+   "rows_differing": 0
+  },
+  "oracle_saved_cal": {
+   "max_abs_diff": 0.0,
+   "rows_differing": 0
+  },
+  "R_cert_mc": {
+   "max_abs_diff": 0.0,
+   "rows_differing": 0,
+   "rows_compared": 216
+  },
+  "R_cert_mc_se": {
+   "max_abs_diff": 0.0,
+   "rows_differing": 0,
+   "rows_compared": 216
+  },
+  "share_draws_nonempty": {
+   "max_abs_diff": 0.0,
+   "rows_differing": 0,
+   "rows_compared": 216
+  }
+ },
+ "by_method_mc_compared": {
+  "IIDCRC": 0,
+  "IPWCRC": 216,
+  "LTTGREG": 0
+ },
+ "rule_reproduces_presc_IPWCRC": {
+  "rows": 216,
+  "equal_1": 216
+ },
+ "rule_lam_equal_IPWCRC": {
+  "rows": 216,
+  "equal_1": 216
+ },
+ "verdict": "MATCH"
+}

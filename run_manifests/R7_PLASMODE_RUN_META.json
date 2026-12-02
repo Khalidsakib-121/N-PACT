@@ -1,0 +1,31 @@
+{
+ "script": "run_plasmode.py",
+ "script_sha256": "94a25ad2759ae31ff579d88c674a76a340486f5ede7234aa1ea33add4b1f0c20",
+ "lib_sha256": "ad3b07a93ef286d91fb98f640a217c319c2278c2cc47ab2c3bb63c4188b338dd",
+ "pins": {
+  "v3_core.py": "8d22507c958a599a0308f2683537b5b531c311381c64781dacb76e8ae301531a",
+  "v3_analysis.py": "71cb093e3b6a31ae2091acadb2b349eda3112da9f161ae9601733913c4ae489d",
+  "v3_sim_driver.py": "3e381916de4a67d6fddde8e929a856ebc92dd5b1440d2a5d30731583a3f34c2f",
+  "v3_a12_split.py": "b8dfa2efb2c005ed6cc2a3e6b2e3b2ab54366c31c0369baf76b13ac46b9f6835",
+  "v3_a12_runner.py": "c38dec609fc4fbffc89737034b070cc257a7285d88b771609bdc3b98f5556664",
+  "v3_a12_symm.py": "7a3b0834d9c3d6d97bfe4964ef8e9d37c50e1556ac9f9ec248b0097a79d775ac",
+  "r6_y4_rules.py": "c1660c7afc51ba3b2041abe25dda467d41927db7be32359e504c8710161977bb",
+  "r6_y4_placebo_v3.py": "e7df54c34cc2b049cd8aa683c8bddae387706a1b321435a66691e7a19275aef0",
+  "generator_v7.py": "3c650a6574804b6f7de1218f7976672bd5490189a6edb44e67ade1095563fc68"
+ },
+ "spec": "PLASMODE_SPEC.md",
+ "spec_sha256": "852f0667f19ade5c72935937e54eeb1c20c49fdd137c72fe1cb46f32bc5765c0",
+ "reps": 16,
+ "workers": 12,
+ "M_redraws": 2000,
+ "utc_start": "2026-11-29T13:05:00Z",
+ "utc_end": "2026-11-29T14:27:03Z",
+ "wall_s": 4922.8,
+ "worlds_planned": 2688,
+ "worlds_written_this_launch": 2688,
+ "stopped_at_wall": false,
+ "cpu_s_sum_worlds": 58558.1,
+ "python": "3.12.10",
+ "numpy": "2.2.6",
+ "sklearn": "1.7.2"
+}

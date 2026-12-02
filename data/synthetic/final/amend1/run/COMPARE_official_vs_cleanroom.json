@@ -1,0 +1,96 @@
+{
+ "rows_official": 144,
+ "rows_cleanroom": 144,
+ "rows_matched": 144,
+ "columns": {
+  "n": {
+   "max_abs_diff": 0.0,
+   "rows_differing": 0,
+   "fields_differing": []
+  },
+  "n_cal": {
+   "max_abs_diff": 0.0,
+   "rows_differing": 0,
+   "fields_differing": []
+  },
+  "lam": {
+   "max_abs_diff": 0.0,
+   "rows_differing": 0,
+   "fields_differing": []
+  },
+  "nonempty": {
+   "max_abs_diff": 0.0,
+   "rows_differing": 0,
+   "fields_differing": []
+  },
+  "share_cut_cal": {
+   "max_abs_diff": 0.0,
+   "rows_differing": 0,
+   "fields_differing": []
+  },
+  "n_saved_cal": {
+   "max_abs_diff": 0.0,
+   "rows_differing": 0,
+   "fields_differing": []
+  },
+  "R_realized": {
+   "max_abs_diff": 0.0,
+   "rows_differing": 0,
+   "fields_differing": []
+  },
+  "u_plus": {
+   "max_abs_diff": 0.0,
+   "rows_differing": 0,
+   "fields_differing": []
+  },
+  "R_cert_mc": {
+   "max_abs_diff": 0.0,
+   "rows_differing": 0,
+   "fields_differing": []
+  },
+  "R_cert_mc_se": {
+   "max_abs_diff": 0.0,
+   "rows_differing": 0,
+   "fields_differing": []
+  },
+  "share_draws_nonempty": {
+   "max_abs_diff": 0.0,
+   "rows_differing": 0,
+   "fields_differing": []
+  },
+  "mean_true_loss": {
+   "max_abs_diff": 0.0,
+   "rows_differing": 0,
+   "fields_differing": []
+  },
+  "share_true_loss_gt_delta": {
+   "max_abs_diff": 0.0,
+   "rows_differing": 0,
+   "fields_differing": []
+  },
+  "shortfall_at_std_cal": {
+   "max_abs_diff": 0.0,
+   "rows_differing": 0,
+   "fields_differing": []
+  },
+  "oracle_saved_cal": {
+   "max_abs_diff": 0.0,
+   "rows_differing": 0,
+   "fields_differing": []
+  },
+  "delta": {
+   "max_abs_diff": 0.0,
+   "rows_differing": 0,
+   "fields_differing": []
+  },
+  "lam_check_equal": {
+   "max_abs_diff": 0.0,
+   "rows_differing": 0,
+   "fields_differing": []
+  },
+  "scenario": {
+   "rows_differing": 0
+  }
+ },
+ "verdict": "MATCH"
+}

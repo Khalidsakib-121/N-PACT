@@ -1,0 +1,290 @@
+{
+ "stage": "2 (outcome stage)",
+ "spec_sha256": "595340c252a4a840e4687202baf14964e55971f8aa2dfae11ba127334a875ac7",
+ "stage1_Q_sha256": "ee3bf1e99c878c407ded2771216c5eb40f484f5e8141c48909341af1907df887",
+ "outcomes_sha256": "b152cbd67d16c9289a3083f486fb896b82b0f09a37d04b9cf095666c9f4e908d",
+ "delta_h16": 1.75075,
+ "missing_total": 0,
+ "per_eps": {
+  "0.2": {
+   "role": "primary",
+   "ensembles": {
+    "1": {
+     "hi_missing_as_failure": 0.9285714285714286,
+     "lo_missing_as_success": 0.0,
+     "lo_literal_failure_imputed": 0.0,
+     "point_failure_imputed": 0.0,
+     "point_success_imputed": 0.0,
+     "label": "INCONCLUSIVE",
+     "U_per_fold": [
+      1,
+      7
+     ],
+     "cells_per_fold": [
+      1,
+      1
+     ],
+     "label_reported": "INCONCLUSIVE (nothing prescribed)",
+     "crossfit_any_prescribed": false,
+     "lambda_hat_deployed": -19.861424687660822,
+     "lambda_fold_a": "inf",
+     "lambda_fold_b": "inf",
+     "recommended_share_cal": 0.11607142857142858,
+     "prescribed_share_all": 0.0625,
+     "prescribed_share_cal": 0.0625,
+     "n_saved_kg_ha_all_lbN": 2.2627159375,
+     "n_saved_kg_ha_all_urea": 1.04084933125,
+     "n_saved_kg_ha_cal_lbN": 2.2627159375,
+     "n_saved_kg_ha_cal_urea": 1.04084933125,
+     "n_saved_cert_kg_ha_lbN": 1.2929805357142858,
+     "n_saved_cert_kg_ha_urea": 0.5947710464285716,
+     "bound_at_lambda_hat": 0.16666666666666666,
+     "groups_deploy": [
+      {
+       "rate": 42.9,
+       "idx": 2,
+       "D": 13,
+       "k": 5,
+       "u": 8,
+       "S_observed_failures": 1,
+       "S_over_k": 0.2,
+       "k_with_s_ge_lambda": 3,
+       "S_with_s_ge_lambda": 0,
+       "cut_total": 7,
+       "cut_eligible": 4,
+       "cut_observed_at_rec": 3,
+       "missing_observed_members": 0
+      }
+     ],
+     "observed_failure_rate_all_observed_members": 0.2,
+     "observed_failure_rate_cut_observed_members": 0.0,
+     "n_cut": 7,
+     "n_cut_eligible": 4,
+     "n_cut_observed_at_rec": 3,
+     "cut_cell_ids": [
+      "henrys_2018_c00665",
+      "henrys_2018_c00699",
+      "henrys_2018_c00700",
+      "henrys_2018_c00731",
+      "henrys_2018_c01028",
+      "henrys_2018_c01094",
+      "henrys_2018_c01193"
+     ],
+     "cut_eligible_cell_ids": [
+      "henrys_2018_c00665",
+      "henrys_2018_c00699",
+      "henrys_2018_c01028",
+      "henrys_2018_c01193"
+     ],
+     "guarantee_statement": "R_cert <= 0.20 under (P) and (F), conditionally on the training information (henrys 2016 A3 core + DEV pool; no 2018 data) and the 2018 rate counts (Theorem 1)",
+     "realized_share_R_eligible": "UNOBSERVABLE (eligible cells were not observed at their recommended rate)"
+    },
+    "2": {
+     "hi_missing_as_failure": 0.9166666666666667,
+     "lo_missing_as_success": 0.0,
+     "lo_literal_failure_imputed": 0.0,
+     "point_failure_imputed": 0.0,
+     "point_success_imputed": 0.0,
+     "label": "INCONCLUSIVE",
+     "U_per_fold": [
+      1,
+      6
+     ],
+     "cells_per_fold": [
+      1,
+      1
+     ],
+     "label_reported": "INCONCLUSIVE (nothing prescribed)",
+     "crossfit_any_prescribed": false,
+     "lambda_hat_deployed": -19.83924691180043,
+     "lambda_fold_a": "inf",
+     "lambda_fold_b": "inf",
+     "recommended_share_cal": 0.10714285714285714,
+     "prescribed_share_all": 0.0625,
+     "prescribed_share_cal": 0.0625,
+     "n_saved_kg_ha_all_lbN": 2.2627159375,
+     "n_saved_kg_ha_all_urea": 1.04084933125,
+     "n_saved_kg_ha_cal_lbN": 2.2627159375,
+     "n_saved_kg_ha_cal_urea": 1.04084933125,
+     "n_saved_cert_kg_ha_lbN": 1.2929805357142858,
+     "n_saved_cert_kg_ha_urea": 0.5947710464285716,
+     "bound_at_lambda_hat": 0.16666666666666666,
+     "groups_deploy": [
+      {
+       "rate": 42.9,
+       "idx": 2,
+       "D": 12,
+       "k": 5,
+       "u": 7,
+       "S_observed_failures": 1,
+       "S_over_k": 0.2,
+       "k_with_s_ge_lambda": 3,
+       "S_with_s_ge_lambda": 0,
+       "cut_total": 7,
+       "cut_eligible": 4,
+       "cut_observed_at_rec": 3,
+       "missing_observed_members": 0
+      }
+     ],
+     "observed_failure_rate_all_observed_members": 0.2,
+     "observed_failure_rate_cut_observed_members": 0.0,
+     "n_cut": 7,
+     "n_cut_eligible": 4,
+     "n_cut_observed_at_rec": 3,
+     "guarantee_statement": "R_cert <= 0.20 under (P) and (F), conditionally on the training information (henrys 2016 A3 core + DEV pool; no 2018 data) and the 2018 rate counts (Theorem 1)",
+     "realized_share_R_eligible": "UNOBSERVABLE (eligible cells were not observed at their recommended rate)"
+    }
+   },
+   "deployed_cut_sets": {
+    "n_e1": 7,
+    "n_e2": 7,
+    "n_both": 6,
+    "jaccard": 0.75
+   },
+   "crossfit_primary_label": "INCONCLUSIVE (nothing prescribed)",
+   "crossfit_ensembles_agree": true
+  },
+  "0.1": {
+   "role": "secondary",
+   "ensembles": {
+    "1": {
+     "hi_missing_as_failure": 0.9285714285714286,
+     "lo_missing_as_success": 0.0,
+     "lo_literal_failure_imputed": 0.0,
+     "point_failure_imputed": 0.0,
+     "point_success_imputed": 0.0,
+     "label": "INCONCLUSIVE",
+     "U_per_fold": [
+      1,
+      7
+     ],
+     "cells_per_fold": [
+      1,
+      1
+     ],
+     "label_reported": "INCONCLUSIVE (nothing prescribed)",
+     "crossfit_any_prescribed": false,
+     "lambda_hat_deployed": "inf",
+     "lambda_fold_a": "inf",
+     "lambda_fold_b": "inf",
+     "recommended_share_cal": 0.11607142857142858,
+     "prescribed_share_all": 0.0,
+     "prescribed_share_cal": 0.0,
+     "n_saved_kg_ha_all_lbN": 0.0,
+     "n_saved_kg_ha_all_urea": 0.0,
+     "n_saved_kg_ha_cal_lbN": 0.0,
+     "n_saved_kg_ha_cal_urea": 0.0,
+     "n_saved_cert_kg_ha_lbN": 0.0,
+     "n_saved_cert_kg_ha_urea": 0.0,
+     "groups_deploy": [
+      {
+       "rate": 42.9,
+       "idx": 2,
+       "D": 13,
+       "k": 5,
+       "u": 8,
+       "S_observed_failures": 1,
+       "S_over_k": 0.2,
+       "k_with_s_ge_lambda": 0,
+       "S_with_s_ge_lambda": 0,
+       "cut_total": 0,
+       "cut_eligible": 0,
+       "cut_observed_at_rec": 0,
+       "missing_observed_members": 0
+      }
+     ],
+     "observed_failure_rate_all_observed_members": 0.2,
+     "observed_failure_rate_cut_observed_members": null,
+     "n_cut": 0,
+     "n_cut_eligible": 0,
+     "n_cut_observed_at_rec": 0,
+     "cut_cell_ids": [],
+     "cut_eligible_cell_ids": [],
+     "guarantee_statement": "nothing prescribed (lambda-hat = inf); the guarantee holds vacuously",
+     "realized_share_R_eligible": "UNOBSERVABLE (eligible cells were not observed at their recommended rate)"
+    },
+    "2": {
+     "hi_missing_as_failure": 0.9166666666666667,
+     "lo_missing_as_success": 0.0,
+     "lo_literal_failure_imputed": 0.0,
+     "point_failure_imputed": 0.0,
+     "point_success_imputed": 0.0,
+     "label": "INCONCLUSIVE",
+     "U_per_fold": [
+      1,
+      6
+     ],
+     "cells_per_fold": [
+      1,
+      1
+     ],
+     "label_reported": "INCONCLUSIVE (nothing prescribed)",
+     "crossfit_any_prescribed": false,
+     "lambda_hat_deployed": "inf",
+     "lambda_fold_a": "inf",
+     "lambda_fold_b": "inf",
+     "recommended_share_cal": 0.10714285714285714,
+     "prescribed_share_all": 0.0,
+     "prescribed_share_cal": 0.0,
+     "n_saved_kg_ha_all_lbN": 0.0,
+     "n_saved_kg_ha_all_urea": 0.0,
+     "n_saved_kg_ha_cal_lbN": 0.0,
+     "n_saved_kg_ha_cal_urea": 0.0,
+     "n_saved_cert_kg_ha_lbN": 0.0,
+     "n_saved_cert_kg_ha_urea": 0.0,
+     "groups_deploy": [
+      {
+       "rate": 42.9,
+       "idx": 2,
+       "D": 12,
+       "k": 5,
+       "u": 7,
+       "S_observed_failures": 1,
+       "S_over_k": 0.2,
+       "k_with_s_ge_lambda": 0,
+       "S_with_s_ge_lambda": 0,
+       "cut_total": 0,
+       "cut_eligible": 0,
+       "cut_observed_at_rec": 0,
+       "missing_observed_members": 0
+      }
+     ],
+     "observed_failure_rate_all_observed_members": 0.2,
+     "observed_failure_rate_cut_observed_members": null,
+     "n_cut": 0,
+     "n_cut_eligible": 0,
+     "n_cut_observed_at_rec": 0,
+     "guarantee_statement": "nothing prescribed (lambda-hat = inf); the guarantee holds vacuously",
+     "realized_share_R_eligible": "UNOBSERVABLE (eligible cells were not observed at their recommended rate)"
+    }
+   },
+   "deployed_cut_sets": {
+    "n_e1": 0,
+    "n_e2": 0,
+    "n_both": 0,
+    "jaccard": null
+   },
+   "crossfit_primary_label": "INCONCLUSIVE (nothing prescribed)",
+   "crossfit_ensembles_agree": true
+  }
+ },
+ "descriptives_e1": {
+  "std_rate_shortfall_share": 0.0,
+  "n_std": 25,
+  "median_Y_minus_tau_by_assigned_rate": {
+   "0.0": 3.9998510439568697,
+   "17.8": 8.262185893576646,
+   "42.9": 11.312629176323846,
+   "75.2": 13.656435878555293,
+   "88.2": 16.05688636676655
+  },
+  "median_tau": 54.334582882932025
+ },
+ "created_utc": "2026-11-29T12:43:22Z",
+ "wall_s": 0.0,
+ "code_sha256": {
+  "xs_common.py": "ec3ade8b2850e639e63f7e12d0a9d1cf39a94dcc73f28f8ce20be4220595db0f",
+  "xs_rule.py": "08cad21a7c87da60c0a6c2aea80c28a15477d2012d5de51a9bea6a7aa7856b0e",
+  "xs_stage2.py": "c3c310cb0afdbab4f57412ef6fede71f3447f94735e2524bd3bb8fcf712e9acb"
+ }
+}

@@ -1,0 +1,530 @@
+{
+ "stage": "1 (outcome-free for CAL)",
+ "spec_sha256": "5ac6705edd402272c3b9fefd1f9897af9947497b42a11d0ba254e3830f51d17c",
+ "pins": {
+  "<archive>\\shared\\fixtures\\v4_real\\H18_REGION_112.csv": "27208621cdf58cc2c41aaa0141f2d5f0bdcd80cba9dafcaeebbc92e1c4e574a6",
+  "<archive>\\shared\\fixtures\\v4_real\\H18_COV_R4SET9.csv": "4b2bba3d92c77731005e7a64dc7bd00731f95ccdeffa17e60f029ee6240a7fcc",
+  "<archive>\\shared\\fixtures\\v4_real\\TRAIN_POOL_DEV_R4SET9.csv": "3c701f27d1686f44e02bf9232205013afccc04dff37fd8a6db7e1f821cb40379",
+  "<archive>\\shared\\fixtures\\v4_real\\TRAIN_POOL_DEV_YIELD.csv": "f51aead10b187e50e871f8ec8ea1e07de06893fe29b41081ffb2fad1c1439401",
+  "<archive>\\shared\\fixtures\\r6\\y4_source\\Y4_SOURCE_MANIFEST.json": "f0c14a02b2a43fe54ffc90a77a1916650f4136e4416ead4b78a6148c9bde8feb",
+  "<archive>\\06_evaluation\\v3\\v3_core.py": "8d22507c958a599a0308f2683537b5b531c311381c64781dacb76e8ae301531a",
+  "<archive>\\06_evaluation\\v3\\v3_a12_symm.py": "7a3b0834d9c3d6d97bfe4964ef8e9d37c50e1556ac9f9ec248b0097a79d775ac",
+  "<archive>\\06_evaluation\\v3\\v3_a12_h18.py": "e3aa2a8861d7deea00d9d6e4eb060490296b97506fa50eb481cf72a1adcf3696",
+  "<archive>\\06_evaluation\\v3\\v3_realdata.py": "11602eb1ceca6d107e8d2e04483282f16443754dc72d06a723655785cc35dea6",
+  "<archive>\\06_evaluation\\v3\\v3_a12_split.py": "b8dfa2efb2c005ed6cc2a3e6b2e3b2ab54366c31c0369baf76b13ac46b9f6835",
+  "<archive>\\06_evaluation\\v3\\v3_a12_endpoints.py": "fab503abc0447da857e4eea8aca4e77156bfaf512c64717f270457b091df9310",
+  "<archive>\\06_evaluation\\r6\\r6_y4_placebo_v3.py": "e7df54c34cc2b049cd8aa683c8bddae387706a1b321435a66691e7a19275aef0"
+ },
+ "outcome_file_sha256": "b152cbd67d16c9289a3083f486fb896b82b0f09a37d04b9cf095666c9f4e908d",
+ "n_train": 38,
+ "n_cal": 74,
+ "folds": [
+  34,
+  40
+ ],
+ "delta": 3.3069225000000007,
+ "train_missing": 0,
+ "candidate_set": "restricted pi>=0.1",
+ "candidate_set_eps0.1": "certification infeasible by design",
+ "candidate_eps0.1_feasible_at_fold": false,
+ "ensembles": {
+  "1": {
+   "Lambda_size_finite": 27,
+   "recommended_cal": 27,
+   "recommended_train": 14,
+   "selections": {
+    "CAL": {
+     "groups": [
+      {
+       "rate": 17.8,
+       "idx": 1,
+       "D": 1,
+       "k": 0,
+       "u": 1
+      },
+      {
+       "rate": 42.9,
+       "idx": 2,
+       "D": 26,
+       "k": 5,
+       "u": 21
+      }
+     ],
+     "count_only": {
+      "eps0.2": {
+       "U": 22,
+       "rule3": {
+        "bound": 0.20454545454545456,
+        "bound_exact": "9/44",
+        "feasible": false
+       },
+       "rule4": [
+        {
+         "rate": 17.8,
+         "bound": 1.0,
+         "feasible": false
+        },
+        {
+         "rate": 42.9,
+         "bound": 0.16666666666666666,
+         "feasible": true
+        }
+       ],
+       "CG": {
+        "gate_k_min": 4,
+        "kept_rates": [
+         42.9
+        ],
+        "U_kept": 21,
+        "bound_kept_scale": 0.16666666666666666,
+        "bound_kept_exact": "1/6",
+        "bound_Rcert_scale": 0.1590909090909091,
+        "bound_Rcert_exact": "7/44",
+        "feasible": true
+       }
+      },
+      "eps0.1": {
+       "U": 22,
+       "rule3": {
+        "bound": 0.20454545454545456,
+        "bound_exact": "9/44",
+        "feasible": false
+       },
+       "rule4": [
+        {
+         "rate": 17.8,
+         "bound": 1.0,
+         "feasible": false
+        },
+        {
+         "rate": 42.9,
+         "bound": 0.16666666666666666,
+         "feasible": false
+        }
+       ],
+       "CG": {
+        "gate_k_min": 9,
+        "kept_rates": [],
+        "U_kept": 0,
+        "bound_kept_scale": null,
+        "bound_kept_exact": "None",
+        "bound_Rcert_scale": null,
+        "bound_Rcert_exact": null,
+        "feasible": false
+       }
+      }
+     }
+    },
+    "fold_a": {
+     "groups": [
+      {
+       "rate": 17.8,
+       "idx": 1,
+       "D": 1,
+       "k": 0,
+       "u": 1
+      },
+      {
+       "rate": 42.9,
+       "idx": 2,
+       "D": 12,
+       "k": 3,
+       "u": 9
+      }
+     ],
+     "count_only": {
+      "eps0.2": {
+       "U": 10,
+       "rule3": {
+        "bound": 0.325,
+        "bound_exact": "13/40",
+        "feasible": false
+       },
+       "rule4": [
+        {
+         "rate": 17.8,
+         "bound": 1.0,
+         "feasible": false
+        },
+        {
+         "rate": 42.9,
+         "bound": 0.25,
+         "feasible": false
+        }
+       ],
+       "CG": {
+        "gate_k_min": 4,
+        "kept_rates": [],
+        "U_kept": 0,
+        "bound_kept_scale": null,
+        "bound_kept_exact": "None",
+        "bound_Rcert_scale": null,
+        "bound_Rcert_exact": null,
+        "feasible": false
+       }
+      },
+      "eps0.1": {
+       "U": 10,
+       "rule3": {
+        "bound": 0.325,
+        "bound_exact": "13/40",
+        "feasible": false
+       },
+       "rule4": [
+        {
+         "rate": 17.8,
+         "bound": 1.0,
+         "feasible": false
+        },
+        {
+         "rate": 42.9,
+         "bound": 0.25,
+         "feasible": false
+        }
+       ],
+       "CG": {
+        "gate_k_min": 9,
+        "kept_rates": [],
+        "U_kept": 0,
+        "bound_kept_scale": null,
+        "bound_kept_exact": "None",
+        "bound_Rcert_scale": null,
+        "bound_Rcert_exact": null,
+        "feasible": false
+       }
+      }
+     }
+    },
+    "fold_b": {
+     "groups": [
+      {
+       "rate": 42.9,
+       "idx": 2,
+       "D": 14,
+       "k": 2,
+       "u": 12
+      }
+     ],
+     "count_only": {
+      "eps0.2": {
+       "U": 12,
+       "rule3": {
+        "bound": 0.3333333333333333,
+        "bound_exact": "1/3",
+        "feasible": false
+       },
+       "rule4": [
+        {
+         "rate": 42.9,
+         "bound": 0.3333333333333333,
+         "feasible": false
+        }
+       ],
+       "CG": {
+        "gate_k_min": 4,
+        "kept_rates": [],
+        "U_kept": 0,
+        "bound_kept_scale": null,
+        "bound_kept_exact": "None",
+        "bound_Rcert_scale": null,
+        "bound_Rcert_exact": null,
+        "feasible": false
+       }
+      },
+      "eps0.1": {
+       "U": 12,
+       "rule3": {
+        "bound": 0.3333333333333333,
+        "bound_exact": "1/3",
+        "feasible": false
+       },
+       "rule4": [
+        {
+         "rate": 42.9,
+         "bound": 0.3333333333333333,
+         "feasible": false
+        }
+       ],
+       "CG": {
+        "gate_k_min": 9,
+        "kept_rates": [],
+        "U_kept": 0,
+        "bound_kept_scale": null,
+        "bound_kept_exact": "None",
+        "bound_Rcert_scale": null,
+        "bound_Rcert_exact": null,
+        "feasible": false
+       }
+      }
+     }
+    }
+   },
+   "train_groups": [
+    {
+     "rate": 17.8,
+     "n_train_recommended": 4
+    },
+    {
+     "rate": 42.9,
+     "n_train_recommended": 10
+    }
+   ]
+  },
+  "2": {
+   "Lambda_size_finite": 27,
+   "recommended_cal": 27,
+   "recommended_train": 14,
+   "selections": {
+    "CAL": {
+     "groups": [
+      {
+       "rate": 17.8,
+       "idx": 1,
+       "D": 1,
+       "k": 0,
+       "u": 1
+      },
+      {
+       "rate": 42.9,
+       "idx": 2,
+       "D": 26,
+       "k": 5,
+       "u": 21
+      }
+     ],
+     "count_only": {
+      "eps0.2": {
+       "U": 22,
+       "rule3": {
+        "bound": 0.20454545454545456,
+        "bound_exact": "9/44",
+        "feasible": false
+       },
+       "rule4": [
+        {
+         "rate": 17.8,
+         "bound": 1.0,
+         "feasible": false
+        },
+        {
+         "rate": 42.9,
+         "bound": 0.16666666666666666,
+         "feasible": true
+        }
+       ],
+       "CG": {
+        "gate_k_min": 4,
+        "kept_rates": [
+         42.9
+        ],
+        "U_kept": 21,
+        "bound_kept_scale": 0.16666666666666666,
+        "bound_kept_exact": "1/6",
+        "bound_Rcert_scale": 0.1590909090909091,
+        "bound_Rcert_exact": "7/44",
+        "feasible": true
+       }
+      },
+      "eps0.1": {
+       "U": 22,
+       "rule3": {
+        "bound": 0.20454545454545456,
+        "bound_exact": "9/44",
+        "feasible": false
+       },
+       "rule4": [
+        {
+         "rate": 17.8,
+         "bound": 1.0,
+         "feasible": false
+        },
+        {
+         "rate": 42.9,
+         "bound": 0.16666666666666666,
+         "feasible": false
+        }
+       ],
+       "CG": {
+        "gate_k_min": 9,
+        "kept_rates": [],
+        "U_kept": 0,
+        "bound_kept_scale": null,
+        "bound_kept_exact": "None",
+        "bound_Rcert_scale": null,
+        "bound_Rcert_exact": null,
+        "feasible": false
+       }
+      }
+     }
+    },
+    "fold_a": {
+     "groups": [
+      {
+       "rate": 17.8,
+       "idx": 1,
+       "D": 1,
+       "k": 0,
+       "u": 1
+      },
+      {
+       "rate": 42.9,
+       "idx": 2,
+       "D": 12,
+       "k": 3,
+       "u": 9
+      }
+     ],
+     "count_only": {
+      "eps0.2": {
+       "U": 10,
+       "rule3": {
+        "bound": 0.325,
+        "bound_exact": "13/40",
+        "feasible": false
+       },
+       "rule4": [
+        {
+         "rate": 17.8,
+         "bound": 1.0,
+         "feasible": false
+        },
+        {
+         "rate": 42.9,
+         "bound": 0.25,
+         "feasible": false
+        }
+       ],
+       "CG": {
+        "gate_k_min": 4,
+        "kept_rates": [],
+        "U_kept": 0,
+        "bound_kept_scale": null,
+        "bound_kept_exact": "None",
+        "bound_Rcert_scale": null,
+        "bound_Rcert_exact": null,
+        "feasible": false
+       }
+      },
+      "eps0.1": {
+       "U": 10,
+       "rule3": {
+        "bound": 0.325,
+        "bound_exact": "13/40",
+        "feasible": false
+       },
+       "rule4": [
+        {
+         "rate": 17.8,
+         "bound": 1.0,
+         "feasible": false
+        },
+        {
+         "rate": 42.9,
+         "bound": 0.25,
+         "feasible": false
+        }
+       ],
+       "CG": {
+        "gate_k_min": 9,
+        "kept_rates": [],
+        "U_kept": 0,
+        "bound_kept_scale": null,
+        "bound_kept_exact": "None",
+        "bound_Rcert_scale": null,
+        "bound_Rcert_exact": null,
+        "feasible": false
+       }
+      }
+     }
+    },
+    "fold_b": {
+     "groups": [
+      {
+       "rate": 42.9,
+       "idx": 2,
+       "D": 14,
+       "k": 2,
+       "u": 12
+      }
+     ],
+     "count_only": {
+      "eps0.2": {
+       "U": 12,
+       "rule3": {
+        "bound": 0.3333333333333333,
+        "bound_exact": "1/3",
+        "feasible": false
+       },
+       "rule4": [
+        {
+         "rate": 42.9,
+         "bound": 0.3333333333333333,
+         "feasible": false
+        }
+       ],
+       "CG": {
+        "gate_k_min": 4,
+        "kept_rates": [],
+        "U_kept": 0,
+        "bound_kept_scale": null,
+        "bound_kept_exact": "None",
+        "bound_Rcert_scale": null,
+        "bound_Rcert_exact": null,
+        "feasible": false
+       }
+      },
+      "eps0.1": {
+       "U": 12,
+       "rule3": {
+        "bound": 0.3333333333333333,
+        "bound_exact": "1/3",
+        "feasible": false
+       },
+       "rule4": [
+        {
+         "rate": 42.9,
+         "bound": 0.3333333333333333,
+         "feasible": false
+        }
+       ],
+       "CG": {
+        "gate_k_min": 9,
+        "kept_rates": [],
+        "U_kept": 0,
+        "bound_kept_scale": null,
+        "bound_kept_exact": "None",
+        "bound_Rcert_scale": null,
+        "bound_Rcert_exact": null,
+        "feasible": false
+       }
+      }
+     }
+    }
+   },
+   "train_groups": [
+    {
+     "rate": 17.8,
+     "n_train_recommended": 3
+    },
+    {
+     "rate": 42.9,
+     "n_train_recommended": 11
+    }
+   ]
+  }
+ },
+ "group_table_check": {
+  "fold_a": true,
+  "fold_b": true,
+  "all_CAL": true
+ },
+ "created_utc": "2026-11-29T19:06:13Z",
+ "wall_s": 22.1,
+ "outputs_sha256": {
+  "H18R_STAGE1_Q.npz": "a8b64f2c9cbbe646ec0da1ff416dff4adb3ab053b6cbf77956c0150b28c934b6",
+  "H18R_STAGE1_CELLS.csv": "d2e5ded11d42d3ed1741c8c58b583f8ad35c23491d7aafdef71ce02d8721bbfb"
+ },
+ "code_sha256": {
+  "h18r_stage1.py": "01369a4bda676e01eb3f0ec753ef265257b5352e39c68ca8b1bba7bd96577089"
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "rule": "F2 kept cells (DEV-V3-1); randomized region = R1 (v3/V3_EVAL_LOG.md); covariates = rule D (V3_FROZEN_RULES d2d8e3a8...) terrain + pre-application S2 NDVI only; previous-crop yield NOT exported (Oracle request: no yield)",
+ "units": {
+  "x_m, y_m": "EPSG:32612 metres",
+  "area_m2": "L_cell x W_cell (reconstructed)",
+  "base_rate": "kg N/ha (base atom lbs N/ac x 1.12085)"
+ },
+ "pass_id": "across-pass lattice index (one applicator pass column)",
+ "pass_order": "along-pass lattice index",
+ "fields": {
+  "sec1west_2016": {
+   "n_cells": 116,
+   "n_experimental": 110,
+   "n_edges": 143,
+   "L_cell_m": 160.4134644344449,
+   "W_cell_m": 33.83648331928998,
+   "pass_bearing_deg": 179.0,
+   "cells_sha256": "a6bf97ad3637ff41d997d469875ecc951895a3410a774e7c085686bd4c83d754",
+   "adj_sha256": "3353edeabe1878dbd20aeea302ef80114787d9e4e70c06f3bb408a2b389d0650"
+  },
+  "sec35middle_2018": {
+   "n_cells": 65,
+   "n_experimental": 47,
+   "n_edges": 81,
+   "L_cell_m": 170.0,
+   "W_cell_m": 30.0,
+   "pass_bearing_deg": 0.0,
+   "cells_sha256": "cce582ca3e786d1ae3693dc120a99c139b8a5cc95a724629801685d13465968e",
+   "adj_sha256": "653f21c4222d8217e15a04bcfcf6eb29ae71f114c907ea7ea0a382b8a473c831"
+  },
+  "sec1west_2019": {
+   "n_cells": 68,
+   "n_experimental": 29,
+   "n_edges": 77,
+   "L_cell_m": 270.3094488689676,
+   "W_cell_m": 37.7266180178849,
+   "pass_bearing_deg": 1.0,
+   "cells_sha256": "9f3d508e3296dec0723de29683dcb4eb092936d3d1fdbca28a9b716f9016d358",
+   "adj_sha256": "7fc3c58aaa22a358a35648cb9a0fbb592be02113d0ea4a1dd1643ac399584ea8"
+  },
+  "sec1east_2017": {
+   "n_cells": 121,
+   "n_experimental": 114,
+   "n_edges": 157,
+   "L_cell_m": 130.0,
+   "W_cell_m": 30.0,
+   "pass_bearing_deg": 0.0,
+   "cells_sha256": "83332ae62d8a134660b12d9ffba64fb718ca47289861728ad4ae88419f087c74",
+   "adj_sha256": "2f4c3d6f8fcc79a8e10b3ad8f641fb0c897a837f9d581212faae42a1f1358cf1"
+  }
+ },
+ "source_sha256": {
+  "runs/design_cells/V3_CELLS.csv": "3f35c774a3e1ec8f8220f80faadc715ed2ea5be953b1215527fe0048f8639eb7",
+  "runs/design_cells/V3_CELLS_SUMMARY.csv": "68cff3bff9ec0d7bd441b23b0cf2560908c6633b7f61d0c7f8eae9cff522843b",
+  "runs/preextract/V3_RANDOMIZED_REGION.csv": "22a033907e52ceda0fb6d50960d47f9d169582bea991b66d169b325a581eaf53",
+  "runs/covariates/COV_sec1west_2016.csv": "05e068b274ae3c482b844d6f8233a52a35a2a5cb01d256abba04eca44e7678fd",
+  "runs/covariates/COV_sec35middle_2018.csv": "95362e956a5dee878fddbeeb1bce2e838d60e7ce1d23f199010abc1d2eb28441",
+  "runs/covariates/COV_sec1west_2019.csv": "40135ed5ddfe4a7deacdd7f810c9c56a31a7c5d107f8a8da5c37641d94ac2061",
+  "runs/covariates/COV_sec1east_2017.csv": "1555f5cfc38c1a6b7f4b1aeb9008769b35edf03abb23a0b221eedc22c706fcfa"
+ },
+ "rules_sha256": {
+  "V3_FROZEN_RULES_cells_covariates.md": "d2d8e3a8e945740d49295c166f96d000ae74df3a2b806fa6761866f7d919e38d"
+ }
+}

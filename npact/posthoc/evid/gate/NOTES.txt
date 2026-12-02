@@ -1,0 +1,13 @@
+Count-gated pooled rule on stored second-generator worlds (post hoc, exploratory, not blind)
+
+Run: python evid_gate.py --worlds EVID_T4_WORLDS.csv.gz --out <folder>
+This recomputes the result files from the compact input. Needs numpy and scipy.
+
+Validation before any gated rule was run (T4_VALIDATION.json; 3,000 worlds, 6,000 world-level pairs, 0 mismatches):
+- Rule (3) was compared cell by cell with the stored thresholds.
+- Rule (4) was compared cell by cell with the frozen function on verified inputs, and with stored aggregates. It was not compared with
+  stored decisions, because no per-cell decision of rule (4) was stored.
+The validation script needs the full simulation project and is not part of this folder.
+evid_gate_check.py is a separately written re-implementation that reads the raw cell file; it is not a replication by a separate team.
+D5 is outside Theorem 1 and Proposition S12a. Only 50 replications per configuration are used.
+"A reviewer comment" in EVID_SPEC_T4.md means an internal check before submission, not a journal review.

@@ -1,0 +1,12 @@
+# V3 amendment A4: rulings on Literature's consistency flags. Logged BEFORE any run.
+- **A4.1 Estimated-propensity sensitivity (C6 branch ii), added as a SENSITIVITY, not the default.**
+  - Fit a multinomial logit of atom on pre-treatment U, within the analysis region, by cross-fitting.
+  - Report the HT risk with the estimated π̂ next to the design-conditional π = n_r/N and the Γ-sensitivity.
+  - Report the Lei–Candès weight-error term ½·mean|π̂/π − 1| as a diagnostic.
+  - The default stays the reconstructed π (protocol, A2, A3).
+- **A4.2 Timing (M15).** Report the wall time per field for the full v3 pipeline (learner fit, per-dose layer, CRC, map) and per 1,000 map cells, with the machine load recorded. There is no dedicated idle-machine run.
+- **A4.3 Monte Carlo variability (M6).** Only design D5 (restricted, BC replay) uses MCMC. On a pre-stated subset (10 configurations × 50 reps), run 3 independent seed sets and report the decision-flip rate and the SD of the p-values. The other designs are closed form, so this is not applicable to them.
+- **A4.4 P9-full.** A secondary causal-forest prescription fitted on TRAIN ∪ the other CAL fold, within the R6 cross-fit, alongside P9 (TRAIN only).
+- **A4.5 Scope confirmations.**
+  - <redacted: one sentence on the scope of the paper and its citation of an earlier manuscript version>
+  - The v2-era unit counts in the response matrix §9.4 are superseded by R1/A3 (henrys 2016: 192 design-stable cells).
