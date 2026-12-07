@@ -33,3 +33,7 @@
   - evid_gate_check.py 2e52bcb0588cf047364fbf1ecc04d3d915abddefcf5316770d3553f186d5b0df
   - EVID_T4_CHECK.json 466e4b3da0015f63a5d4ce38988c242b2229deb2a4357dac870ef7fe1c209a00
   EVID_T4.json also holds three descriptive shares (worlds with recommended cells, worlds where the gate keeps eligible cells, worlds where it keeps some but not all groups) and worlds-more/less counts that the specification does not list.
+
+## Editorial clarification (2026-12-07)
+
+The attribution of the decision to relax the Task 4 validation condition in the original freeze log requires clarification. The authors report that they carried out the research and computational verification themselves. The specific decision-maker and the authors' approval of the revised validation condition remain to be confirmed against the contemporaneous records. This note does not alter the original chronology, validation conditions, numerical results, or recorded checksums.
