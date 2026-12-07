@@ -1,6 +1,5 @@
 {
  "purpose": "Amendment 1, A1.2: which released policy names are the paper's three fixed risk-control comparators, and how their deployed maps and the design-only candidate check are computed. Written from reading the released code only, BEFORE any comparator decision or score was computed (names and code lines; no result).",
- "written_by": "EVALUATION agent",
  "released_dir": "<archive>/06_evaluation/v3",
  "mapping": {
   "IPWCRC": {"released_policy_name": "IPW-CRC", "paper_name": "inverse-probability-weighted conformal risk control", "defined_in": "v3_analysis.py l.167 (crc_ch) and l.176 (LamPolicy)"},
